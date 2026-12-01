@@ -25,6 +25,9 @@
       <a href="/kontakt" class="hover:text-black hover:underline transition-colors">
         {$t.footer.contact}
       </a>
+      <a href="/integritet/" class="hover:text-black hover:underline transition-colors">
+        {$t.footer.privacy}
+      </a>
     </div>
 
   </div>

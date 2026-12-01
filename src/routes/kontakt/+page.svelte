@@ -116,6 +116,11 @@
           {$t.contact.form.submit}
         </button>
 
+        <p class="text-center font-sans text-xs text-stone-500">
+          {$t.contact.form.privacy_note}
+          <a href="/integritet/" class="underline hover:text-black">{$t.contact.form.privacy_link}</a>.
+        </p>
+
       </form>
     </div>
 

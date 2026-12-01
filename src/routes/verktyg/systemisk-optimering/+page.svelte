@@ -130,19 +130,19 @@
         'Arbetsbladet innehåller ett liknande ifyllt exempel om kreditgivning och ett utförligt exempel från forskningens syntetiska översvämningsstudie.',
 
       runTitle: 'Så genomförs workshopen',
-      runIntro: 'Välj en kort workshop på 45 minuter eller en fullständig på 85 minuter. Fråga 3 hoppas aldrig över.',
+      runIntro: 'Välj en kort workshop på 45 minuter eller en fullständig på 85 minuter. Blindfläcksfrågan (fråga 3 i fas 2) hoppas aldrig över.',
       runHead: ['Fas', 'Kort', 'Full', 'Resultat'],
       phases: [
         ['0. Rama in beslutet och rollerna', '5', '8', 'Beslut, ansvarig, berörda, vad som räknas som misslyckande'],
         ['1. Spelar osäkerheten roll?', '7', '10', 'Vilket rimligt antagande skulle ändra beslutet?'],
-        ['2. De fyra frågorna', '20', '35', 'Mål, modell, blindfläckar, genomförbart lärande'],
+        ['2. De fyra frågorna', '20', '35', 'Mål, modell, blindfläckar (alltid obligatorisk), genomförbart lärande'],
         ['3. Jämför åtgärdspaket', '8', '20', 'Jämförbara alternativ, kostnader och vad de gör synligt'],
         ['4. Beslut och uppföljning', '5', '12', 'Åtgärd eller omformulering, ansvarig, skyddsåtgärder, omprövning']
       ],
       minutes: 'min',
       tipsTitle: 'Tips för samtalsledaren',
       tips: [
-        'Börja fas 1 och fråga 3 med tre minuters tyst, individuellt arbete.',
+        'Börja fas 1 och blindfläcksfrågan med tre minuters tyst, individuellt arbete.',
         'Utse en ”antagandeutmanare” som frågar: om detta antagande är fel, vad kan vår policy fortfarande dölja?',
         'Dokumentera oenighet, även beslutsfattarens invändningar. Den som inte är närvarande har inte gett sitt samtycke.'
       ],
@@ -249,19 +249,19 @@
         'The worksheet includes a similar filled-in lending example and a detailed example from the research programme’s synthetic flood study.',
 
       runTitle: 'How to run the workshop',
-      runIntro: 'Choose a quick 45-minute or a full 85-minute workshop. Question 3 is never skipped.',
+      runIntro: 'Choose a quick 45-minute or a full 85-minute workshop. The blind-spot question (Question 3 in Phase 2) is never skipped.',
       runHead: ['Phase', 'Quick', 'Full', 'Output'],
       phases: [
         ['0. Frame the decision and roles', '5', '8', 'Decision, owner, affected people, failure condition'],
         ['1. Does the uncertainty matter?', '7', '10', 'Which plausible assumption would change the action?'],
-        ['2. The four questions', '20', '35', 'Objectives, model, blind spots, feasible learning'],
+        ['2. The four questions', '20', '35', 'Objectives, model, blind spots (always mandatory), feasible learning'],
         ['3. Compare policy packages', '8', '20', 'Comparable responses, costs and what they make visible'],
         ['4. Decision and review record', '5', '12', 'Action or reframe, owner, safeguards, review trigger']
       ],
       minutes: 'min',
       tipsTitle: 'Facilitation tips',
       tips: [
-        'Start Phase 1 and Question 3 with three minutes of silent individual work.',
+        'Start Phase 1 and the blind-spot question with three minutes of silent individual work.',
         'Name an assumption challenger who asks: if this belief is false, what could our policy still hide?',
         'Record disagreements, including the decision owner’s objections. Absent stakeholders have not consented.'
       ],

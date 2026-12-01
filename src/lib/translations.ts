@@ -16,7 +16,8 @@ export const translations = {
     footer: {
       rights: "Eget innehåll · CC BY 4.0",
       built_with: "Svensk Subsidiaritet är ett svenskt forsknings- och policyprojekt inom styrning. Det bygger på Styrning som ingenjörskonst och utvecklar svenska tillämpningar av idéer som är kompatibla med Global Governance Frameworks.",
-      contact: "Kontakt"
+      contact: "Kontakt",
+      privacy: "Integritet"
     },
     architecture: {
       navLabel: "Arkitektur",
@@ -256,7 +257,9 @@ export const translations = {
         topic: "Vad gäller det?",
         message: "Meddelande",
         submit: "Skicka Meddelande",
-        success: "Tack! Vi återkommer så snart vi kan."
+        success: "Tack! Vi återkommer så snart vi kan.",
+        privacy_note: "Dina uppgifter används bara för att svara dig.",
+        privacy_link: "Läs mer om hur vi hanterar personuppgifter"
       },
       topics: {
         general: "Allmän fråga",
@@ -284,7 +287,8 @@ export const translations = {
     footer: {
       rights: "Original content · CC BY 4.0",
       built_with: "Svensk Subsidiaritet is a Swedish governance research and policy project. It draws on Governance as Engineering and develops Swedish applications of ideas compatible with the Global Governance Frameworks.",
-      contact: "Contact"
+      contact: "Contact",
+      privacy: "Privacy"
     },
     architecture: {
       navLabel: "Architecture",
@@ -524,7 +528,9 @@ export const translations = {
         topic: "Topic",
         message: "Message",
         submit: "Send Message",
-        success: "Thanks! We will get back to you soon."
+        success: "Thanks! We will get back to you soon.",
+        privacy_note: "Your details are only used to reply to you.",
+        privacy_link: "Read more about how we handle personal data"
       },
       topics: {
         general: "General Inquiry",
