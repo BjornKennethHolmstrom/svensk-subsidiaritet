@@ -13,7 +13,8 @@
 - **Auktoritetsdjupet går att bestämma för första gången.** Fördelningen mellan skolor (B2) når djup på nämnden. Uppföljningen (B5) når djup på förvaltningen, trots att den formellt inte får fatta besluten där.
 - **Protokollets första H4-flagga:** i uppföljningen har förvaltningen egna resurser för analys, medan rektorerna har dem delvis. Flaggan är en markering att granska, inte ett belägg för nästlad centralisering.
 - **En flagga för anförtrott ansvar:** i fördelningen mellan skolor tar förvaltningen initiativen, och den har resurser och kapacitet för det.
-- **Formellt skiljer sig kommunerna mest i hur mycket som delegeras till rektor.** Alingsås delegerar även fördelningen av undervisningstid mellan årskurser, som Göteborg behåller i nämnden. Tibro låter en del av fördelningen mellan skolor gå via en reserv hos förvaltningen, som fördelas efter analys av måluppfyllelse.
+- **Samma uppgift, olika form.** Tibro delegerar uttryckligen åtgärder efter uppföljning till skolchefen, och förvaltningen får formell kod 2. I Göteborg finns ingen sådan delegering, och koden blir 0, men förvaltningen utför uppgiften i praktiken.
+- **Formellt skiljer sig kommunerna också i hur mycket som delegeras till rektor.** Alingsås och Tibro delegerar även fördelningen av undervisningstid mellan årskurser, som Göteborg behåller i nämnden. Tibro låter en del av fördelningen mellan skolor gå via en reserv hos förvaltningen, som fördelas efter analys av måluppfyllelse.
 
 ---
 
@@ -25,9 +26,9 @@ Kommunerna valdes för att variera i storlek och för att deras dokument är off
 |---|---|---|
 | Göteborg | Stor, cirka 140 kommunala skolenheter | Fullständiga dokument; ingick i båda Skolinspektionens granskningar |
 | Alingsås | Mellanstor, 17 skolor | Delegeringsordning med uttalad decentralisering |
-| Tibro | Liten | Resursfördelningsmodell för 2026 |
+| Tibro | Liten | Resursfördelningsmodell, delegationsordning och reglemente från 2025–2026 |
 
-Tre nedladdningar misslyckades: Tibros delegeringsordning och verksamhetsberättelse och en revisionsrapport om likvärdig skola i Alingsås. De kan fylla luckorna i ett senare steg.
+Två dokument saknas fortfarande: Tibros verksamhetsberättelse 2025 och en revisionsrapport om likvärdig skola i Alingsås.
 
 ## Underlag
 
@@ -39,6 +40,11 @@ Tre nedladdningar misslyckades: Tibros delegeringsordning och verksamhetsberätt
 | Alingsås | Barn- och ungdomsnämndens delegationsordning, 2024-02-20 (14 s.) | D2 | Formellt |
 | Alingsås | Huvudmannens verksamhetsuppföljning 2022/23, sammanfattning | – | Inte kodad: utanför tidsfönstret, och regel 8 kräver fulltext |
 | Tibro | Resursfördelningsmodell förskola och skola 2026, BUN 2025-09-30 § 70 (16 s.) | D2 | Formellt |
+| Tibro | Barn- och utbildningsnämndens delegationsordning, 2026-11-17 § 73, gäller från 2026-12-01 (29 s.) | D2 | Formellt |
+| Tibro | Reglemente för barn- och utbildningsnämnden, KF 2026-09-28 § 130 (13 s.) | D2 | Formellt |
+| Tibro | Nämndens protokoll 2024-06-18 | – | Inte kodat: utanför tidsfönstret. Används för att datera delegationsordningens punkter |
+
+Tibros delegationsordning och reglemente började gälla hösten 2026, alltså efter läsåret 2025/26 men inom tidsfönstret T0. Protokollet från 2024 visar att punkterna om skolchefens kvalitetsarbete och åtgärder vid brister (4.1, 4.2) och om interna tilläggsbelopp (18.7) gällde redan från augusti 2024. För timfördelningen till rektor (10.4) går det inte att belägga att den gällde före december 2026.
 
 Avgränsningen är densamma som i den första tillämpningen: beslutstyperna B2, B3 och B5 på nivåerna N2–N4, och N6 för B5. Det ger 60 positioner per kommun och 180 totalt. Nivåerna kunde bestämmas överallt, eftersom kommunernas dokument skiljer nämnd från förvaltning. Inga positioner behövde slås ihop till "huvudmannen (N2–N3)".
 
@@ -50,7 +56,7 @@ Avgränsningen är densamma som i den första tillämpningen: beslutstyperna B2,
 |---|---|---|
 | Göteborg | 45 av 60 | 29 av 60 |
 | Alingsås | 43 av 60 | 0 av 60 |
-| Tibro | 43 av 60 | 0 av 60 |
+| Tibro | 44 av 60 | 0 av 60 |
 
 Täckningen är ojämn även inom Göteborg. Uppföljningen på förvaltningen är kodad i alla sex dimensioner. Fördelningen inom skolenheten (B3) ovanför rektor är inte kodad alls, och rektors del av fördelningen mellan skolenheter inte heller.
 
@@ -117,13 +123,15 @@ Båda flaggorna är markeringar att granska, inte slutsatser. H4-flaggan går at
 
 | Fråga | Göteborg | Alingsås | Tibro |
 |---|---|---|---|
-| Timfördelning mellan årskurser (9 kap. 4 § SF) | Nämnden | Rektor | Ej i underlaget |
+| Timfördelning mellan årskurser (9 kap. 4 § SF) | Nämnden | Rektor | Rektor (från december 2026) |
 | Rektors budgetansvar | Skolområde (flera enheter) | Resultatenhet | Undervisning och läromedel; administration, elevhälsa och rektors lön centralt |
-| Förvaltningens del av fördelningen mellan skolor | Statsbidrag inom beslutade projekt | Ingen | Reserv som fördelas efter analys av måluppfyllelse |
-| Förvaltningens ansvar för åtgärder efter uppföljning | Ansvarig inför nämnden; sammanställningar ska användas i kvalitetsarbetet | Ska vidta åtgärder och informera nämnden | Verksamhetschef har totalt ansvar för enheternas resultat |
-| Anmälan av delegationsbeslut | Förteckning granskas inför varje sammanträde | Vidaredelegerade beslut till nämnden bara om den önskar | Ej i underlaget |
+| Förvaltningens del av fördelningen mellan skolor | Statsbidrag inom beslutade projekt | Ingen | Reserv som fördelas efter analys av måluppfyllelse; interna tilläggsbelopp |
+| Förvaltningens mandat i uppföljningen (formell kod) | Ingen delegering (0) | Beslut om åtgärder inom nämndens ramar (1) | Skolchefen beslutar om åtgärder vid brister på huvudmannanivå (2) |
+| Förvaltningens ansvar för åtgärder efter uppföljning | Ansvarig inför nämnden; sammanställningar ska användas i kvalitetsarbetet | Ska vidta åtgärder och informera nämnden | Skolchefen analyserar och genomför insatser; verksamhetschef har totalt ansvar för enheternas resultat |
+| Anmälan av delegationsbeslut | Förteckning granskas inför varje sammanträde | Vidaredelegerade beslut till nämnden bara om den önskar | Alla anmäls; vidaredelegerade via förvaltningschefen till nästa sammanträde |
+| Nämndens initiativ | Ej i underlaget | Ej i underlaget | Reglementet ålägger nämnden att ta initiativ; ledamöter får väcka initiativärenden |
 
-Två skillnader är intressanta för H4. Tibros reserv binder en del av fördelningen mellan skolor till analys på förvaltningsnivå, och formell kapacitet får där kod 2. Det är formellt den närmaste motsvarigheten till en fördelning som följer kunskapen nedifrån, men den sker ovanför rektor. Alingsås beskriver sig uttryckligen som decentraliserad, och delegerar mer till rektor än Göteborg. Utan faktiska koder går det inte att säga om det syns i praktiken.
+Tre skillnader är intressanta för H4. Den första är uppföljningen: Tibro har delegerat till skolchefen det som Göteborgs förvaltning gör utan delegering (se kandidaten till version 0.5). Den andra är att Tibros reserv binder en del av fördelningen mellan skolor till analys på förvaltningsnivå, och formell kapacitet får där kod 2. Det är formellt den närmaste motsvarigheten till en fördelning som följer kunskapen nedifrån, men den sker ovanför rektor. Den tredje är att Alingsås beskriver sig uttryckligen som decentraliserad, och delegerar mer till rektor än Göteborg. Utan faktiska koder går det inte att säga om det syns i praktiken.
 
 ---
 
@@ -138,17 +146,29 @@ Två skillnader är intressanta för H4. Tibros reserv binder en del av fördeln
 
 ## Kandidat till version 0.5
 
-**Delegering och verkställighet.** Regeln för formellt mandat ger förvaltningen kod 0 när kommunallagen förbjuder delegering. Men förvaltningen får verkställa nämndens beslut utan delegering, och mycket av uppföljningens åtgärder är verkställighet. Förslaget är att formell kod för N3 sätts till 1 när ett styrdokument från nämnden (till exempel en riktlinje) uppdrar åt förvaltningen att genomföra åtgärder, och att 0 bara gäller när beslutet självt ligger på nämnden. Ändringen påverkar inte version 0.4:s koder i efterhand.
+**Delegering och verkställighet.** Regeln för formellt mandat ger förvaltningen kod 0 när kommunallagen förbjuder delegering. Men förvaltningen får verkställa nämndens beslut utan delegering, och mycket av uppföljningens åtgärder är verkställighet. Tibro och Göteborg visar problemet tydligt. Samma slags uppgift, att besluta om åtgärder efter uppföljningen, får formell kod 2 i Tibro, där den är delegerad till skolchefen, och 0 i Göteborg, där förvaltningen utför den inom nämndens riktlinje. Skillnaden i kod speglar dokumentens form mer än var mandatet ligger. Förslaget är att formell kod för N3 sätts till 1 när ett styrdokument från nämnden (till exempel en riktlinje) uppdrar åt förvaltningen att genomföra åtgärder, och att 0 bara gäller när beslutet självt ligger på nämnden. Ändringen påverkar inte version 0.4:s koder i efterhand.
 
 ---
 
 ## Nästa steg
 
 1. **Dubbelkodning av Göteborg.** Ett paket med de berörda sidorna och en kontrollista för de 29 faktiska och de 15 kommunspecifika formella positionerna.
-2. **Faktiska underlag för Alingsås och Tibro**: verksamhetsberättelse 2025, Tibros delegeringsordning och revisionsrapporter.
+2. **Faktiska underlag för Alingsås och Tibro**: verksamhetsberättelser 2025, nämndprotokoll från 2025–2026 och revisionsrapporter. Tibros protokoll från 2024 visar att delegationsbeslut redovisas vid varje sammanträde och att internkontrollen omfattar en årlig revidering av resursfördelningsmodellen; motsvarande protokoll inom T0 skulle ge faktiska koder för nämnden.
 3. **Ett oberoende belägg för Göteborg**: Skolinspektionens beslut efter huvudmannagranskningen 2025.
 
-Alla koder finns i kodfilen `mandatkedjan-huvudmannakedjor-t0.csv`.
+Alla koder finns i kodfilen `mandatkedjan-huvudmannakedjor-t0.csv`. Förkortningar i fälten för belägg:
+
+| Förkortning | Dokument |
+|---|---|
+| G-deleg | Göteborg, grundskolenämndens delegationsordning (2024-12-17 § 235, rev. 2026-06-16 § 97) |
+| G-budget | Göteborg, grundskolenämndens budget 2026 |
+| G-delår | Göteborg, grundskolenämndens delårsrapport mars 2026 |
+| A-deleg | Alingsås, barn- och ungdomsnämndens delegationsordning (2024-02-20) |
+| T-rfm | Tibro, resursfördelningsmodell förskola och skola 2026 |
+| T-deleg | Tibro, barn- och utbildningsnämndens delegationsordning (2026-11-17 § 73) |
+| T-regl | Tibro, reglemente för barn- och utbildningsnämnden (KF 2026-09-28 § 130) |
+
+Sidhänvisningar avser PDF-filens sidnummer.
 
 ---
 

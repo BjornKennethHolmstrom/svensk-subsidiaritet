@@ -13,7 +13,8 @@
 - **Authority depth can be determined for the first time.** Allocation between schools (B2) reaches depth at the committee. Follow-up (B5) reaches depth at the administration, even though formally it may not take those decisions.
 - **The protocol's first H4 flag:** in follow-up, the administration has its own resources for analysis, while principals have them in part. The flag marks something to examine; it is not evidence of nested centralisation.
 - **A flag for entrusted responsibility:** in allocation between schools, the administration takes the initiative, and it has the resources and capacity to do so.
-- **Formally, the municipalities differ most in how much is delegated to principals.** Alingsås delegates even the distribution of teaching time between year groups, which Gothenburg keeps in the committee. In Tibro, part of the allocation between schools goes through a reserve held by the administration and distributed after analysis of goal attainment.
+- **Same task, different form.** Tibro explicitly delegates measures after follow-up to the head of schools, and the administration gets formal code 2. Gothenburg has no such delegation, so the code is 0, but the administration carries out the task in practice.
+- **Formally, the municipalities also differ in how much is delegated to principals.** Alingsås and Tibro delegate even the distribution of teaching time between year groups, which Gothenburg keeps in the committee. In Tibro, part of the allocation between schools goes through a reserve held by the administration and distributed after analysis of goal attainment.
 
 ---
 
@@ -25,9 +26,9 @@ The municipalities were chosen to vary in size and because their documents are p
 |---|---|---|
 | Gothenburg | Large, about 140 municipal school units | Complete documents; included in both Schools Inspectorate reviews |
 | Alingsås | Medium, 17 schools | Delegation order with explicit decentralisation |
-| Tibro | Small | Resource allocation model for 2026 |
+| Tibro | Small | Resource allocation model, delegation order and committee rules from 2025–2026 |
 
-Three downloads failed: Tibro's delegation order and annual report, and an audit report on equitable schooling in Alingsås. They can fill the gaps in a later step.
+Two documents are still missing: Tibro's 2025 annual report and an audit report on equitable schooling in Alingsås.
 
 ## Material
 
@@ -39,6 +40,11 @@ Three downloads failed: Tibro's delegation order and annual report, and an audit
 | Alingsås | Children and youth committee's delegation order, 2024-02-20 (14 pp.) | D2 | Formal |
 | Alingsås | Provider's follow-up 2022/23, summary | – | Not coded: outside the time window, and rule 8 requires full text |
 | Tibro | Resource allocation model for preschool and school 2026, committee 2025-09-30 § 70 (16 pp.) | D2 | Formal |
+| Tibro | Children and education committee's delegation order, 2026-11-17 § 73, in force from 2026-12-01 (29 pp.) | D2 | Formal |
+| Tibro | Rules of procedure for the children and education committee, council 2026-09-28 § 130 (13 pp.) | D2 | Formal |
+| Tibro | Committee minutes 2024-06-18 | – | Not coded: outside the time window. Used to date items in the delegation order |
+
+Tibro's delegation order and rules came into force in autumn 2026, after school year 2025/26 but within time window T0. The 2024 minutes show that the items on the head of schools' quality work and measures against shortcomings (4.1, 4.2) and on internal supplementary amounts (18.7) already applied from August 2024. For the distribution of teaching time to principals (10.4), it cannot be shown that it applied before December 2026.
 
 The scope is the same as in the first application: decision types B2, B3 and B5 at levels N2–N4, and N6 for B5. That gives 60 positions per municipality and 180 in total. The level could be determined everywhere, since the municipalities' documents distinguish committee from administration. No positions had to be merged into "the provider (N2–N3)".
 
@@ -50,7 +56,7 @@ The scope is the same as in the first application: decision types B2, B3 and B5 
 |---|---|---|
 | Gothenburg | 45 of 60 | 29 of 60 |
 | Alingsås | 43 of 60 | 0 of 60 |
-| Tibro | 43 of 60 | 0 of 60 |
+| Tibro | 44 of 60 | 0 of 60 |
 
 Coverage is uneven even within Gothenburg. Follow-up at the administration is coded on all six dimensions. Allocation within the school unit (B3) above the principal is not coded at all, nor is the principal's part in allocation between school units.
 
@@ -117,13 +123,15 @@ Both flags mark something to examine, not conclusions. The H4 flag can be read i
 
 | Question | Gothenburg | Alingsås | Tibro |
 |---|---|---|---|
-| Teaching time between year groups (ch. 9 § 4 of the Education Ordinance) | Committee | Principal | Not in material |
+| Teaching time between year groups (ch. 9 § 4 of the Education Ordinance) | Committee | Principal | Principal (from December 2026) |
 | Principal's budget responsibility | School area (several units) | Results unit | Teaching and materials; administration, pupil health and principal's salary held centrally |
-| Administration's part in allocation between schools | State grants within decided projects | None | Reserve distributed after analysis of goal attainment |
-| Administration's responsibility for measures after follow-up | Accountable to the committee; summaries to be used in quality work | Must take measures and inform the committee | Head of operations fully responsible for units' results |
-| Reporting of delegated decisions | List reviewed before every meeting | Sub-delegated decisions to the committee only if it wishes | Not in material |
+| Administration's part in allocation between schools | State grants within decided projects | None | Reserve distributed after analysis of goal attainment; internal supplementary amounts |
+| Administration's mandate in follow-up (formal code) | No delegation (0) | Decides measures within the committee's frames (1) | Head of schools decides measures against shortcomings at provider level (2) |
+| Administration's responsibility for measures after follow-up | Accountable to the committee; summaries to be used in quality work | Must take measures and inform the committee | Head of schools analyses and carries out measures; head of operations fully responsible for units' results |
+| Reporting of delegated decisions | List reviewed before every meeting | Sub-delegated decisions to the committee only if it wishes | All reported; sub-delegated ones via the head of administration at the next meeting |
+| Committee's initiative | Not in material | Not in material | Rules require the committee to take initiatives; members may raise initiative matters |
 
-Two differences matter for H4. Tibro's reserve ties part of the allocation between schools to analysis at administration level, where formal capacity gets code 2. Formally, it is the closest equivalent to allocation that follows knowledge from below, but it happens above the principal. Alingsås describes itself explicitly as decentralised and delegates more to principals than Gothenburg. Without actual codes it cannot be said whether this shows in practice.
+Three differences matter for H4. The first is follow-up: Tibro has delegated to the head of schools what Gothenburg's administration does without delegation (see the candidate for version 0.5). The second is that Tibro's reserve ties part of the allocation between schools to analysis at administration level, where formal capacity gets code 2. Formally, it is the closest equivalent to allocation that follows knowledge from below, but it happens above the principal. The third is that Alingsås describes itself explicitly as decentralised and delegates more to principals than Gothenburg. Without actual codes it cannot be said whether this shows in practice.
 
 ---
 
@@ -138,17 +146,29 @@ Two differences matter for H4. Tibro's reserve ties part of the allocation betwe
 
 ## Candidate for version 0.5
 
-**Delegation and implementation.** The rule for formal mandate gives the administration code 0 when the Local Government Act prohibits delegation. But the administration may implement the committee's decisions without delegation, and much of the measures in follow-up is implementation. The proposal is that the formal code for N3 is set to 1 when a governing document from the committee (for example a guideline) instructs the administration to carry out measures, and that 0 applies only when the decision itself lies with the committee. The change does not affect version 0.4 codes retroactively.
+**Delegation and implementation.** The rule for formal mandate gives the administration code 0 when the Local Government Act prohibits delegation. But the administration may implement the committee's decisions without delegation, and much of the measures in follow-up is implementation. Tibro and Gothenburg show the problem clearly. The same kind of task, deciding on measures after follow-up, gets formal code 2 in Tibro, where it is delegated to the head of schools, and 0 in Gothenburg, where the administration carries it out within the committee's guideline. The difference in code reflects the form of the documents more than where the mandate lies. The proposal is that the formal code for N3 is set to 1 when a governing document from the committee (for example a guideline) instructs the administration to carry out measures, and that 0 applies only when the decision itself lies with the committee. The change does not affect version 0.4 codes retroactively.
 
 ---
 
 ## Next steps
 
 1. **Double-coding of Gothenburg.** A package with the relevant pages and a checklist for the 29 actual and the 15 municipality-specific formal positions.
-2. **Actual evidence for Alingsås and Tibro**: annual reports 2025, Tibro's delegation order, and audit reports.
+2. **Actual evidence for Alingsås and Tibro**: annual reports 2025, committee minutes from 2025–2026, and audit reports. Tibro's 2024 minutes show delegated decisions reported at every meeting and internal control including an annual revision of the allocation model; equivalent minutes within T0 would give actual codes for the committee.
 3. **Independent evidence for Gothenburg**: the Schools Inspectorate's decision after the 2025 provider review.
 
-All codes are in the coding file `mandatkedjan-huvudmannakedjor-t0.csv`.
+All codes are in the coding file `mandatkedjan-huvudmannakedjor-t0.csv`. Abbreviations in the evidence fields:
+
+| Abbreviation | Document |
+|---|---|
+| G-deleg | Gothenburg, compulsory school committee's delegation order (2024-12-17 § 235, rev. 2026-06-16 § 97) |
+| G-budget | Gothenburg, compulsory school committee's budget 2026 |
+| G-delår | Gothenburg, compulsory school committee's interim report March 2026 |
+| A-deleg | Alingsås, children and youth committee's delegation order (2024-02-20) |
+| T-rfm | Tibro, resource allocation model for preschool and school 2026 |
+| T-deleg | Tibro, children and education committee's delegation order (2026-11-17 § 73) |
+| T-regl | Tibro, rules of procedure for the children and education committee (council 2026-09-28 § 130) |
+
+Page references are to the PDF file's page numbers.
 
 ---
 
