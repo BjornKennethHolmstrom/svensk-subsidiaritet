@@ -138,7 +138,7 @@ Together the flags show an administration that has taken over initiative and cap
 | Reporting of delegated decisions | List reviewed before every meeting | Sub-delegated decisions to the committee only if it wishes | All reported; sub-delegated ones via the head of administration at the next meeting |
 | Committee's initiative | Not in material | Not in material | Rules require the committee to take initiatives; members may raise initiative matters |
 
-Three differences matter for H4. The first is follow-up: Tibro has delegated to the head of schools what Gothenburg's administration does on the basis of an instruction (see candidate 1 for version 0.5). The second is that Tibro's reserve ties part of the allocation between schools to analysis at administration level, where formal capacity gets code 2. Formally, it is the closest equivalent to allocation that follows knowledge from below, but it happens above the principal. The third is that Alingsås describes itself explicitly as decentralised and delegates more to principals than Gothenburg. Without actual codes it cannot be said whether this shows in practice.
+Three differences matter for H4. The first is follow-up: Tibro has delegated to the head of schools what Gothenburg's administration does on the basis of an instruction (see the proposals for version 0.5). The second is that Tibro's reserve ties part of the allocation between schools to analysis at administration level, where formal capacity gets code 2. Formally, it is the closest equivalent to allocation that follows knowledge from below, but it happens above the principal. The third is that Alingsås describes itself explicitly as decentralised and delegates more to principals than Gothenburg. Without actual codes it cannot be said whether this shows in practice.
 
 ---
 
@@ -176,7 +176,7 @@ Three objections had support in the rules and led to changed codes: the committe
 
 Claude kept its codes where the quotes did not support the lower code, among them the administration's resources and capacity in allocation between schools. The budget states explicitly that the analysis of conditions has formed the basis for the allocation it describes.
 
-**What it means.** With quotes required, agreement rises clearly. Formal codes are now above the 0.67 threshold. Actual codes are below it. The difference between coders is systematic: ChatGPT demands more before a municipality's own description of its work counts as evidence that something is exercised. This is a question of how the protocol should treat self-reporting (D3), not random noise. It needs to be settled in the next protocol version before the provider chains' actual codes can be used as more than a profile.
+**What it means.** Agreement rises clearly in the second round. Formal codes are now above the 0.67 threshold, actual codes below it. The rounds used different second coders, so the improvement cannot be attributed to the quote requirement alone. The difference between Claude and ChatGPT has a direction: ChatGPT demands more before a municipality's own description of its work counts as evidence that something is exercised. That is a plausible explanation, but the differences may also stem from how the coders read the scope of the dimensions and the line between 1 and 2. The question needs to be settled in the next protocol version before the provider chains' actual codes can be used as more than a profile.
 
 The changes affected the flags. The H4 flag and the flag for entrusted responsibility in allocation between schools remain. A new flag for entrusted responsibility in follow-up was added, since the committee's actual accountability was lowered.
 
@@ -188,24 +188,21 @@ The comparison of all three coders is in `mandatkedjan-huvudmannakedjor-t0-dubbe
 
 - **Actual codes below the threshold.** The formal codes are confirmed. The actual codes are adjudicated but do not reach the agreement threshold.
 - **Self-reporting.** Gothenburg's actual codes rest almost entirely on the administration's own documents (D3). They show what the administration does and says it does, not how principals experience it. Independent evidence, such as the Schools Inspectorate's 2025 decision for Gothenburg, would raise confidence.
+- **Version of the delegation order.** Gothenburg's delegation order was coded in the version revised in June 2026, after the March 2026 interim report. The cited items have not been checked against the December 2024 version, which applied during the period.
 - **Blind coding.** The budget and interim report mention attainment results in passing. No codes rest on them, but rule 7 was not fully kept.
 - **Alingsås and Tibro** cannot be compared with Gothenburg on the actual side.
 
 ---
 
-## Candidates for version 0.5
+## Proposals for version 0.5
 
-**1. Delegation, instruction and implementation.** Tibro delegates decisions on measures after follow-up to the head of schools and gets formal code 2. Gothenburg gives the administration the same task through an instruction to carry out the provider's tasks in practice, and gets 1. Alingsås lets the head of administration decide on measures within the committee's frames, and also gets 1. The rule for formal mandate treats instructions and implementation only indirectly, and Claude missed Gothenburg's instruction in the first coding. The proposal is that the rule states explicitly that a governing document from the committee instructing the administration to carry out the provider's tasks gives formal code 1 for N3, even when the Local Government Act prohibits delegating the matter itself, and that 2 requires delegation of the decision.
-
-**2. Self-reporting as evidence of exercise.** Rule 2 allows actual code 2 from D3 evidence that shows exercise. It does not say how a municipality's own description of its work should be weighed. The proposal is that actual code 2 from self-reporting requires the document to describe a decision carried out or a concrete consequence, not just an ongoing process, and that confidence is then at most Medium. The requirement of a verbatim quote for every actual code should also be written into the protocol, since it was what raised agreement.
-
-The changes do not affect version 0.4 codes retroactively.
+Two proposals came out of this application: to distinguish delegation, instruction and implementation, and to tighten how self-reporting counts as evidence. After external review they have been worked, in refined form, into the [draft of version 0.5](/evidens/datamodeller/matt/mandatkedjan/). The draft starts from the room for action a governing document gives rather than what it is called, splits D3 into direct traces and the operation's own description, and adds rules on control over shared resources and on temporal correspondence.
 
 ---
 
 ## Next steps
 
-1. **Version 0.5 of the protocol** with the two candidates above, and a new double-coding of Gothenburg's actual codes under it.
+1. **Test the version 0.5 draft** by recoding Gothenburg and having ChatGPT double-code again, so that the effect of the rules can be separated from the effect of changing coder.
 2. **Actual evidence for Alingsås and Tibro**: annual reports 2025, committee minutes from 2025–2026, and audit reports. Tibro's 2024 minutes show delegated decisions reported at every meeting and internal control including an annual revision of the allocation model; equivalent minutes within T0 would give actual codes for the committee.
 3. **Independent evidence for Gothenburg**: the Schools Inspectorate's decision after the 2025 provider review.
 

@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.4, frozen 20 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), where agreement between coders was too low. Version 0.4 builds on that experience and on external review. The first application has been recoded and double-coded under version 0.4, with agreement above the threshold for formal codes and at the threshold for actual codes. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
+**Status: version 0.4, frozen 20 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), where agreement between coders was too low. Version 0.4 builds on that experience and on external review. The first application has been recoded and double-coded under version 0.4, with agreement above the threshold for formal codes and at the threshold for actual codes. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed. A draft of version 0.5 is further down the page; it does not apply until tested and frozen.
 
 ---
 
@@ -348,6 +348,87 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 
 ---
 
+## Version 0.5, draft
+
+**Status: draft, not frozen.** The changes build on the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/), their two double-codings and an external review. They do not apply until tested and frozen; until then version 0.4 applies. The revision is kept limited. The dimensions, the code scale, the main threshold for authority depth and the exploratory status of the flags are unchanged.
+
+### 1. Formal mandate by room for action, not by document form
+
+The rule for formal mandate starts from the independent room for action a governing document gives, whether it is called delegation, instruction or assignment. Otherwise the protocol measures how power is transferred, not what is transferred.
+
+| Formal construction | Formal M |
+|---|---|
+| Independent decision-making power within the decision type | 2 |
+| Limited or conditional decision-making power, for example within frames the committee has set | 1 |
+| Pure implementation of decisions taken at another level | 0 |
+| Assignment to perform a function, without the decision-making power being stated | X |
+
+An explicit delegation can thus give 1 if it is heavily limited, and an instruction can give 0, 1 or 2. The Local Government Act's prohibition on delegation still applies. When the matter concerns the operation's goals, direction, scope or quality, N3 can get at most 1, and only if a governing document gives the administration decision-making power over measures within the committee's decisions. The same rule applies to formal accountability.
+
+**Subtasks within B5.** Follow-up, analysis and decisions on measures can sit at different levels at the same time. B5 is not split into several decision types. But where it affects the code, the note states which subtask the evidence concerns: follow-up, analysis or measure.
+
+**Negative gap.** A negative gap means that more is exercised at a level than the governing documents assign. It is not evidence that anyone has exceeded their powers. It can stem from implementation, unstated delegation or incomplete governing documents.
+
+### 2. Evidence of actual exercise, per dimension
+
+D3 is split into two types:
+
+| Code | Type | Confidence |
+|---|---|---|
+| D3a | Direct traces of the operation: minutes, decisions, completed reallocations, documented measures | Can be High for what the document shows |
+| D3b | The operation's own description of its work, for example in an interim report | At most Medium |
+
+Committee minutes are strong evidence that a decision was taken, even though they do not show its effect.
+
+Actual code 2 requires that the evidence shows exercise according to the dimension's own criterion:
+
+| Dimension | What evidences exercise |
+|---|---|
+| M | Documented decisions taken at the level |
+| I | Material actually used in decisions or follow-up |
+| R | Staff, time or support the level controls and uses for the decision type (see point 4) |
+| K | An established analytical function whose work influences decisions |
+| In | Own, documented initiatives, even if they have not yet led to decisions |
+| A | Follow-up that leads to documented measures |
+
+The strength of the code and the confidence of the evidence are still assessed separately. Uncertainty gives lower confidence or X, not automatically code 1. Code 1 means that the dimension is partly present.
+
+### 3. Quotes and rationale
+
+Every actual code other than X is given with a verbatim quote of at most 20 words, a page number and a short rationale linking the quote to level, decision type and dimension: evidence, interpretation, code. A correct quote can still be used for a wrong conclusion, and the rationale makes it testable.
+
+### 4. Control over shared resources
+
+R gets actual code 2 when the level has, in the main, independent control over the resources for the decision type, even if they are shared or the staff are employed at another level. What matters is who decides what the resources are used for. If the level can only receive what another level chooses to produce, the code is at most 1.
+
+The reason is that whoever controls the production of knowledge can control the room for decisions without formally taking them. The rule makes this visible in the protocol.
+
+### 5. Temporal correspondence
+
+Formal and actual codes may be paired in derived measures (gaps, flags, authority depth) only when the material concerns overlapping periods. Being in the same time window is not enough. For each governing document, the version in force during the period is stated. If the document was revised after the period, the earlier version is used, or the cited items are checked against it.
+
+### 6. Agreement and discrimination
+
+A protocol must both give similar codes across coders and distinguish between different institutional conditions. Each revision therefore reports, in addition to alpha per dimension, how actual codes are distributed over 0, 1, 2 and X. A revision that raises agreement by making 2s and 0s disappear has not succeeded. If actual 2s and 0s together make up less than a tenth of the coded positions, this is reported and it is tested whether the scale still distinguishes between levels.
+
+### Testing before freezing
+
+1. The Gothenburg chain is recoded under version 0.5 and double-coded. The same second coder as in the second round (ChatGPT) is used, so that the effect of the rules can be separated from the effect of changing coder. That was not possible between the first two rounds.
+2. The rules are tested on material not coded before, for example actual evidence for Alingsås or Tibro.
+3. Agreement per dimension and the distribution of codes are reported.
+
+### Expected consequences for Gothenburg's codes
+
+- The committee's actual resources for allocation between schools and for follow-up are coded 2 today. Under point 4 they fall to 1 unless it can be shown that the committee itself commissions and directs the analytical work. The material shows the administration choosing what is analysed.
+- The administration's formal mandate in follow-up (1) should stand under point 1.
+- Gothenburg's delegation order was coded in the version revised in June 2026, after the March 2026 interim report. Under point 5 the cited items are to be checked against the December 2024 version.
+
+### Noted for later
+
+If point 4 works, *knowledge dependence* could become a derived measure of its own: a level that formally decides but depends on the analysis another level chooses to produce. This connects to a wider question for the whole of Svensk Subsidiaritet: does shared capacity build independence at other levels, or does it build dependence?
+
+---
+
 ## Known limitations
 
 - **The teacher and pupil levels** are hard to reach through documents. There the coding relies on surveys and reviews, and many codes will be X.
@@ -371,6 +452,8 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 ---
 
 ## Changelog
+
+**Version 0.5 (draft, December 2026).** After the provider chains, their two double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution.
 
 **Version 0.4 (frozen 20 December 2026).** Revised after the first application and its double-coding, and after external review:
 - A line for code 2 in type chains, tied to the share of providers; spread mandatory when the source states a share.

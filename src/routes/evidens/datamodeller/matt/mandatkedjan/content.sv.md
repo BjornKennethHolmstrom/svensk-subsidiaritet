@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.4, fryst 20 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), där samstämmigheten mellan kodare blev för låg. Version 0.4 bygger på de erfarenheterna och på extern granskning. Den första tillämpningen har kodats om och dubbelkodats enligt version 0.4, med samstämmighet över tröskeln för formella koder och vid tröskeln för faktiska. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
+**Status: version 0.4, fryst 20 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), där samstämmigheten mellan kodare blev för låg. Version 0.4 bygger på de erfarenheterna och på extern granskning. Den första tillämpningen har kodats om och dubbelkodats enligt version 0.4, med samstämmighet över tröskeln för formella koder och vid tröskeln för faktiska. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde. Ett utkast till version 0.5 finns längre ned på sidan; det gäller inte förrän det har prövats och frysts.
 
 ---
 
@@ -348,6 +348,87 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 
 ---
 
+## Version 0.5, utkast
+
+**Status: utkast, inte fryst.** Ändringarna bygger på [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/), deras två dubbelkodningar och en extern granskning. De gäller inte förrän de har prövats och frysts, och till dess gäller version 0.4. Revisionen hålls avgränsad. Dimensionerna, kodskalan, huvudtröskeln för auktoritetsdjup och flaggornas explorativa status är oförändrade.
+
+### 1. Formellt mandat efter handlingsutrymme, inte efter dokumentets form
+
+Regeln för formellt mandat utgår från vilket självständigt handlingsutrymme ett styrdokument ger, oavsett om det kallas delegering, instruktion eller uppdrag. Annars mäter protokollet hur makten överförs, inte vad som överförs.
+
+| Formell konstruktion | Formell M |
+|---|---|
+| Självständig beslutanderätt inom beslutstypen | 2 |
+| Begränsad eller villkorad beslutanderätt, till exempel inom ramar som nämnden beslutat | 1 |
+| Ren verkställighet av beslut som fattas på en annan nivå | 0 |
+| Uppdrag att utföra en funktion, utan att beslutanderätten framgår | X |
+
+En uttrycklig delegering kan alltså ge 1 om den är kraftigt begränsad, och en instruktion kan ge 0, 1 eller 2. Kommunallagens delegeringsförbud gäller fortfarande. När frågan gäller verksamhetens mål, inriktning, omfattning eller kvalitet kan N3 få högst 1, och bara om ett styrdokument ger förvaltningen beslutanderätt över åtgärder inom nämndens beslut. Samma regel gäller formellt ansvar.
+
+**Deluppgifter inom B5.** Uppföljning, analys och beslut om åtgärder kan ligga på olika nivåer samtidigt. B5 delas inte i flera beslutstyper. Men när det påverkar koden anges i noteringen vilken deluppgift belägget gäller: uppföljning, analys eller åtgärd.
+
+**Negativt gap.** Ett negativt gap betyder att mer utövas på nivån än styrdokumenten tilldelar. Det är inte belägg för att någon har överskridit sina befogenheter. Det kan bero på verkställighet, outtalad delegering eller ofullständiga styrdokument.
+
+### 2. Belägg för faktiskt utövande, per dimension
+
+D3 delas i två typer:
+
+| Kod | Typ | Säkerhet |
+|---|---|---|
+| D3a | Direkta spår av verksamheten: protokoll, beslut, genomförda omfördelningar, dokumenterade åtgärder | Kan bli Hög för det dokumentet visar |
+| D3b | Verksamhetens egen beskrivning av sitt arbete, till exempel i en delårsrapport | Högst Medel |
+
+Ett nämndprotokoll är ett starkt belägg för att ett beslut har fattats, även om det inte visar vilken verkan beslutet fick.
+
+Faktisk kod 2 kräver att belägget visar utövande enligt dimensionens eget kriterium:
+
+| Dimension | Vad som belägger utövande |
+|---|---|
+| M | Dokumenterade beslut som fattats på nivån |
+| I | Underlag som faktiskt används i beslut eller uppföljning |
+| R | Personal, tid eller stöd som nivån förfogar över och använder för beslutstypen (se punkt 4) |
+| K | En etablerad funktion för analys vars arbete påverkar beslut |
+| In | Egna, dokumenterade initiativ, även om de ännu inte har lett till beslut |
+| A | Uppföljning som leder till dokumenterade åtgärder |
+
+Kodens styrka och beläggets säkerhet bedöms fortfarande var för sig. Osäkerhet ger lägre säkerhet eller X, inte automatiskt kod 1. Kod 1 betyder att dimensionen är delvis närvarande.
+
+### 3. Citat och motivering
+
+Varje faktisk kod som inte är X anges med ett ordagrant citat på högst 20 ord, sidnummer och en kort motivering som kopplar citatet till nivå, beslutstyp och dimension: belägg, tolkning, kod. Ett korrekt citat kan fortfarande användas för en felaktig slutsats, och motiveringen gör den prövbar.
+
+### 4. Kontroll över gemensamma resurser
+
+R får faktisk kod 2 när nivån i huvudsak självständigt förfogar över resurserna för beslutstypen, även om de är gemensamma eller personalen är anställd på en annan nivå. Avgörande är vem som bestämmer vad resurserna används till. Kan nivån bara ta emot det som en annan nivå väljer att ta fram blir koden högst 1.
+
+Skälet är att den som styr kunskapsproduktionen kan styra beslutsutrymmet utan att formellt fatta besluten. Regeln gör det synligt i protokollet.
+
+### 5. Tidsmässig överensstämmelse
+
+Formella och faktiska koder får paras ihop i härledda mått (gap, flaggor, auktoritetsdjup) bara när underlagen gäller överlappande perioder. Att båda ligger i samma tidsfönster räcker inte. För varje styrdokument anges vilken version som gällde under perioden. Har dokumentet reviderats efter perioden ska den tidigare versionen användas, eller de citerade punkterna kontrolleras mot den.
+
+### 6. Samstämmighet och särskiljningsförmåga
+
+Ett protokoll ska både ge liknande koder hos olika kodare och skilja mellan olika institutionella förhållanden. Varje revision redovisar därför, utöver alfa per dimension, hur de faktiska koderna fördelar sig på 0, 1, 2 och X. En revision som höjer samstämmigheten genom att tvåor och nollor försvinner har inte lyckats. Är andelen faktiska tvåor och nollor tillsammans under en tiondel av de kodade positionerna ska det redovisas och prövas om skalan fortfarande skiljer mellan nivåer.
+
+### Prövning före frysning
+
+1. Göteborgskedjan kodas om enligt version 0.5 och dubbelkodas. Samma andrakodare som i den andra omgången (ChatGPT) används, så att effekten av reglerna kan skiljas från effekten av att byta kodare. Det gick inte mellan de två första omgångarna.
+2. Reglerna prövas på material som inte kodats tidigare, till exempel faktiska underlag för Alingsås eller Tibro.
+3. Samstämmighet per dimension och kodernas fördelning redovisas.
+
+### Väntade följder för Göteborgs koder
+
+- Nämndens faktiska resurser för fördelningen mellan skolor och för uppföljningen har i dag kod 2. Enligt punkt 4 sjunker de till 1, om det inte kan beläggas att nämnden själv beställer och styr analysarbetet. Underlaget visar att förvaltningen väljer vad som analyseras.
+- Förvaltningens formella mandat i uppföljningen (1) bör stå sig enligt punkt 1.
+- Göteborgs delegationsordning kodades i den version som reviderades i juni 2026, efter delårsrapporten från mars 2026. Enligt punkt 5 ska de citerade punkterna kontrolleras mot versionen från december 2024.
+
+### Noterat för senare
+
+Om punkt 4 visar sig fungera kan *kunskapsberoende* bli ett eget härlett mått: en nivå som formellt beslutar men är beroende av den analys en annan nivå väljer att ta fram. Det knyter an till en bredare fråga för hela Svensk Subsidiaritet: bygger gemensam kapacitet självständighet på andra nivåer, eller bygger den beroende?
+
+---
+
 ## Kända begränsningar
 
 - **Lärar- och elevnivåerna** når man knappt med dokument. Där bygger kodningen på enkäter och granskningar, och många koder blir X.
@@ -371,6 +452,8 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 ---
 
 ## Ändringslogg
+
+**Version 0.5 (utkast, december 2026).** Efter huvudmannakedjorna, deras två dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning.
 
 **Version 0.4 (fryst 20 december 2026).** Reviderad efter den första tillämpningen och dess dubbelkodning, och efter extern granskning:
 - Gräns för kod 2 i typkedjor, knuten till andelen huvudmän; spridning obligatoriskt när källan anger en andel.
