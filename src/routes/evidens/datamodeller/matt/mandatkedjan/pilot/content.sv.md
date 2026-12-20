@@ -120,6 +120,15 @@ Samma tolv positioner kodades på nytt av ChatGPT och DeepSeek, i nya chattar, m
 
 Protokollet frystes som version 0.3 den 20 december 2026.
 
+## Kontroll mot fulltexten
+
+När rapporten senare kunde läsas i fulltext kontrollerades utdragen E1–E11. Sidhänvisningarna stämmer. Två fel hittades:
+
+- **Uppgiften om rektorernas tjänstetid** (omkring 70 procent kortare än fem år) kommer från en annan granskning, Skolinspektionens *Helhet i utbildningen på gymnasiets yrkesprogram* (2017), som rapporten citerar på s. 33. Den är alltså inte granskningens egen iakttagelse, och positionen rektor, kapacitet för fördelning inom enheten borde ha kodats X.
+- **Om Jämtlands gymnasieförbund** innehåller fulltexten mer än sammanfattningen gav: en fördelningsmodell i tre delar där rektorernas bedömning av resursbehov ingår (s. 16), ett eget undervisningsmaterial (s. 18) och en målstruktur där analys lett till åtgärder (s. 24). Den låga täckningen för förbundet berodde alltså delvis på brist 8, inte bara på brist 7.
+
+Pilotkodningen har inte ändrats i efterhand. Felen redovisas här.
+
 ## Vad materialet antydde, utan att det räknas som resultat
 
 Mönstret i punkt 5 är det mest intressanta som kom fram, och det ska prövas i den skarpa kodningen, inte dras som slutsats här. Om det håller visar det att decentraliseringens problem inte bara är att mandat fastnar ovanför (H4). Ansvar kan också skjutas nedåt utan att kapacitet och stöd följer med. Det stämmer med det rekursiva testets grundfråga i [skolfallet](/evidens/fall/sverige/skoldecentralisering/), men från andra hållet.

@@ -120,6 +120,15 @@ The same twelve positions were recoded by ChatGPT and DeepSeek, in new chats, wi
 
 The protocol was frozen as version 0.3 on 20 December 2026.
 
+## Check against the full text
+
+When the report could later be read in full, excerpts E1–E11 were checked. The page references hold. Two errors were found:
+
+- **The figure on principals' tenure** (about 70 per cent less than five years) comes from another review, the Schools Inspectorate's *Helhet i utbildningen på gymnasiets yrkesprogram* (2017), which the report cites on p. 33. It is therefore not the review's own finding, and the position principal, capacity for allocation within the unit should have been coded X.
+- **On the Jämtland federation** the full text contains more than the summary gave: an allocation model in three parts that includes principals' assessment of resource needs (p. 16), its own teaching material (p. 18) and a goal structure where analysis led to measures (p. 24). The federation's low coverage was thus partly due to weakness 8, not only weakness 7.
+
+The pilot coding has not been changed afterwards. The errors are reported here.
+
 ## What the material hinted at, without counting as a result
 
 The pattern in point 5 is the most interesting thing that emerged, and it should be tested in the real coding, not drawn as a conclusion here. If it holds, the problem with decentralisation is not only that mandates get stuck above (H4). Responsibility can also be pushed down without capacity and support following. That fits the core question of the recursive test in the [school case](/evidens/fall/sverige/skoldecentralisering/), but from the other direction.

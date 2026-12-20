@@ -306,6 +306,8 @@ Protokollet ger indikatorer för de [övergångsdalar](/overgang/overgangsdalen/
 
 Den första tillämpningen efter frysningen bygger på underlag som andra redan har samlat in. Den görs som andrahandsanalys och redovisas som sådan.
 
+**Genomförd i december 2026, ännu inte dubbelkodad.** Resultaten finns under [första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Skolverkets kartläggning från 2018 kodades inte, eftersom urvalet var avsiktligt.
+
 - Skolinspektionens kvalitetsgranskningar [*Huvudmannens styrning av grundskolan*](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2015/huvudmannens-styrning/slutrapport---huvudmannens-styrning-av-grundskolan.pdf) (2015:01) och granskningen av [huvudmannens styrning genom delegering och uppföljning](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2021/huvudmannens-styrning/hm-styrning-rapport.pdf) (2021).
 - Skolverkets [kartläggning av huvudmäns arbete med den lokala styrningen](https://skolverket.se/download/18.6bfaca41169863e6a65d3cb/1553967992536/pdf396) (2018).
 - IFAU:s analys av kommunala skolplaner i [rapport 2014:25](https://www.ifau.se/globalassets/pdf/se/2014/r-2014-25-decentralisering-skolval-och-friskolor.pdf), för T-1.
