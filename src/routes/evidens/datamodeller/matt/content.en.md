@@ -9,7 +9,7 @@ These are the project's own operationalizations of concepts that would otherwise
 ## Built so far
 
 ### [The Chain of Mandates →](/evidens/datamodeller/matt/mandatkedjan/)
-Protocol and codebook for mapping mandate, information, resources, capacity, initiative and accountability level by level in a governance chain. Decision proximity and authority depth are calculated from the same coding. Version 0.1, draft before freezing.
+Protocol and codebook for mapping mandate, information, resources, capacity, initiative and accountability level by level in a governance chain. Decision proximity and authority depth are calculated from the same coding. Version 0.2, draft before pilot.
 
 ### [Decision Proximity →](/evidens/datamodeller/matt/beslutsnarhet/)
 The actual distance between a decision and the people affected by it — as distinct from jurisdiction size or formal responsibility. The corpus's single highest-priority measurement gap.
