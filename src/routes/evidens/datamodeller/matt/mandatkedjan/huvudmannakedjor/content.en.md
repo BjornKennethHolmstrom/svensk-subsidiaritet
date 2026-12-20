@@ -2,13 +2,13 @@
 
 ## Gothenburg, Alingsås and Tibro, school year 2025/26 (T0)
 
-**Status: coded under [version 0.4](/evidens/datamodeller/matt/mandatkedjan/), one coder, not double-coded.** The results are preliminary until double-coding is done. This is the second application. The [first](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/) showed that national reviews give only a coarse profile, and that H4 needs the municipalities' own documents.
+**Status: coded under [version 0.4](/evidens/datamodeller/matt/mandatkedjan/), double-coded by DeepSeek without acceptable agreement.** The results are preliminary. See the section on double-coding. This is the second application. The [first](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/) showed that national reviews give only a coarse profile, and that H4 needs the municipalities' own documents.
 
 ---
 
 ## In brief
 
-- **Gothenburg** can be coded on both sides. 29 of 60 actual positions have a code, against 16 of 60 in the 2020/21 type chain. There are 16 actual 2s, against a single one in the type chain.
+- **Gothenburg** can be coded on both sides. 32 of 60 actual positions have a code, against 16 of 60 in the 2020/21 type chain. There are 17 actual 2s, against a single one in the type chain.
 - **Alingsås and Tibro** can only be coded formally. The material contains no document within the time window that shows how the mandates are used.
 - **Authority depth can be determined for the first time.** Allocation between schools (B2) reaches depth at the committee. Follow-up (B5) reaches depth at the administration, even though formally it may not take those decisions.
 - **The protocol's first H4 flag:** in follow-up, the administration has its own resources for analysis, while principals have them in part. The flag marks something to examine; it is not evidence of nested centralisation.
@@ -54,7 +54,7 @@ The scope is the same as in the first application: decision types B2, B3 and B5 
 
 | Municipality | Formal codes | Actual codes |
 |---|---|---|
-| Gothenburg | 45 of 60 | 29 of 60 |
+| Gothenburg | 45 of 60 | 32 of 60 |
 | Alingsås | 43 of 60 | 0 of 60 |
 | Tibro | 44 of 60 | 0 of 60 |
 
@@ -82,7 +82,7 @@ In practice the principal gets 1 on mandate, resources and accountability. Schoo
 
 This is where the difference from the type chain is largest. The administration gets 2 on all six dimensions. It is introducing a common structure for school units' quality work, has issued new instructions for extraordinary interventions in individual schools (HEIS), and leads development dialogues with principals. Since the turn of the year it has its own research and development unit with PhD-holding senior teachers. The 2025 quality analysis of mathematics directs the 2026 dialogues, so the analysis influences decisions.
 
-The committee gets 2 on mandate, information and accountability. It adopted a guideline for quality work in 2023, makes its own quality visits to schools, and the Schools Inspectorate's review of the provider was closed in March 2026 after measures were taken. Initiative gets 1: the interim report lists a single assignment from the committee itself, concerning a school building.
+The committee gets 2 on mandate, information, resources and accountability. The resources are the administration's, which compiles the material and organises the quality visits for the committee. The committee adopted a guideline for quality work in 2023, makes its own quality visits to schools, and the Schools Inspectorate's review of the provider was closed in March 2026 after measures were taken. Capacity and initiative get 1. The quality visits recur every spring, but the analysis is done by the administration. The interim report lists a single assignment from the committee itself, concerning a school building.
 
 Principals get 1 on mandate, resources, capacity and accountability. The structure of their quality work is set by the administration, analytical support comes from there, and the development dialogues involve selected principals without reported consequences.
 
@@ -90,7 +90,7 @@ Principals get 1 on mandate, resources, capacity and accountability. The structu
 
 ### Pupils (N6)
 
-The committee's quality visits in 2026 are to include dialogue with pupils, and the annual dialogue with the youth council has led to changes. The changes concern the youth council election, not school quality. Initiative gets 1 with low confidence. Pupil councils or other forms of pupils' collective influence at school level are not mentioned in the material, which gives X, not 0.
+The committee's quality visits in 2026 are to include dialogue with pupils, and the annual dialogue with the youth council has led to changes. The changes concern the youth council election, not school quality. Initiative gets 1 with low confidence. Mandate gets 0, since decisions on follow-up are taken by committee and administration, and the dialogue is consultation. Pupil councils or other forms of pupils' collective influence at school level are not mentioned in the material, which gives X, not 0.
 
 ---
 
@@ -102,7 +102,7 @@ The committee's quality visits in 2026 are to include dialogue with pupils, and 
 |---|---|---|---|---|
 | B2 | 2 2 2 1 | 1 1 2 2 | 1 X X X | N2, but N4 is undetermined (interval N2–N4) |
 | B3 | 1 X X X | 0 X X X | 2 1 1 X | Not determinable |
-| B5 | 2 2 X 1 | 0 2 2 2 | 2 1 1 X | N3 |
+| B5 | 2 2 2 1 | 0 2 2 2 | 2 1 1 X | N3 (also reached at N2) |
 
 With the threshold two of four, B5 is still N3. With four of four, no depth is reached.
 
@@ -135,9 +135,41 @@ Three differences matter for H4. The first is follow-up: Tibro has delegated to 
 
 ---
 
+## Double-coding
+
+DeepSeek coded all 60 positions for Gothenburg blind, with the full relevant pages as material.
+
+| | Same | Alpha, X as category | Alpha, X as missing |
+|---|---|---|---|
+| Formal codes | 40 of 60 | 0.54 | 0.75 |
+| Actual codes | 19 of 60 | 0.01 | 0.06 |
+
+Agreement on actual codes is in practice zero. The main cause is that DeepSeek set X on only 2 positions, against Claude's 31. Where both set a code they agreed in 17 of 29 cases, and in 11 of the 12 disagreements DeepSeek gave the higher code. Several of DeepSeek's codes break the protocol's rules:
+
+- Five actual codes rest only on the delegation order, which rule 1 forbids.
+- Four zeros lack evidence of absence, for example "the material does not show that the principal can raise the issue". That should give X.
+- One reference is to page 33 of the budget. The budget has 21 pages.
+- The principal's positions in follow-up get 2 with reference to page 26 of the interim report, which describes how fixed costs constrain principals.
+
+Formally, DeepSeek departs mainly where the delegation order gives the administration or the principal part of the decision (state grants, the school area's budget, teaching time between year groups), and where the rule on formal accountability above the deciding level gives 1.
+
+**Adjudication.** Three of DeepSeek's objections had support in the rules, and Claude's codes were changed:
+
+- The committee's resources in follow-up got 2, on the same grounds as its resources for allocation between schools. Claude had coded the two differently.
+- The committee's capacity in follow-up got 1. DeepSeek proposed 2.
+- Pupils' mandate in follow-up got 0 under the rule on occasional participation.
+
+The changes do not affect the flags. Authority depth for follow-up is now also reached at the committee, but the lowest depth is still the administration.
+
+**What it means.** Here the double-coding mainly tests the second coder, not the protocol. A low alpha caused by rule breaches says little about how stable the codes are. But it does mean Claude's codes are not confirmed. A new round will use a package that requires a verbatim quote for every actual code and states explicitly that X is normal. If agreement is low even then, the protocol's rules for actual codes in provider chains need revisiting.
+
+The comparison is in `mandatkedjan-huvudmannakedjor-t0-dubbelkodning.csv`.
+
+---
+
 ## What the material cannot say
 
-- **One coder.** All codes are Claude's. The first application showed agreement on actual codes at the threshold. The results should be double-coded before they are used.
+- **Unconfirmed codes.** The codes are Claude's, adjusted on three points. Double-coding gave no acceptable agreement on actual codes.
 - **Self-reporting.** Gothenburg's actual codes rest almost entirely on the administration's own documents (D3). They show what the administration does and says it does, not how principals experience it. Independent evidence, such as the Schools Inspectorate's 2025 decision for Gothenburg, would raise confidence.
 - **Blind coding.** The budget and interim report mention attainment results in passing. No codes rest on them, but rule 7 was not fully kept.
 - **Alingsås and Tibro** cannot be compared with Gothenburg on the actual side.
@@ -152,7 +184,7 @@ Three differences matter for H4. The first is follow-up: Tibro has delegated to 
 
 ## Next steps
 
-1. **Double-coding of Gothenburg.** A package with the relevant pages and a checklist for the 29 actual and the 15 municipality-specific formal positions.
+1. **New double-coding of Gothenburg** with the package that requires quotes, preferably by a model other than DeepSeek.
 2. **Actual evidence for Alingsås and Tibro**: annual reports 2025, committee minutes from 2025–2026, and audit reports. Tibro's 2024 minutes show delegated decisions reported at every meeting and internal control including an annual revision of the allocation model; equivalent minutes within T0 would give actual codes for the committee.
 3. **Independent evidence for Gothenburg**: the Schools Inspectorate's decision after the 2025 provider review.
 

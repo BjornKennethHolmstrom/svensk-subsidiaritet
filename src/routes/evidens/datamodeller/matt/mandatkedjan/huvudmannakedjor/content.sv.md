@@ -2,13 +2,13 @@
 
 ## Göteborg, Alingsås och Tibro, läsåret 2025/26 (T0)
 
-**Status: kodad enligt [version 0.4](/evidens/datamodeller/matt/mandatkedjan/), en kodare, inte dubbelkodad.** Resultaten är preliminära tills dubbelkodningen är gjord. Det här är den andra tillämpningen. Den [första](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/) visade att nationella granskningar bara ger en grov profil och att H4 kräver kommunernas egna dokument.
+**Status: kodad enligt [version 0.4](/evidens/datamodeller/matt/mandatkedjan/), dubbelkodad av DeepSeek utan godtagbar samstämmighet.** Resultaten är preliminära. Se avsnittet om dubbelkodning. Det här är den andra tillämpningen. Den [första](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/) visade att nationella granskningar bara ger en grov profil och att H4 kräver kommunernas egna dokument.
 
 ---
 
 ## Kort sagt
 
-- **Göteborg** går att koda i båda leden. 29 av 60 faktiska positioner har kod, mot 16 av 60 i typkedjan 2020/21. Det finns 16 faktiska tvåor, mot en enda i typkedjan.
+- **Göteborg** går att koda i båda leden. 32 av 60 faktiska positioner har kod, mot 16 av 60 i typkedjan 2020/21. Det finns 17 faktiska tvåor, mot en enda i typkedjan.
 - **Alingsås och Tibro** går bara att koda formellt. Underlaget innehåller inget dokument inom tidsfönstret som visar hur mandaten används.
 - **Auktoritetsdjupet går att bestämma för första gången.** Fördelningen mellan skolor (B2) når djup på nämnden. Uppföljningen (B5) når djup på förvaltningen, trots att den formellt inte får fatta besluten där.
 - **Protokollets första H4-flagga:** i uppföljningen har förvaltningen egna resurser för analys, medan rektorerna har dem delvis. Flaggan är en markering att granska, inte ett belägg för nästlad centralisering.
@@ -54,7 +54,7 @@ Avgränsningen är densamma som i den första tillämpningen: beslutstyperna B2,
 
 | Kommun | Formella koder | Faktiska koder |
 |---|---|---|
-| Göteborg | 45 av 60 | 29 av 60 |
+| Göteborg | 45 av 60 | 32 av 60 |
 | Alingsås | 43 av 60 | 0 av 60 |
 | Tibro | 44 av 60 | 0 av 60 |
 
@@ -82,7 +82,7 @@ Faktiskt får rektor 1 på mandat, resurser och ansvar. Skolområdena planerar a
 
 Här är skillnaden mot typkedjan störst. Förvaltningen får 2 i alla sex dimensioner. Den inför en gemensam struktur för skolenheternas kvalitetsarbete, ger nya anvisningar för extraordinära insatser i enskilda skolor (HEIS) och leder utvecklingsdialoger med rektorer. Den har sedan årsskiftet en egen forsknings- och utvecklingsmiljö med disputerade lektorer. Kvalitetsanalysen av matematik 2025 styr dialogerna 2026, så analysen påverkar beslut.
 
-Nämnden får 2 på mandat, information och ansvar. Den beslutade en riktlinje för kvalitetsarbetet 2023, gör egna kvalitetsbesök på skolor, och Skolinspektionens granskning av huvudmannen avslutades i mars 2026 efter vidtagna åtgärder. Initiativ får 1: delårsrapporten redovisar ett enda uppdrag från nämnden själv, och det gäller en skolbyggnad.
+Nämnden får 2 på mandat, information, resurser och ansvar. Resurserna är förvaltningens, som sammanställer underlaget och organiserar kvalitetsbesöken åt nämnden. Nämnden beslutade en riktlinje för kvalitetsarbetet 2023, gör egna kvalitetsbesök på skolor, och Skolinspektionens granskning av huvudmannen avslutades i mars 2026 efter vidtagna åtgärder. Kapacitet och initiativ får 1. Kvalitetsbesöken återkommer varje vår, men analysen görs av förvaltningen. Delårsrapporten redovisar ett enda uppdrag från nämnden själv, och det gäller en skolbyggnad.
 
 Rektorerna får 1 på mandat, resurser, kapacitet och ansvar. Strukturen för deras kvalitetsarbete anges av förvaltningen, stödet i analys kommer därifrån, och utvecklingsdialogerna gäller utvalda rektorer utan redovisade följder.
 
@@ -90,7 +90,7 @@ Rektorerna får 1 på mandat, resurser, kapacitet och ansvar. Strukturen för de
 
 ### Eleverna (N6)
 
-Nämndens kvalitetsbesök 2026 ska innehålla dialog med elever, och den årliga dialogen med ungdomsfullmäktige har lett till ändringar. Ändringarna gäller valet till ungdomsfullmäktige, inte skolans kvalitet. Initiativ får 1 med låg säkerhet. Elevråd eller andra former för elevers kollektiva inflytande på skolnivå nämns inte i underlaget, vilket ger X, inte 0.
+Nämndens kvalitetsbesök 2026 ska innehålla dialog med elever, och den årliga dialogen med ungdomsfullmäktige har lett till ändringar. Ändringarna gäller valet till ungdomsfullmäktige, inte skolans kvalitet. Initiativ får 1 med låg säkerhet. Mandatet får 0, eftersom besluten om uppföljning fattas av nämnd och förvaltning och dialogen är samråd. Elevråd eller andra former för elevers kollektiva inflytande på skolnivå nämns inte i underlaget, vilket ger X, inte 0.
 
 ---
 
@@ -102,7 +102,7 @@ Nämndens kvalitetsbesök 2026 ska innehålla dialog med elever, och den årliga
 |---|---|---|---|---|
 | B2 | 2 2 2 1 | 1 1 2 2 | 1 X X X | N2, men N4 är inte avgjord (intervall N2–N4) |
 | B3 | 1 X X X | 0 X X X | 2 1 1 X | Inte avgörbart |
-| B5 | 2 2 X 1 | 0 2 2 2 | 2 1 1 X | N3 |
+| B5 | 2 2 2 1 | 0 2 2 2 | 2 1 1 X | N3 (nås också på N2) |
 
 Med tröskeln två av fyra blir B5 fortfarande N3. Med fyra av fyra nås inget djup.
 
@@ -135,9 +135,41 @@ Tre skillnader är intressanta för H4. Den första är uppföljningen: Tibro ha
 
 ---
 
+## Dubbelkodning
+
+DeepSeek kodade alla 60 positioner för Göteborg blint, med hela de berörda sidorna som underlag.
+
+| | Lika | Alfa, X som kategori | Alfa, X som saknat värde |
+|---|---|---|---|
+| Formella koder | 40 av 60 | 0,54 | 0,75 |
+| Faktiska koder | 19 av 60 | 0,01 | 0,06 |
+
+Samstämmigheten för faktiska koder är i praktiken noll. Den främsta orsaken är att DeepSeek satte X på bara 2 positioner, mot Claudes 31. Där båda satte en kod var de eniga i 17 av 29 fall, och i 11 av de 12 oenigheterna gav DeepSeek den högre koden. Flera av DeepSeeks koder bryter mot protokollets regler:
+
+- Fem faktiska koder bygger enbart på delegationsordningen, vilket regel 1 förbjuder.
+- Fyra nollor saknar belägg för frånvaro, till exempel "underlaget visar inte att rektor kan väcka frågan". Det ska ge X.
+- En hänvisning gäller budgetens s. 33. Budgeten har 21 sidor.
+- Rektors positioner i uppföljningen får 2 med hänvisning till delårsrapportens s. 26, som beskriver hur fasta kostnader begränsar rektor.
+
+Formellt avviker DeepSeek främst där delegationsordningen ger förvaltningen eller rektor en del av beslutet (statsbidrag, skolområdets budget, timfördelningen), och där regeln om formellt ansvar ovanför den beslutande nivån ger 1.
+
+**Jämkning.** Tre av DeepSeeks invändningar hade stöd i reglerna, och Claudes koder ändrades:
+
+- Nämndens resurser i uppföljningen fick 2, med samma grund som nämndens resurser för fördelningen mellan skolor. Claude hade kodat de två olika.
+- Nämndens kapacitet i uppföljningen fick 1. DeepSeek föreslog 2.
+- Elevernas mandat i uppföljningen fick 0 enligt regeln om enstaka medverkan.
+
+Ändringarna påverkar inte flaggorna. Auktoritetsdjupet för uppföljningen nås nu också på nämnden, men det lägsta djupet är fortfarande förvaltningen.
+
+**Vad det betyder.** Dubbelkodningen prövar här i första hand den andra kodaren, inte protokollet. Ett lågt alfa som beror på regelbrott säger lite om hur stabila koderna är. Men den säger att Claudes koder inte är bekräftade. En ny omgång görs med ett paket som kräver ett ordagrant citat för varje faktisk kod, och som säger uttryckligen att X är det normala. Om samstämmigheten blir låg även då, är det protokollets regler för faktiska koder i huvudmannakedjor som behöver ses över.
+
+Jämförelsen finns i `mandatkedjan-huvudmannakedjor-t0-dubbelkodning.csv`.
+
+---
+
 ## Vad materialet inte kan säga
 
-- **En kodare.** Alla koder är Claudes. Den första tillämpningen visade att samstämmigheten för faktiska koder ligger vid tröskeln. Resultaten ska dubbelkodas innan de används.
+- **Obekräftade koder.** Koderna är Claudes, jämkade på tre punkter. Dubbelkodningen gav ingen godtagbar samstämmighet för faktiska koder.
 - **Egenrapportering.** Göteborgs faktiska koder bygger nästan helt på förvaltningens egna dokument (D3). De visar vad förvaltningen gör och säger sig göra, inte hur rektorer upplever det. Ett oberoende belägg, till exempel Skolinspektionens beslut för Göteborg 2025, skulle höja säkerheten.
 - **Blindkodning.** Budgeten och delårsrapporten nämner kunskapsresultat i förbigående. Inga koder bygger på dem, men regel 7 hölls inte fullt ut.
 - **Alingsås och Tibro** kan inte jämföras med Göteborg i det faktiska ledet.
@@ -152,7 +184,7 @@ Tre skillnader är intressanta för H4. Den första är uppföljningen: Tibro ha
 
 ## Nästa steg
 
-1. **Dubbelkodning av Göteborg.** Ett paket med de berörda sidorna och en kontrollista för de 29 faktiska och de 15 kommunspecifika formella positionerna.
+1. **Ny dubbelkodning av Göteborg** med paketet som kräver citat, helst av en annan modell än DeepSeek.
 2. **Faktiska underlag för Alingsås och Tibro**: verksamhetsberättelser 2025, nämndprotokoll från 2025–2026 och revisionsrapporter. Tibros protokoll från 2024 visar att delegationsbeslut redovisas vid varje sammanträde och att internkontrollen omfattar en årlig revidering av resursfördelningsmodellen; motsvarande protokoll inom T0 skulle ge faktiska koder för nämnden.
 3. **Ett oberoende belägg för Göteborg**: Skolinspektionens beslut efter huvudmannagranskningen 2025.
 
