@@ -166,7 +166,7 @@ Båda ligger under tröskeln 0,67. Enligt protokollet ska kodboken då skrivas o
 
 ## Kandidater till version 0.4
 
-Protokollet är fryst. Följande ändringar tillämpas därför inte i den här kodningen, utan prövas inför nästa version.
+Version 0.3 är fryst, så ändringarna tillämpas inte i den här kodningen. De är, efter extern granskning och med några tillägg, införda i [utkastet till version 0.4](/evidens/datamodeller/matt/mandatkedjan/). Där avgjordes också två av frågorna: processinriktade granskningar får låg täckning som redovisas per källa, och avsiktliga urval kodas inte.
 
 1. **Flaggor beräknas inte mellan positioner som inte är nivåbestämda** i förhållande till varandra.
 2. **Flaggan för lämnat ansvar** behöver belägg om stöd för att kunna tolkas. Villkoret jämför den lägre nivåns initiativ eller ansvar med den högre nivåns faktiska ansvar; det bör stå uttryckligen.

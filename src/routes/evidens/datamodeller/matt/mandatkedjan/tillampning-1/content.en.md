@@ -166,7 +166,7 @@ Both are below the 0.67 threshold. Under the protocol, the codebook must then be
 
 ## Candidates for version 0.4
 
-The protocol is frozen. The following changes are therefore not applied in this coding, but will be tested before the next version.
+Version 0.3 is frozen, so the changes are not applied in this coding. After external review and with some additions, they are included in the [draft of version 0.4](/evidens/datamodeller/matt/mandatkedjan/). Two of the questions were also settled there: process-oriented reviews get low coverage reported per source, and purposive samples are not coded.
 
 1. **Flags are not calculated between positions that are not level-determined** relative to each other.
 2. **The left-responsibility flag** needs evidence on support to be interpretable. The condition compares the lower level's initiative or accountability with the higher level's actual accountability; this should be stated explicitly.

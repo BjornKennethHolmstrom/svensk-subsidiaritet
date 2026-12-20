@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.3, fryst 20 december 2026.** Protokollet är prövat i en metodpilot, dubbelkodat och kontrollkodat (se [metodnotisen](/evidens/datamodeller/matt/mandatkedjan/pilot/)), men ännu inte tillämpat skarpt. Det får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
+**Status: version 0.4, utkast efter den första tillämpningen.** Version 0.3 frystes 20 december 2026 och användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), där samstämmigheten mellan kodare blev för låg. Version 0.4 bygger på de erfarenheterna och på extern granskning. Den fryses när den första tillämpningen har kodats om och dubbelkodats. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
 
 ---
 
@@ -96,7 +96,17 @@ Varje kod sätts på en tregradig skala.
 
 **Typkedjor kodar den typiska huvudmannen.** I en typkedja avser koden mönstret hos den typiska huvudmannen bland de granskade (medianen). Om granskningen anger hur många huvudmän mönstret gäller förs andelen in i fältet *spridning*, till exempel 18/30. Spridning avser alltid andelen huvudmän, inte andelen rektorer, skolor eller politiker. Enstaka exempel som avviker höjer eller sänker inte koden; de förs in i noteringen. Kod 1 betyder alltså *delvis hos den typiska huvudmannen*, aldrig *fullt ut hos hälften*.
 
-**När källan inte skiljer nämnd från förvaltning.** Lag och granskningar talar ofta om "huvudmannen". Koda då på den nivå som källans exempel, intervjuer eller beskrivningar pekar mot. Går det inte att avgöra sätts samma kod på både N2 och N3, och fältet *nivåbestämning* sätts till "ej bestämd". Regeln gäller både formella och faktiska koder. Positioner som inte är nivåbestämda behandlas som intervall i de härledda måtten.
+**Gränsen för kod 2 i typkedjor.** Koden knyts till hur stor andel av huvudmännen mönstret gäller:
+- **2** kräver att mönstret gäller mer än hälften av de granskade huvudmännen, eller att källan säger "de flesta", "flertalet", "en majoritet" eller "så gott som samtliga".
+- **1** gäller när mönstret gäller hälften eller färre, eller när källan säger "flera", "en del", "vissa", "några" eller "hälften".
+- **0** kräver belägg för att mönstret saknas hos den typiska huvudmannen, till exempel "generellt inte".
+- Ord som "ofta" eller "vanligt" utan en andel ger högst 1, om inte källan på annat ställe visar att mönstret gäller mer än hälften.
+
+Tröskeln gäller hur vanligt mönstret är. Kod 2 kräver dessutom att dimensionen är i huvudsak närvarande hos de huvudmän mönstret gäller. **Spridning är obligatoriskt** när källan anger en andel, och tröskeln tillämpas på den.
+
+**När källan inte skiljer nämnd från förvaltning.** Lag och granskningar talar ofta om "huvudmannen". Koda då på den nivå som källans exempel, intervjuer eller beskrivningar pekar mot. Går det inte att avgöra sätts samma kod på både N2 och N3, och fältet *nivåbestämning* sätts till "ej bestämd". Regeln gäller både formella och faktiska koder. Hur positioner som inte är nivåbestämda hanteras i de härledda måtten framgår under *Härledda mått*.
+
+Exempel på när nivåbestämningen blir "ej bestämd": källan säger "huvudmannen" eller "kommunen" och exemplen pekar inte mot nämnd eller förvaltning; källan beskriver ett mönster som uttryckligen gäller både politiker och tjänstemän; en granskning beskriver ett formellt förhållande utan att ange om nämnden beslutat det eller delegerat det.
 
 ### Kriterier och ankare per dimension
 
@@ -111,6 +121,14 @@ Ankarna är exempel som visar var gränserna går. De är skrivna för grundskol
 | 0 | Styrdokument förlägger uttryckligen beslutet till annan nivå | Granskningen konstaterar att förvaltningen fattar beslutet och rektor verkställer |
 
 **Enstaka medverkan.** När underlaget visar att beslutet fattas på en annan nivå kodas M faktiskt 0, även om enstaka exempel på medverkan nämns. Exemplen förs in i noteringen. Kod 1 kräver att nivån regelmässigt medverkar i beslutet.
+
+**Formellt mandat för uppgifter som lagen ger huvudmannen.** Nämnden fullgör kommunens uppgifter som huvudman. Delegering flyttar uppgiften men inte nämndens rätt att besluta, eftersom delegeringen kan återkallas.
+- N2 får formell M 2 när lagen ger uppgiften till huvudmannen eller kommunen.
+- N3 får formell M 0 när kommunallagen förbjuder delegering av frågan, alltså när den gäller verksamhetens mål, inriktning, omfattning eller kvalitet.
+- N3 får formell M 2 när en delegeringsordning (D2) ger förvaltningen rätt att besluta, och 1 när beslutet kräver godkännande ovanför.
+- Annars är N3:s formella M X.
+
+Samma regel gäller formellt ansvar (A), eftersom nämnden behåller ansvaret för beslut som fattas på delegation.
 
 **I Information**
 
@@ -190,6 +208,7 @@ Ansvar bedöms efter om ansvaret är *tilldelat*, om utfallet *följs upp* och o
 6. **Kedjetypen styr tolkningen.** När en nationell granskning beskriver ett mönster bland granskade huvudmän kodas det i en typkedja. Huvudmannakedjor kodas bara från underlag som gäller den enskilda huvudmannen, till exempel Skolinspektionens beslut per huvudman eller lokala dokument. Att en huvudman nämns som exempel i en tematisk granskning räcker inte.
 7. **Kodning sker blint mot utfall.** Den som kodar tittar inte på skolornas eller kommunens resultat under kodningen.
 8. **Fulltext krävs.** Skarp kodning görs från källornas fulltext, inte från sammanfattningar, och varje belägg anges med sida.
+9. **Avsiktliga urval kodas inte.** En källa vars huvudmän valts ut för att de anses framgångsrika, eller som själva valt att delta, har ingen typisk huvudman och kan inte ge en typkedja. Källan förs in i källregistret med skälet till att den inte kodats.
 
 ### Säkerhet per kod
 
@@ -219,11 +238,22 @@ Måtten och deras trösklar bestäms här, före kodningen. Inget av dem slås i
 
 Ett gap utan sådana belägg räcker inte. Flaggan är en markering att granska närmare, inte en slutsats.
 
-**Signatur för lämnat ansvar, H4:s motsatta sida.** Piloten visade det omvända mönstret mot nästlad centralisering: ansvar som skjuts nedåt utan att stödet följer med. Flaggan sätts bara när båda villkoren är belagda för samma beslutstyp:
-1. A formellt har minst kod 1 på en nivå, med belägg av typ D1 eller D2.
-2. På samma nivå har A faktiskt kod 0 eller 1, medan In faktiskt eller A faktiskt på närmast lägre nivå har högre kod, med belägg av typ D3–D6.
+**Positioner som inte är nivåbestämda.** När N2 och N3 har kodats lika med nivåbestämningen "ej bestämd" behandlas de som en sammanslagen nivå, *huvudmannen (N2–N3)*, i alla härledda mått. Auktoritetsdjup och beslutsnärhet anges då som "N2–N3". Flaggor beräknas bara mellan två positioner som båda är nivåbestämda och ligger på olika nivåer.
 
-Om dessutom R faktiskt eller K faktiskt på den lägre nivån har kod 0 eller 1 noteras det som *lämnat ansvar utan stöd*. Även den här flaggan är en markering att granska närmare.
+**Signatur för lämnat eller anförtrott ansvar, H4:s motsatta sida.** Piloten och den första tillämpningen visade mönster där initiativ och ansvar i praktiken ligger lägre än det formella ansvaret. Det kan betyda att ansvar lämnats utan stöd, men också att det anförtrotts med stöd. Flaggan sätts bara när båda villkoren är belagda för samma beslutstyp:
+1. A formellt har minst kod 1 på en nivå, med belägg av typ D1 eller D2.
+2. På samma nivå har A faktiskt kod 0 eller 1, och In faktiskt eller A faktiskt på närmast lägre nivå har högre kod än den högre nivåns A faktiskt, med belägg av typ D3–D6.
+
+Varianten bestäms av R faktiskt och K faktiskt på den lägre nivån, prövat i den här ordningen:
+
+| R och K på den lägre nivån | Variant |
+|---|---|
+| Någon är X | *Stöd okänt*: varianten kan inte avgöras |
+| Någon är 0 | *Lämnat ansvar utan stöd* |
+| Båda är 2 | *Anförtrott ansvar* |
+| Övriga fall | *Lämnat ansvar med delvis stöd* |
+
+Att stöd inte beskrivs i underlaget är inte belägg för att det saknas. Därför ger X ingen variant. Flaggan är inte belägg för H4 eller för dess motsats, och inte heller för att subsidiaritet fungerar eller inte. Den är en markering att granska närmare.
 
 ---
 
@@ -245,8 +275,8 @@ Syftet med piloten är att pröva och revidera kodboken, inte att dra slutsatser
 2. **Frys protokollet.** Ange version och datum.
 3. **Samla underlag** och registrera varje källa med ID i projektets källregister.
 4. **Koda det formella först** för alla positioner, därefter det faktiska.
-5. **Dubbelkoda minst 20 procent** av positionerna, stratifierat så att varje nivå och dimension finns med. Redovisa Krippendorffs alfa, som hanterar fler än två kodare och saknade värden, separat för formella och faktiska koder och per dimension. X behandlas som en egen kategori, och samstämmigheten om huruvida en kod är X redovisas för sig. En andra kodning gjord av en AI-modell är bara en kontroll av konsekvens, inte en oberoende validering, eftersom modeller kan dela samma felkällor (jfr H11). När mer än 80 procent av koderna har samma värde blir alfa missvisande, eftersom den förväntade överensstämmelsen då är hög. Redovisa då också andelen exakt överensstämmelse, och tolka inte alfa ensamt.
-6. **Publicera alla positioner**, även X, med belägg och säkerhet, och redovisa **täckningsgrad**: andelen koder som inte är X, per nivå och dimension, separat för formellt och faktiskt.
+5. **Dubbelkoda minst 20 procent** av positionerna, stratifierat så att varje nivå och dimension finns med. Redovisa Krippendorffs alfa, som hanterar fler än två kodare och saknade värden, separat för formella och faktiska koder och per dimension. X behandlas som en egen kategori, och samstämmigheten om huruvida en kod är X redovisas för sig. En andra kodning gjord av en AI-modell är bara en kontroll av konsekvens, inte en oberoende validering, eftersom modeller kan dela samma felkällor (jfr H11). När mer än 80 procent av koderna har samma värde blir alfa missvisande, eftersom den förväntade överensstämmelsen då är hög. Redovisa då också andelen exakt överensstämmelse, och tolka inte alfa ensamt. Den andra kodaren får en kontrollista per rad: nivåbestämning, gränsen för kod 2 och spridning, enstaka medverkan, formellt mandat för uppgifter som lagen ger huvudmannen, formellt initiativ följer formellt mandat, allmänna krav på kvalitetsarbete och tom säkerhet vid X. Efter en revision av kodboken kodas både samma positioner som tidigare och ett nytt urval, så att kodboken inte anpassas till de positioner den prövats på. Den andra kodaren bör då vara en annan modell än den som visade bristerna.
+6. **Publicera alla positioner**, även X, med belägg och säkerhet, och redovisa **täckningsgrad**: andelen koder som inte är X, per nivå och dimension och per källa, separat för formellt och faktiskt. Processinriktade granskningar, som granskar hur delegering går till snarare än vad som delegeras, ger förväntat låg täckning för beslutstyperna. Redovisningen per källa visar när låg täckning beror på källan och inte på kodningen.
 
 Kodningsmallen har en rad per position:
 
@@ -259,7 +289,7 @@ Kodningsmallen har en rad per position:
 | beslutstyp | B1–B5 |
 | nivå | N1–N6 |
 | dimension | M, I, R, K, In, A |
-| spridning | I typkedjor: andelen huvudmän mönstret gäller, om källan anger det |
+| spridning | I typkedjor: andelen huvudmän mönstret gäller; obligatoriskt när källan anger en andel |
 | nivåbestämning | bestämd, ej bestämd |
 | formell_kod | 0, 1, 2, X |
 | formell_belägg | Källa-ID och sida eller avsnitt |
@@ -339,6 +369,16 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 ---
 
 ## Ändringslogg
+
+**Version 0.4 (december 2026, utkast).** Reviderad efter den första tillämpningen och dess dubbelkodning, och efter extern granskning:
+- Gräns för kod 2 i typkedjor, knuten till andelen huvudmän; spridning obligatoriskt när källan anger en andel.
+- Regel för formellt mandat och ansvar för uppgifter som lagen ger huvudmannen, med hänsyn till kommunallagens delegeringsregler.
+- Exempel på när nivåbestämningen blir "ej bestämd", och en regel för hur sådana positioner hanteras i måtten.
+- Flaggor beräknas bara mellan nivåbestämda positioner på olika nivåer.
+- Flaggan för lämnat ansvar delas i varianter efter stödet på den lägre nivån, med en variant för anförtrott ansvar; uttryckligt att flaggan inte är belägg.
+- Avsiktliga urval kodas inte.
+- Täckning redovisas också per källa.
+- Kontrollista för den andra kodaren, och omkodning av både gamla och nya positioner efter en revision.
 
 **Version 0.3 (december 2026).** Reviderad efter metodpiloten och dubbelkodningen:
 - Kodens styrka skiljs från säkerheten: ett D4-belägg med egna intervjuer eller dokumentstudier på nivån får ge faktisk kod 2, med högst säkerheten Medel.

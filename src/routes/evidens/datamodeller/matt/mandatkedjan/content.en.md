@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.3, frozen 20 December 2026.** The protocol has been tested in a method pilot, double-coded and check-coded (see the [method note](/evidens/datamodeller/matt/mandatkedjan/pilot/)), but not yet applied for real. It may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
+**Status: version 0.4, draft after the first application.** Version 0.3 was frozen on 20 December 2026 and used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), where agreement between coders was too low. Version 0.4 builds on that experience and on external review. It will be frozen once the first application has been recoded and double-coded. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
 
 ---
 
@@ -96,7 +96,17 @@ Each code is set on a three-point scale.
 
 **Type chains code the typical provider.** In a type chain the code refers to the pattern at the typical reviewed provider (the median). If the review states how many providers the pattern applies to, the share goes in the *spread* field, for example 18/30. Spread always means the share of providers, not of principals, schools or politicians. Isolated examples that deviate do not raise or lower the code; they go in the note. Code 1 therefore always means *partly, at the typical provider*, never *fully, at half of them*.
 
-**When the source does not separate committee from administration.** Law and reviews often speak of "the provider". Code at the level the source's examples, interviews or descriptions point to. If that cannot be determined, the same code is set at both N2 and N3, and the *level_determination* field is set to "not determined". The rule applies to both formal and actual codes. Positions that are not level-determined are treated as ranges in the derived measures.
+**The line for code 2 in type chains.** The code is tied to the share of providers the pattern applies to:
+- **2** requires that the pattern applies to more than half of the reviewed providers, or that the source says "most", "the majority" or "nearly all".
+- **1** applies when the pattern applies to half or fewer, or when the source says "several", "some", "certain", "a few" or "half".
+- **0** requires evidence that the pattern is absent at the typical provider, for example "generally not".
+- Words such as "often" or "common" without a share give at most 1, unless the source elsewhere shows that the pattern applies to more than half.
+
+The threshold concerns how common the pattern is. Code 2 also requires that the dimension is mainly present at the providers the pattern applies to. **Spread is mandatory** when the source states a share, and the threshold is applied to it.
+
+**When the source does not separate committee from administration.** Law and reviews often speak of "the provider". Code at the level the source's examples, interviews or descriptions point to. If that cannot be determined, the same code is set at both N2 and N3, and the *level_determination* field is set to "not determined". The rule applies to both formal and actual codes. How positions that are not level-determined are handled in the derived measures is set out under *Derived measures*.
+
+Examples of when level determination becomes "not determined": the source says "the provider" or "the municipality" and the examples do not point to committee or administration; the source describes a pattern that explicitly applies to both politicians and officials; a review describes a formal arrangement without saying whether the committee decided it or delegated it.
 
 ### Criteria and anchors per dimension
 
@@ -111,6 +121,14 @@ The anchors are examples showing where the boundaries lie. They are written for 
 | 0 | Governing documents explicitly place the decision at another level | The review states that the administration makes the decision and the principal implements it |
 
 **Isolated participation.** When the material shows that the decision is made at another level, M actual is coded 0 even if isolated examples of participation are mentioned. The examples go in the note. Code 1 requires that the level regularly takes part in the decision.
+
+**Formal mandate for tasks the law gives the provider.** The committee carries out the municipality's tasks as provider. Delegation moves the task but not the committee's right to decide, since delegation can be revoked.
+- N2 gets formal M 2 when the law gives the task to the provider or the municipality.
+- N3 gets formal M 0 when the Local Government Act bans delegating the matter, that is when it concerns the activity's goals, direction, scope or quality.
+- N3 gets formal M 2 when a delegation order (D2) gives the administration the right to decide, and 1 when the decision requires approval above.
+- Otherwise N3's formal M is X.
+
+The same rule applies to formal accountability (A), since the committee retains accountability for decisions made under delegation.
 
 **I Information**
 
@@ -190,6 +208,7 @@ Accountability is judged by whether responsibility is *assigned*, whether the ou
 6. **The chain type governs interpretation.** When a national review describes a pattern among reviewed providers, it is coded in a type chain. Provider chains are coded only from material concerning that individual provider, for example the Schools Inspectorate's decisions per provider or local documents. A provider mentioned as an example in a thematic review is not enough.
 7. **Coding is blind to outcomes.** The coder does not look at the schools' or municipality's results while coding.
 8. **Full text is required.** Real coding is done from the sources' full text, not from summaries, and every item of evidence gives a page.
+9. **Purposive samples are not coded.** A source whose providers were selected because they are considered successful, or who chose to take part, has no typical provider and cannot yield a type chain. The source is entered in the source register with the reason it was not coded.
 
 ### Confidence per code
 
@@ -219,11 +238,22 @@ The measures and their thresholds are set here, before coding. None of them is m
 
 A gap without such evidence is not enough. The flag marks something to examine more closely, not a conclusion.
 
-**Signature of left responsibility, the other side of H4.** The pilot showed the reverse pattern to nested centralisation: responsibility pushed downward without support following. The flag is set only when both conditions are evidenced for the same decision type:
-1. A formal is coded at least 1 at a level, with evidence of type D1 or D2.
-2. At the same level A actual is coded 0 or 1, while In actual or A actual at the next level down has a higher code, with evidence of type D3–D6.
+**Positions that are not level-determined.** When N2 and N3 have been coded identically with level determination "not determined", they are treated as one merged level, *the provider (N2–N3)*, in all derived measures. Authority depth and decision proximity are then given as "N2–N3". Flags are calculated only between two positions that are both level-determined and at different levels.
 
-If in addition R actual or K actual at the lower level is coded 0 or 1, it is noted as *left responsibility without support*. This flag too marks something to examine more closely.
+**Signature of left or entrusted responsibility, the other side of H4.** The pilot and the first application showed patterns where initiative and accountability in practice sit lower than formal accountability. This may mean responsibility has been left without support, but also that it has been entrusted with support. The flag is set only when both conditions are evidenced for the same decision type:
+1. A formal is coded at least 1 at a level, with evidence of type D1 or D2.
+2. At the same level A actual is coded 0 or 1, and In actual or A actual at the next level down has a higher code than the higher level's A actual, with evidence of type D3–D6.
+
+The variant is determined by R actual and K actual at the lower level, tested in this order:
+
+| R and K at the lower level | Variant |
+|---|---|
+| Either is X | *Support unknown*: the variant cannot be determined |
+| Either is 0 | *Left responsibility without support* |
+| Both are 2 | *Entrusted responsibility* |
+| Other cases | *Left responsibility with partial support* |
+
+That support is not described in the material is not evidence that it is missing. X therefore gives no variant. The flag is not evidence for H4 or its opposite, nor for subsidiarity working or not. It marks something to examine more closely.
 
 ---
 
@@ -245,8 +275,8 @@ The purpose of the pilot is to test and revise the codebook, not to draw conclus
 2. **Freeze the protocol.** State version and date.
 3. **Gather material** and register each source with an ID in the project's source register.
 4. **Code the formal first** for all positions, then the actual.
-5. **Double-code at least 20 per cent** of positions, stratified so that every level and dimension is included. Report Krippendorff's alpha, which handles more than two coders and missing values, separately for formal and actual codes and per dimension. X is treated as a category of its own, and agreement on whether a code is X is reported separately. A second coding by an AI model is only a consistency check, not independent validation, since models can share the same sources of error (cf. H11). When more than 80 per cent of codes share one value, alpha becomes misleading because expected agreement is then high. Also report the share of exact agreement, and do not interpret alpha alone.
-6. **Publish all positions**, including X, with evidence and confidence, and report **coverage**: the share of codes that are not X, per level and dimension, separately for formal and actual.
+5. **Double-code at least 20 per cent** of positions, stratified so that every level and dimension is included. Report Krippendorff's alpha, which handles more than two coders and missing values, separately for formal and actual codes and per dimension. X is treated as a category of its own, and agreement on whether a code is X is reported separately. A second coding by an AI model is only a consistency check, not independent validation, since models can share the same sources of error (cf. H11). When more than 80 per cent of codes share one value, alpha becomes misleading because expected agreement is then high. Also report the share of exact agreement, and do not interpret alpha alone. The second coder gets a per-row checklist: level determination, the line for code 2 and spread, isolated participation, formal mandate for tasks the law gives the provider, formal initiative follows formal mandate, general quality-work requirements, and empty confidence for X. After a revision of the codebook, both the same positions as before and a new sample are recoded, so the codebook is not tailored to the positions it was tested on. The second coder should then be a different model from the one that exposed the weaknesses.
+6. **Publish all positions**, including X, with evidence and confidence, and report **coverage**: the share of codes that are not X, per level and dimension and per source, separately for formal and actual. Process-oriented reviews, which examine how delegation works rather than what is delegated, give expectedly low coverage for the decision types. Reporting per source shows when low coverage is due to the source and not to the coding.
 
 The coding template has one row per position:
 
@@ -259,7 +289,7 @@ The coding template has one row per position:
 | decision_type | B1–B5 |
 | level | N1–N6 |
 | dimension | M, I, R, K, In, A |
-| spread | In type chains: the share of providers the pattern applies to, if the source states it |
+| spread | In type chains: the share of providers the pattern applies to; mandatory when the source states a share |
 | level_determination | determined, not determined |
 | formal_code | 0, 1, 2, X |
 | formal_evidence | Source ID and page or section |
@@ -339,6 +369,16 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 ---
 
 ## Changelog
+
+**Version 0.4 (December 2026, draft).** Revised after the first application and its double-coding, and after external review:
+- A line for code 2 in type chains, tied to the share of providers; spread mandatory when the source states a share.
+- A rule for formal mandate and accountability for tasks the law gives the provider, taking the Local Government Act's delegation rules into account.
+- Examples of when level determination becomes "not determined", and a rule for how such positions are handled in the measures.
+- Flags are calculated only between level-determined positions at different levels.
+- The left-responsibility flag is split into variants by support at the lower level, with a variant for entrusted responsibility; explicit that the flag is not evidence.
+- Purposive samples are not coded.
+- Coverage is also reported per source.
+- A checklist for the second coder, and recoding of both old and new positions after a revision.
 
 **Version 0.3 (December 2026).** Revised after the method pilot and double-coding:
 - The strength of a code is separated from its confidence: a D4 item with its own interviews or document studies at the level may give actual code 2, with at most Medium confidence.
