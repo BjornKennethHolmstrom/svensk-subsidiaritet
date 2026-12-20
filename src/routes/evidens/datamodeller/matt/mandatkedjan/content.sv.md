@@ -344,6 +344,8 @@ Den första tillämpningen efter frysningen bygger på underlag som andra redan 
 
 Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per granskad huvudman, så huvudmannakedjor kan kodas i ett andra steg. De två kedjetyperna redovisas var för sig.
 
+**Andra tillämpningen: [huvudmannakedjor](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/)** för Göteborg, Alingsås och Tibro 2025/26, från kommunernas egna dokument. Kodad i december 2026, ännu inte dubbelkodad.
+
 ---
 
 ## Kända begränsningar

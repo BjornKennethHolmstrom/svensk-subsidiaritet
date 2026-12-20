@@ -239,7 +239,7 @@ Version 0.3 is frozen, so the changes are not applied in this coding. After exte
 
 ## Next steps
 
-1. **Provider chains from municipalities' own documents.** Delegation orders and allocation models are public. A few municipalities would give the formal codes for the administration and make H4 testable.
+1. **Provider chains from municipalities' own documents.** Begun: Gothenburg, Alingsås and Tibro are coded for 2025/26 under [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/).
 2. **Material for T0**, for example newer reviews or the Schools Inspectorate's decisions per provider.
 
 ---

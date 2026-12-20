@@ -344,6 +344,8 @@ The first application after freezing builds on material others have already coll
 
 The reviews first yield a type chain. The Schools Inspectorate also issues decisions per reviewed provider, so provider chains can be coded in a second step. The two chain types are reported separately.
 
+**Second application: [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/)** for Gothenburg, Alingsås and Tibro 2025/26, from the municipalities' own documents. Coded in December 2026, not yet double-coded.
+
 ---
 
 ## Known limitations

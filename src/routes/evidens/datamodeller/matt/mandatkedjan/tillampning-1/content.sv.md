@@ -239,7 +239,7 @@ Version 0.3 är fryst, så ändringarna tillämpas inte i den här kodningen. De
 
 ## Nästa steg
 
-1. **Huvudmannakedjor från kommunernas egna dokument.** Delegeringsordningar och resursfördelningsmodeller är offentliga. Några kommuner skulle ge de formella koderna för förvaltningen och göra H4 möjlig att pröva.
+1. **Huvudmannakedjor från kommunernas egna dokument.** Påbörjat: Göteborg, Alingsås och Tibro är kodade för 2025/26 under [huvudmannakedjor](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/).
 2. **Material för T0**, till exempel nyare granskningar eller Skolinspektionens beslut per huvudman.
 
 ---
