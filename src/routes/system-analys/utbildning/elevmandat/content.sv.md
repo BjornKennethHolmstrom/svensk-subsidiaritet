@@ -12,7 +12,7 @@
 
 ## Varför
 
-Eleverna är de som berörs mest och längst av hur skolan styrs, men de finns nästan inte med i styrningen. Två av tre unga vill påverka beslut i sin kommun, men bara en av åtta upplever att de kan (SRC-UTB-031). [Huvudanalysen](..) beskriver elevernas röst som en egen sorts signal, visioner, som varken marknaden eller experterna fångar (hypotes H23, förslag). Förslaget rör funktionen *elevernas inflytande över skolans miljö och riktning*, där analysen bedömer att lokal nivå har fördel med ett nationellt golv.
+Eleverna är de som berörs mest och längst av hur skolan styrs, men de finns nästan inte med i styrningen. Två av tre unga vill påverka beslut i sin kommun, men bara en av åtta upplever att de kan (SRC-UTB-031). [Huvudanalysen](..) beskriver elevernas röst som en egen sorts signal, visioner, som varken marknaden eller experterna fångar (hypotes H23). Förslaget rör funktionen *elevernas inflytande över skolans miljö och riktning*, där analysen bedömer att lokal nivå har fördel med ett nationellt golv.
 
 ## Vad forskningen säger
 

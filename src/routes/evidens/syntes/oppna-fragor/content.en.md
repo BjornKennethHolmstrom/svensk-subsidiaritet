@@ -61,10 +61,23 @@ The **[frozen blind tests](/evidens/datamodeller/simuleringar/styrningsfaktorise
 
 ---
 
+## Specifically from the education analysis (H23, H24)
+
+The **[education analysis](/system-analys/utbildning/)** formulated two new hypotheses about whose voice and whose perspectives reach governance. None of the questions below is resolved.
+
+- Do young people's visions of the future add information not already present in adults' and experts' material, and how can that be measured without simply counting how often decision-makers agree? (Relates to H23.)
+- Can legitimacy gains be separated from information gains when young people get real influence, or do they always come together? (Relates to H23.)
+- What early signs distinguish real influence from tokenism? Can agenda access, speaking time and decisions influenced be measured without becoming a legitimacy score? (Relates to H23, H4.)
+- What do the educational paths of those who shape school policy look like compared with the pupil population, and do alternative paths such as folk high schools and municipal adult education lead to influence to the same extent as the usual ones? (Relates to H24.)
+- How does one distinguish normalisation that protects equity from normalisation that crowds out variety? (Relates to H24.)
+- Can what falls outside a measurement's categories, such as pupils without a calibrated merit value, be observed without it simply becoming one more category? (Relates to H24, H13.)
+
+---
+
 ## Structural / cross-cutting questions
 
 - What is the right way to aggregate evidence across cases with different causal identification strength, time horizons, and definitions of decentralization, without producing a premature "subsidiarity score"? (See the explicit methodological warning in the underlying case corpus.)
-- How should the corpus represent co-evolution between architecture and capability (H18, H20) rather than reducing everything to a one-directional "education → better governance" claim?
+- How should the corpus represent co-evolution between architecture and capability (H18, H20, H24) rather than reducing everything to a one-directional "education → better governance" claim?
 - Which of the 29 GAE reports have the strongest, most directly testable institutional interpretations — i.e., where should the [How We Know → GAE lens](/evidens/sa-vet-vi/gae/) mapping be expanded first?
 
 ---

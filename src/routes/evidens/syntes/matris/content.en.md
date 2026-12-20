@@ -1,6 +1,6 @@
 # The Evidence Matrix
 
-## Version 0.3 — provisional by design
+## Version 0.4 — provisional by design
 
 This is the first synthesis layer of the Svensk Subsidiaritet Evidence corpus. Statuses reflect the **current corpus**, not final conclusions, and will be updated as new studies, cases, data and models are added. See the update rule at the bottom.
 
@@ -15,7 +15,7 @@ This is the first synthesis layer of the Svensk Subsidiaritet Evidence corpus. S
 - **Weak** — some evidence exists but support is limited or poorly matched.
 - **Contradicted** — current evidence conflicts with the hypothesis.
 
-*The status field can sometimes be a compound description rather than a single category — e.g. "Model-supported / empirically unresolved" (see H2b) or "Exploratory / unresolved" (see H18, H20, H22). This is used when a hypothesis has real support from a formal model or simulation, or has emerged from a result, but has not yet been tested empirically — an important distinction, not just a stylistic variant of "Unresolved."*
+*The status field can sometimes be a compound description rather than a single category — e.g. "Model-supported / empirically unresolved" (see H2b) or "Exploratory / unresolved" (see H18, H20, H22, H23, H24). This is used when a hypothesis has real support from a formal model or simulation, or has emerged from a result, but has not yet been tested empirically — an important distinction, not just a stylistic variant of "Unresolved."*
 
 **Confidence:** High / Medium / Low / Unresolved.
 
@@ -46,12 +46,14 @@ This is the first synthesis layer of the Svensk Subsidiaritet Evidence corpus. S
 | H14 | Governance boundaries work better when they fit functional problem boundaries or have effective bridging mechanisms. | S3 strongly supports the importance of cross-boundary coordination; [S5](/evidens/fall/) supports cooperation as one bridging mechanism; [S1](/evidens/fall/sverige/kommunsammanslagningar/) uses functional geography in design; the [governance factorization tests](/evidens/datamodeller/simuleringar/styrningsfaktorisering/) show that boundaries are in practice nested — fire and rescue's local nodes sit inside a joint organisation that sits inside a larger command system. | Boundary fit has not yet been systematically measured; the picture is more complex than one "right" boundary per function. | High | Medium–High | Conditionally supported |
 | H15 | A resilient subsidiarity architecture should be able to change authority allocation as problem structure changes. | S3 shows repeated post-reform boundary adjustments; S4 shows iterative formula revision; [S1](/evidens/fall/sverige/kommunsammanslagningar/) shows a 1979 local-organs correction. | Direct evidence that adaptive reassignment improves outcomes is lacking. | Partial | Low–Medium | Unresolved |
 | H16 | Decentralised decision-making works better when actors have sufficient civic/institutional capability. | Conceptually supported; R8 evidence corpus not yet assembled. | Capability is multidimensional; architecture may compensate for limited capability. | Low | Low | Unresolved |
-| H17 | Meaningful participation can itself improve civic knowledge, political efficacy and deliberative capability. | Initial literature indicates gains in knowledge, internal political efficacy and reasoning in some mini-publics; full corpus still to be built. | Effects on broader civic engagement are less certain; durability is unclear. | Partial | Medium | Conditionally supported |
+| H17 | Meaningful participation can itself improve civic knowledge, political efficacy and deliberative capability. | Initial literature indicates gains in knowledge, internal political efficacy and reasoning in some mini-publics; a systematic review of pupil participation in school decisions (Mager & Nowak 2012) finds moderate evidence of gains in democratic skills; full corpus still to be built. | Effects on broader civic engagement are less certain; durability is unclear. | Partial | Medium | Conditionally supported |
 | H18 | Governance architectures and human capabilities can develop through mutually reinforcing or degrading feedback loops. | Theoretical compatibility with GAE and civic-participation literature; no mature longitudinal test yet. | Causal direction and time dynamics are unresolved. | Low–Partial | Low | Exploratory / unresolved |
 | H19 | Systems reasoning can improve decision quality in complex governance environments. | Plausible and GAE-relevant; robust operationalisation and causal evidence are not yet established. | Risk of weak/construct-ambiguous measurement. | Low | Low | Unresolved |
 | H20 | Governance architecture effectiveness depends partly on actor capability, while architecture itself may shape capability. | Emerging from S2/S3/S5 and R8 conceptual work; direct interaction tests absent. | Could be nonlinear and highly context-dependent. | Partial | Low | Exploratory / unresolved |
 | H21 | Entering full pooled authority does not uniformly improve outcomes within a function — the direction can differ between transitions. | [S6](/evidens/fall/sverige/raddningstjanst/): Uppsala 2012 (cooperation → joint board) gives a small favourable but uncertain signal; the 2002 cohort (five first complete poolings) gives a large, internally robust unfavourable signal at the threshold spread at arrival. | The branches measure different outcomes, periods and transitions. That the direction differs between *transitions* can therefore not be distinguished from it differing between *outcome measures*. The favourable half rests on a single treated municipality. | High | Low–Medium | Conditionally supported |
 | H22 | The marginal effect of pooled authority depends on how much operational coordination already exists — Effect(A given K₀) rather than a constant. | Has emerged from the contrast between S6's two branches: formalisation on top of mature cooperation (Uppsala) looks different from first pooling where operations are reorganised (2002). | Not tested. The contrast could equally be due to epoch, outcome measure, geography or chance. An outcome-blind mapping of Swedish transitions, classified by coordination before the transition, is planned. | High | Low | Exploratory / unresolved |
+| H23 | Governance that receives and responds to young people's visions of the future gains information that neither market signals (preferences, cf. H2) nor expert assessments (needs, cf. H2b) provide, and makes decisions with greater legitimacy among those who live longest with the consequences. | Formulated in the [education analysis](/system-analys/utbildning/), section 8. Indirect support: a systematic review (Mager & Nowak 2012) finds moderate evidence that pupil participation in school decisions strengthens democratic skills, relationships and school ethos; the Swedish Agency for Youth and Civil Society's Ungdomsrapporten 2026 shows that 66% of young people want to influence municipal decisions but only 12% feel able to; Portugal's national school participatory budget shows that school participatory budgeting can be run at scale. No evidence yet tests directly whether young people's visions add new information. | The indirect support concerns effects on participants, not the information value for decisions. Young people's input may mirror adults' views or those of the most advantaged young people. Influence without effect can breed frustration (Lundy 2007). Information gains and legitimacy gains must be tested separately. | Low | Low | Exploratory / unresolved |
+| H24 | A system that rewards adaptation to its norms gives most influence to those most adapted, which reduces the variety of perspectives in decisions and in turn reinforces the norms (the normalisation loop). | Formulated in the [education analysis](/system-analys/utbildning/), section 9, with three proposed tests: educational paths of decision-makers compared with the pupil population, whether alternative paths (folk high schools, municipal adult education) lead to influence, and whether variety among proposals reaching decisions narrows over time. Formally related to H11 (correlated observation errors) and H13 (plural observation). No empirical data compiled. | Some normalisation is equity: common standards protect against arbitrariness, and grade inflation favoured already advantaged pupils. Selection by adaptation may partly reflect real competence. The loop is hard to separate from underlying socioeconomic selection. Differs from H18 by naming a specific mechanism: the selection of who gains influence. | Low | Low | Exploratory / unresolved |
 
 *Cases S2–S6 now have their own full pages — see [Cases](/evidens/fall/) for S2 (school decentralization), S3 (Ädelreformen), S4 (fiscal equalization), S5 (intermunicipal cooperation) and S6 (the rescue service).*
 
@@ -122,7 +124,8 @@ The current corpus does **not** justify claims such as:
 - higher civic/developmental "stages" produce better governance;
 - joint rescue boards or rescue service associations generally improve outcomes — or worsen them;
 - cooperation is generally better than pooled authority — or vice versa;
-- the 2002 result shows a general "merger penalty", or Uppsala a general "integration gain".
+- the 2002 result shows a general "merger penalty", or Uppsala a general "integration gain";
+- young people's participation in governance in itself improves decisions, or norms in school are generally harmful.
 
 These remain hypotheses, contested interpretations, or open questions.
 
@@ -150,6 +153,22 @@ The matrix should be versioned. Every significant status change should record: t
 ---
 
 ## Changelog
+
+### v0.4 — after the education analysis (20 December 2026)
+
+**Material added:** [Education analysis v1.0](/system-analys/utbildning/), section 8 (pupils' voice in governance) and section 9 (the normalisation loop). The material is conceptual and partly indirect; no new cases or outcome studies.
+
+**Changes:**
+
+| Item | Before | After | Reason |
+|---|---|---|---|
+| H23 | — | Exploratory / unresolved, Low | New. Distinguishes visions from preferences (H2) and needs (H2b) as a signal to governance. The indirect support concerns participation's effects on participants, not the information value. |
+| H24 | — | Exploratory / unresolved, Low | New. Identifies the selection of who gains influence as a specific feedback mechanism within what H18 describes in general. |
+| H17 | Conditionally supported, Medium | Unchanged, new evidence | Mager & Nowak (2012) provide moderate evidence of gains in democratic skills from pupil participation in school decisions. This broadens the support from mini-publics to schools but does not justify an upgrade. |
+
+**Deliberately not changed.** H23 and H24 were formulated in the same work as the analysis that uses them. They should therefore not be used as support for synthesis claims until they have been tested on material that did not generate them. The analysis also draws design ideas from Global Governance Frameworks (Capacity Engine, Horizon Protocol, Discovery Commons). These are design drafts, partly AI-generated, and they do not count as evidence in the matrix.
+
+---
 
 ### v0.3 — after the rescue service programme (30 September 2026)
 
@@ -209,4 +228,4 @@ The matrix should be versioned. Every significant status change should record: t
 
 ---
 
-*Version: v0.3. Corresponds to the Swedish case set (S1–S6), research topic R1, the two frozen governance factorization tests, and the rescue service programme's two frozen branches.*
+*Version: v0.4. Corresponds to the Swedish case set (S1–S6), research topic R1, the two frozen governance factorization tests, the rescue service programme's two frozen branches, and the education analysis's hypotheses H23 and H24.*

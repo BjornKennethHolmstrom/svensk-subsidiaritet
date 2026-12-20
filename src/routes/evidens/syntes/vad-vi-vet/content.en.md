@@ -65,7 +65,7 @@ This page presents only claims for which the evidence currently supports a reaso
 
 ## What's deliberately absent from this list
 
-Three synthesis claims (C4b, C4c and C6) and twelve hypotheses (H2, H11–H13, H15–H22) are currently **exploratory, unresolved or too weakly supported** for this page — not because they're uninteresting, but because the evidence doesn't yet support confident synthesis. They live in the **[Evidence Matrix](/evidens/syntes/matris/)** and **[What We Don't Know](/evidens/syntes/okanda/)** instead of here.
+Three synthesis claims (C4b, C4c and C6) and fourteen hypotheses (H2, H11–H13, H15–H24) are currently **exploratory, unresolved or too weakly supported** for this page — not because they're uninteresting, but because the evidence doesn't yet support confident synthesis. They live in the **[Evidence Matrix](/evidens/syntes/matris/)** and **[What We Don't Know](/evidens/syntes/okanda/)** instead of here.
 
 C4c — that pooled authority is not a monotonic scale step — is the newest example. It has some support in the rescue service results, but rests on two studies that measure different things.
 

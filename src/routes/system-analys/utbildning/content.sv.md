@@ -104,7 +104,7 @@ I stället för att fråga om skolan ska vara statlig eller kommunal frågar vi 
 | Uppföljning och utvärdering | Svag hos många huvudmän; behöver gemensam infrastruktur men lokal användning | Hybrid | H4, H12 | Medel |
 | Lärarförsörjning | Utbildning nationellt, arbetsmarknad regional | Hybrid | H6 | Medel |
 | Samverkan med lokalsamhället | Bygger på lokala nätverk, men skolor med svaga nätverk behöver en brygga | Lokal fördel med bryggfunktion | H14, H17 | Låg |
-| Elevernas inflytande över skolans miljö och riktning | Kräver närhet till eleverna, men fungerar bara med återkoppling och en ansvarig vuxen; utan det blir det skenbart | Lokal fördel med nationellt golv | H4, H17, H23 (förslag) | Låg–Medel |
+| Elevernas inflytande över skolans miljö och riktning | Kräver närhet till eleverna, men fungerar bara med återkoppling och en ansvarig vuxen; utan det blir det skenbart | Lokal fördel med nationellt golv | H4, H17, H23 | Låg–Medel |
 
 ## 7. Ett pågående experiment: omställningen 2028–2031
 
@@ -139,9 +139,9 @@ Analysen följer ansvaret från stat till kommun, skola och lärare, men de som 
 
 **Samma mönster som i resten av analysen.** Formell rätt till inflytande utan verkligt inflytande är **H4** ett steg längre ned: ansvaret stannar i läroplanen och når inte eleverna. Att forum finns där någon har ett utpekat ansvar är **H3**: kapacitet och en ansvarig brygga avgör om utrymmet används. Lundys fyra steg kan läsas som en återkopplingsslinga. Utan publik och verkan når informationen aldrig den som beslutar (**H12**).
 
-**Tre slags signaler.** Evidensmatrisen skiljer mellan preferenser (H2) och behov (H2b). Elevernas röst bär en tredje sorts signal: visioner, alltså vad unga hoppas på och oroar sig för i den framtid de ska leva i. Skolvalet gjorde systemet lyhört för preferenser, och mätningar och experter fångar behov, men visionerna saknar kanal. Det är ett kunskapsproblem och inte bara en rättvisefråga: ett system som ska hantera stor variation behöver ta emot signaler från den variationen. Analysen föreslår därför en ny hypotes till matrisen:
+**Tre slags signaler.** Evidensmatrisen skiljer mellan preferenser (H2) och behov (H2b). Elevernas röst bär en tredje sorts signal: visioner, alltså vad unga hoppas på och oroar sig för i den framtid de ska leva i. Skolvalet gjorde systemet lyhört för preferenser, och mätningar och experter fångar behov, men visionerna saknar kanal. Det är ett kunskapsproblem och inte bara en rättvisefråga: ett system som ska hantera stor variation behöver ta emot signaler från den variationen. Analysen formulerar därför en ny hypotes, införd i [evidensmatrisen](/evidens/syntes/matris/):
 
-> **H23 (förslag):** Styrning som tar emot och svarar på ungas visioner om framtiden får information som varken marknadssignaler eller expertbedömningar ger, och fattar beslut med större legitimitet bland dem som lever längst med följderna. Säkerhet: Olöst. Försvagas om ungas bidrag i strukturerade processer inte skiljer sig från vad vuxna redan identifierat, eller inte ändrar några beslut.
+> **H23:** Styrning som tar emot och svarar på ungas visioner om framtiden får information som varken marknadssignaler eller expertbedömningar ger, och fattar beslut med större legitimitet bland dem som lever längst med följderna. Säkerhet: Olöst. Försvagas om ungas bidrag i strukturerade processer inte skiljer sig från vad vuxna redan identifierat, eller inte ändrar några beslut.
 
 Framtiden kan få institutionell form. Wales har sedan 2015 en lagstadgad kommissionär som företräder framtida generationer gentemot offentliga organ *(Hög · SRC-UTB-035)*. Den modellen låter dock en vuxen företräda de ofödda. Unga som lever nu kan tala för sig själva.
 
@@ -149,9 +149,9 @@ Framtiden kan få institutionell form. Wales har sedan 2015 en lagstadgad kommis
 
 ## 9. Normaliseringsslingan
 
-Ett system som formar människor efter en norm och sedan ger mest inflytande åt dem som passar normen bäst riskerar att förstärka sig självt. Det är en självförstärkande urvalsslinga, och den saknas i evidensmatrisen.
+Ett system som formar människor efter en norm och sedan ger mest inflytande åt dem som passar normen bäst riskerar att förstärka sig självt. Det är en självförstärkande urvalsslinga, och den saknades i [evidensmatrisen](/evidens/syntes/matris/) tills den här analysen fördes in där som H24.
 
-> **H24 (förslag), normaliseringsslingan:** Ett system som belönar anpassning till sina normer ger mest inflytande åt dem som är mest anpassade. Det minskar variationen av perspektiv i besluten, vilket i sin tur förstärker normerna. Säkerhet: Olöst.
+> **H24, normaliseringsslingan:** Ett system som belönar anpassning till sina normer ger mest inflytande åt dem som är mest anpassade. Det minskar variationen av perspektiv i besluten, vilket i sin tur förstärker normerna. Säkerhet: Olöst.
 
 **Hur slingan hänger ihop med projektets övriga hypoteser.** H11 säger att fler observatörer inte hjälper när deras fel samvarierar. Normaliseringsslingan är en mekanism som skapar just sådan samvariation bland beslutsfattarna. H13 handlar om att bevara flera sätt att observera, och H18 och H20 om hur arkitektur och kompetens formar varandra. H24 lägger till det som saknas: *urvalet* av vem som får inflytande. I [Variety Gap-ramverkets](https://www.bjornkennethholmstrom.org/variety-gap-framework) termer verkar slingan främst på observation och värdering, alltså vad systemet ser och vad det räknar som viktigt (SRC-UTB-042).
 
@@ -186,8 +186,8 @@ Hypotesen försvagas om människor med atypiska skolvägar är lika representera
 
 - Att lärares professionella handlingsutrymme förbättrar undervisningen *när* kapaciteten är tillräcklig och resultaten följs upp externt. Förslagen bygger på det antagandet (H1, H3; säkerhet Medel, internationellt stöd).
 - Att samverkan med lokalsamhället kan öka motivationen utan att ta tid från kunskapsmålen (H17; säkerhet Låg).
-- Att ungas visioner om framtiden är en egen sorts kunskap som styrningen saknar i dag, skild från både preferenser och behov (H23, förslag; säkerhet Olöst).
-- Att systemets normer förstärks av att de mest anpassade får mest inflytande (H24, förslag; säkerhet Olöst).
+- Att ungas visioner om framtiden är en egen sorts kunskap som styrningen saknar i dag, skild från både preferenser och behov (H23; säkerhet Olöst).
+- Att systemets normer förstärks av att de mest anpassade får mest inflytande (H24; säkerhet Olöst).
 
 ### Det här vet vi inte
 
@@ -262,8 +262,8 @@ Svensk skola är varken ett centraliserat system som behöver decentraliseras el
 | Betyg och kalibrering har central fördel | H5, H7, C3 | SRC-UTB-012 |
 | Utjämning kan samexistera med lokal fördelning | H9 | SRC-UTB-013 |
 | Förväntningar för 2028–2031 | H3, H4, H7, H9, H20, H23 | Projektets egna hypoteser |
-| Elevernas formella rätt till inflytande når inte styrningen; visioner är en egen signal | H3, H4, H12, H17, H23 (förslag) | SRC-UTB-029 till 037 |
-| Normer förstärks av att de mest anpassade får mest inflytande; mätning inom kategorier ser inte det som faller utanför | H11, H13, H18, H20, H24 (förslag) | SRC-UTB-038 till 042 (designidéer och normativ grund, inte evidens) |
+| Elevernas formella rätt till inflytande når inte styrningen; visioner är en egen signal | H3, H4, H12, H17, H23 | SRC-UTB-029 till 037 |
+| Normer förstärks av att de mest anpassade får mest inflytande; mätning inom kategorier ser inte det som faller utanför | H11, H13, H18, H20, H24 | SRC-UTB-038 till 042 (designidéer och normativ grund, inte evidens) |
 
 ## Källregister
 

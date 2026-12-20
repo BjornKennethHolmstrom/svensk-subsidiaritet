@@ -8,7 +8,7 @@
 
 ## Why
 
-Pupils are the people most affected, and for longest, by how schools are governed, yet they are almost absent from governance. Two in three young people want to influence decisions in their municipality, but only one in eight feels able to (SRC-UTB-031). The [main analysis](..) describes pupils' voice as a distinct kind of signal, visions, which neither the market nor experts capture (hypothesis H23, proposed). The proposal concerns the function *pupils' influence over the school's environment and direction*, where the analysis finds a local advantage with a national floor.
+Pupils are the people most affected, and for longest, by how schools are governed, yet they are almost absent from governance. Two in three young people want to influence decisions in their municipality, but only one in eight feels able to (SRC-UTB-031). The [main analysis](..) describes pupils' voice as a distinct kind of signal, visions, which neither the market nor experts capture (hypothesis H23). The proposal concerns the function *pupils' influence over the school's environment and direction*, where the analysis finds a local advantage with a national floor.
 
 ## What research says
 

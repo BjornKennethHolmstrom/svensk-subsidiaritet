@@ -58,10 +58,23 @@ De **[frysta blindtesten](/evidens/datamodeller/simuleringar/styrningsfaktoriser
 
 ---
 
+## Specifikt från utbildningsanalysen (H23, H24)
+
+**[Utbildningsanalysen](/system-analys/utbildning/)** formulerade två nya hypoteser om vems röst och vems perspektiv som når styrningen. Ingen av frågorna nedan är löst.
+
+- Tillför ungas visioner om framtiden information som inte redan finns i vuxnas och experters underlag, och hur kan det mätas utan att bara räkna hur ofta beslutsfattarna håller med? (Rör H23.)
+- Går det att skilja legitimitetsvinster från informationsvinster när unga får verkligt inflytande, eller kommer de alltid tillsammans? (Rör H23.)
+- Vilka tidiga tecken skiljer verkligt inflytande från tokenism? Kan tillgång till dagordningen, talartid och påverkade beslut mätas utan att bli en poäng för legitimitet? (Rör H23, H4.)
+- Hur ser utbildningsvägarna ut hos dem som formar skolpolitiken jämfört med elevgruppen, och leder alternativa vägar som folkhögskola och komvux till inflytande i samma utsträckning som de vanliga? (Rör H24.)
+- Hur skiljer man normering som skyddar likvärdighet från normering som tränger undan variation? (Rör H24.)
+- Går det att observera det som faller utanför en mätnings kategorier, till exempel elever utan kalibrerat meritvärde, utan att det bara blir ytterligare en kategori? (Rör H24, H13.)
+
+---
+
 ## Strukturella / ämnesövergripande frågor
 
 - Vad är rätt sätt att aggregera evidens över fall med olika kausal identifieringsstyrka, tidshorisonter och definitioner av decentralisering, utan att skapa ett förhastat "subsidiaritetsindex"? (Se den explicita metodologiska varningen i det underliggande fallkorpuset.)
-- Hur bör korpuset representera samevolution mellan arkitektur och kompetens (H18, H20) i stället för att reducera allt till ett enkelriktat påstående om "utbildning → bättre styrning"?
+- Hur bör korpuset representera samevolution mellan arkitektur och kompetens (H18, H20, H24) i stället för att reducera allt till ett enkelriktat påstående om "utbildning → bättre styrning"?
 - Vilka av de 29 GAE-rapporterna har de starkaste, mest direkt testbara institutionella tolkningarna — det vill säga, var bör kartläggningen under **[Så vet vi → GAE-linsen](/evidens/sa-vet-vi/gae/)** utökas först?
 
 ---

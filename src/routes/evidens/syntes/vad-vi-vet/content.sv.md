@@ -65,7 +65,7 @@ Den här sidan presenterar bara påståenden där evidensen just nu stödjer en 
 
 ## Vad som medvetet inte finns med i den här listan
 
-Tre syntespåståenden (C4b, C4c och C6) och tolv hypoteser (H2, H11–H13, H15–H22) är just nu **explorativa, olösta eller för svagt underbyggda** för den här sidan — inte för att de är ointressanta, utan för att evidensen ännu inte stödjer en säker syntes. De finns i **[Evidensmatrisen](/evidens/syntes/matris/)** och **[Vad vi inte vet](/evidens/syntes/okanda/)** i stället för här.
+Tre syntespåståenden (C4b, C4c och C6) och fjorton hypoteser (H2, H11–H13, H15–H24) är just nu **explorativa, olösta eller för svagt underbyggda** för den här sidan — inte för att de är ointressanta, utan för att evidensen ännu inte stödjer en säker syntes. De finns i **[Evidensmatrisen](/evidens/syntes/matris/)** och **[Vad vi inte vet](/evidens/syntes/okanda/)** i stället för här.
 
 C4c — att poolad auktoritet inte är ett monotont skalsteg — är det nyaste exemplet. Det har visst stöd i räddningstjänstresultaten, men vilar på två studier som mäter olika saker.
 

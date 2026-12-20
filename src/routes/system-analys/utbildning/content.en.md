@@ -100,7 +100,7 @@ Instead of asking whether schools should be run by the state or the municipality
 | Follow-up and evaluation | Weak at many authorities; needs common infrastructure but local use | Hybrid | H4, H12 | Medium |
 | Teacher supply | Training national, labour market regional | Hybrid | H6 | Medium |
 | Cooperation with the local community | Builds on local networks, but schools with weak networks need a bridge | Local advantage with bridging function | H14, H17 | Low |
-| Pupils' influence over the school's environment and direction | Requires closeness to pupils, but only works with feedback and a responsible adult; without them it becomes token | Local advantage with a national floor | H4, H17, H23 (proposed) | Low–Medium |
+| Pupils' influence over the school's environment and direction | Requires closeness to pupils, but only works with feedback and a responsible adult; without them it becomes token | Local advantage with a national floor | H4, H17, H23 | Low–Medium |
 
 ## 7. An ongoing experiment: the transition of 2028–2031
 
@@ -135,9 +135,9 @@ The analysis follows responsibility from state to municipality, school and teach
 
 **The same pattern as in the rest of the analysis.** A formal right to influence without real influence is **H4** one step further down: responsibility stops in the curriculum and does not reach the pupils. That forums exist where someone has designated responsibility is **H3**: capacity and a responsible bridge decide whether the room is used. Lundy's four steps can be read as a feedback loop. Without audience and influence the information never reaches the decision-maker (**H12**).
 
-**Three kinds of signal.** The evidence matrix distinguishes preferences (H2) from needs (H2b). Pupils' voice carries a third kind of signal: visions, that is, what young people hope for and worry about in the future they will live in. School choice made the system responsive to preferences, and measurement and experts capture needs, but visions have no channel. This is a knowledge problem, not only a fairness question: a system that must handle great variety needs to receive signals from that variety. The analysis therefore proposes a new hypothesis for the matrix:
+**Three kinds of signal.** The evidence matrix distinguishes preferences (H2) from needs (H2b). Pupils' voice carries a third kind of signal: visions, that is, what young people hope for and worry about in the future they will live in. School choice made the system responsive to preferences, and measurement and experts capture needs, but visions have no channel. This is a knowledge problem, not only a fairness question: a system that must handle great variety needs to receive signals from that variety. The analysis therefore formulates a new hypothesis, now entered in the [evidence matrix](/evidens/syntes/matris/):
 
-> **H23 (proposed):** Governance that receives and responds to young people's visions of the future gains information that neither market signals nor expert assessments provide, and makes decisions with greater legitimacy among those who live longest with the consequences. Confidence: Unresolved. Weakened if young people's input in structured processes does not differ from what adults have already identified, or changes no decisions.
+> **H23:** Governance that receives and responds to young people's visions of the future gains information that neither market signals nor expert assessments provide, and makes decisions with greater legitimacy among those who live longest with the consequences. Confidence: Unresolved. Weakened if young people's input in structured processes does not differ from what adults have already identified, or changes no decisions.
 
 The future can be given institutional form. Since 2015 Wales has had a statutory commissioner who speaks for future generations towards public bodies *(High · SRC-UTB-035)*. That model, though, lets an adult represent the unborn. Young people alive now can speak for themselves.
 
@@ -145,9 +145,9 @@ The future can be given institutional form. Since 2015 Wales has had a statutory
 
 ## 9. The normalisation loop
 
-A system that shapes people to a norm and then gives most influence to those who fit the norm best risks reinforcing itself. This is a self-reinforcing selection loop, and it is missing from the evidence matrix.
+A system that shapes people to a norm and then gives most influence to those who fit the norm best risks reinforcing itself. This is a self-reinforcing selection loop, and it was missing from the [evidence matrix](/evidens/syntes/matris/) until this analysis entered it as H24.
 
-> **H24 (proposed), the normalisation loop:** A system that rewards adaptation to its norms gives most influence to those most adapted. This reduces the variety of perspectives in decisions, which in turn reinforces the norms. Confidence: Unresolved.
+> **H24, the normalisation loop:** A system that rewards adaptation to its norms gives most influence to those most adapted. This reduces the variety of perspectives in decisions, which in turn reinforces the norms. Confidence: Unresolved.
 
 **How the loop relates to the project's other hypotheses.** H11 says more observers do not help when their errors are correlated. The normalisation loop is a mechanism that creates exactly such correlation among decision-makers. H13 concerns preserving several ways of observing, and H18 and H20 how architecture and competence shape each other. H24 adds what is missing: the *selection* of who gains influence. In the terms of the [Variety Gap framework](https://www.bjornkennethholmstrom.org/variety-gap-framework), the loop acts mainly on observation and evaluation, that is, what the system sees and what it counts as important (SRC-UTB-042).
 
@@ -180,8 +180,8 @@ The hypothesis is weakened if people with atypical school paths are equally repr
 
 - That teachers' professional room for action improves teaching *when* capacity is sufficient and results are followed up externally. The proposals rest on this assumption (H1, H3; confidence Medium, international support).
 - That cooperation with the local community can increase motivation without taking time from knowledge goals (H17; confidence Low).
-- That young people's visions of the future are a distinct kind of knowledge that governance currently lacks, separate from both preferences and needs (H23, proposed; confidence Unresolved).
-- That the system's norms are reinforced by the most adapted gaining most influence (H24, proposed; confidence Unresolved).
+- That young people's visions of the future are a distinct kind of knowledge that governance currently lacks, separate from both preferences and needs (H23; confidence Unresolved).
+- That the system's norms are reinforced by the most adapted gaining most influence (H24; confidence Unresolved).
 
 ### What we do not know
 
@@ -254,8 +254,8 @@ Swedish schooling is neither a centralised system that needs decentralising nor 
 | Grades and calibration have a central advantage | H5, H7, C3 | SRC-UTB-012 |
 | Equalisation can coexist with local allocation | H9 | SRC-UTB-013 |
 | Expectations for 2028–2031 | H3, H4, H7, H9, H20, H23 | The project's own hypotheses |
-| Pupils' formal right to influence does not reach governance; visions are a distinct signal | H3, H4, H12, H17, H23 (proposed) | SRC-UTB-029 to 037 |
-| Norms are reinforced by the most adapted gaining most influence; measurement within categories misses what falls outside | H11, H13, H18, H20, H24 (proposed) | SRC-UTB-038 to 042 (design ideas and normative foundation, not evidence) |
+| Pupils' formal right to influence does not reach governance; visions are a distinct signal | H3, H4, H12, H17, H23 | SRC-UTB-029 to 037 |
+| Norms are reinforced by the most adapted gaining most influence; measurement within categories misses what falls outside | H11, H13, H18, H20, H24 | SRC-UTB-038 to 042 (design ideas and normative foundation, not evidence) |
 
 ## Source register
 

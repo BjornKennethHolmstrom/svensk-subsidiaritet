@@ -1,6 +1,6 @@
 # Evidensmatrisen
 
-## Version 0.3 — provisorisk med flit
+## Version 0.4 — provisorisk med flit
 
 Det här är det första syntesskiktet i Svensk Subsidiaritets Evidence-korpus. Statusarna speglar **det nuvarande korpuset**, inte slutliga slutsatser, och uppdateras när nya studier, fall, data och modeller läggs till. Se uppdateringsregeln längst ner.
 
@@ -15,7 +15,7 @@ Det här är det första syntesskiktet i Svensk Subsidiaritets Evidence-korpus. 
 - **Svag** — viss evidens finns, men stödet är begränsat eller dåligt matchat.
 - **Motsagd** — nuvarande evidens strider mot hypotesen.
 
-*Statusfältet kan ibland vara en sammansatt beskrivning snarare än en enskild kategori — t.ex. "Modellstött / empiriskt olöst" (se H2b) eller "Explorativ / olöst" (se H18, H20, H22). Det används när en hypotes har reellt stöd från en formell modell eller simulering, eller har vuxit fram ur ett resultat, men ännu inte prövats empiriskt — en viktig skillnad, inte bara en stilistisk variant av "Olöst".*
+*Statusfältet kan ibland vara en sammansatt beskrivning snarare än en enskild kategori — t.ex. "Modellstött / empiriskt olöst" (se H2b) eller "Explorativ / olöst" (se H18, H20, H22, H23, H24). Det används när en hypotes har reellt stöd från en formell modell eller simulering, eller har vuxit fram ur ett resultat, men ännu inte prövats empiriskt — en viktig skillnad, inte bara en stilistisk variant av "Olöst".*
 
 **Konfidens:** Hög / Medel / Låg / Olöst.
 
@@ -46,12 +46,14 @@ Det här är det första syntesskiktet i Svensk Subsidiaritets Evidence-korpus. 
 | H14 | Styrningsgränser fungerar bättre när de matchar funktionella problemgränser eller har effektiva överbryggande mekanismer. | S3 stödjer starkt vikten av gränsöverskridande samordning; [S5](/evidens/fall/) stödjer samverkan som en överbryggande mekanism; [S1](/evidens/fall/sverige/kommunsammanslagningar/) använder funktionell geografi i utformningen; [styrningsfaktoriseringstestet](/evidens/datamodeller/simuleringar/styrningsfaktorisering/) visar att gränser i praktiken är nästlade — räddningstjänstens lokala noder ligger i en gemensam organisation som ligger i ett större ledningssystem. | Gränsanpassning har ännu inte mätts systematiskt; bilden är mer komplex än en enda "rätt" gräns per funktion. | Hög | Medel–Hög | Villkorat stödd |
 | H15 | En resilient subsidiaritetsarkitektur bör kunna ändra auktoritetsfördelning när problemstrukturen förändras. | S3 visar upprepade gränsjusteringar efter reform; S4 visar iterativ formelrevidering; [S1](/evidens/fall/sverige/kommunsammanslagningar/) visar en korrigering genom lokala organ 1979. | Direkt evidens att adaptiv omfördelning förbättrar utfall saknas. | Delvis | Låg–Medel | Olöst |
 | H16 | Decentraliserat beslutsfattande fungerar bättre när aktörer har tillräcklig medborgerlig/institutionell kompetens. | Konceptuellt stödd; R8-evidenskorpus ännu inte sammanställt. | Kompetens är flerdimensionell; arkitekturen kan kompensera för begränsad kompetens. | Låg | Låg | Olöst |
-| H17 | Meningsfullt deltagande kan i sig förbättra medborgerlig kunskap, politisk effektivitetskänsla och deliberativ förmåga. | Inledande litteratur visar vinster i kunskap, intern politisk effektivitet och resonemang i vissa mini-publics; fullständigt korpus återstår att bygga. | Effekter på bredare medborgarengagemang är mer osäkra; varaktighet är oklar. | Delvis | Medel | Villkorat stödd |
+| H17 | Meningsfullt deltagande kan i sig förbättra medborgerlig kunskap, politisk effektivitetskänsla och deliberativ förmåga. | Inledande litteratur visar vinster i kunskap, intern politisk effektivitet och resonemang i vissa mini-publics; en systematisk översikt av elevers deltagande i skolans beslut (Mager & Nowak 2012) finner medelstark evidens för vinster i demokratiska färdigheter; fullständigt korpus återstår att bygga. | Effekter på bredare medborgarengagemang är mer osäkra; varaktighet är oklar. | Delvis | Medel | Villkorat stödd |
 | H18 | Styrningsarkitekturer och mänskliga förmågor kan utvecklas genom ömsesidigt förstärkande eller försvagande återkopplingsloopar. | Teoretisk kompatibilitet med GAE och medborgardeltagandelitteratur; inget moget longitudinellt test ännu. | Kausal riktning och tidsdynamik är olösta. | Låg–Delvis | Låg | Explorativ / olöst |
 | H19 | Systemtänkande kan förbättra beslutskvalitet i komplexa styrningsmiljöer. | Rimlig och GAE-relevant; robust operationalisering och kausal evidens är ännu inte fastställda. | Risk för svag/begreppsligt tvetydig mätning. | Låg | Låg | Olöst |
 | H20 | Styrningsarkitekturens effektivitet beror delvis på aktörskompetens, medan arkitekturen själv kan forma kompetens. | Framväxande från S2/S3/S5 och R8:s konceptuella arbete; direkta interaktionstest saknas. | Kan vara ickelinjär och starkt kontextberoende. | Delvis | Låg | Explorativ / olöst |
 | H21 | Att gå in i full poolad auktoritet förbättrar inte utfallen enhetligt inom en funktion — riktningen kan skilja sig mellan övergångar. | [S6](/evidens/fall/sverige/raddningstjanst/): Uppsala 2012 (samverkan → gemensam nämnd) ger en liten gynnsam men osäker signal; kohorten 2002 (fem första fullständiga poolningar) ger en stor, internt robust ogynnsam signal vid tröskeln spridning vid ankomst. | Grenarna mäter olika utfall, perioder och övergångar. Att riktningen skiljer sig mellan *övergångar* kan därför inte skiljas från att den skiljer sig mellan *utfallsmått*. Den gynnsamma halvan vilar på en enda behandlad kommun. | Hög | Låg–Medel | Villkorat stödd |
 | H22 | Marginaleffekten av poolad auktoritet beror på hur mycket operativ samordning som redan finns — Effekt(A givet K₀) snarare än en konstant. | Har vuxit fram ur kontrasten mellan S6:s två grenar: formalisering ovanpå mogen samverkan (Uppsala) ser annorlunda ut än första poolning där driften organiseras om (2002). | Inte testad. Kontrasten kan lika gärna bero på epok, utfallsmått, geografi eller slump. En utfallsblind kartläggning av svenska övergångar, klassade efter samordning före övergången, är planerad. | Hög | Låg | Explorativ / olöst |
+| H23 | Styrning som tar emot och svarar på ungas visioner om framtiden får information som varken marknadssignaler (preferenser, jfr H2) eller expertbedömningar (behov, jfr H2b) ger, och fattar beslut med större legitimitet bland dem som lever längst med följderna. | Formulerad i [utbildningsanalysen](/system-analys/utbildning/), avsnitt 8. Indirekt stöd: en systematisk översikt (Mager & Nowak 2012) finner medelstark evidens för att elevers deltagande i skolans beslut stärker demokratiska färdigheter, relationer och skolklimat; MUCF:s Ungdomsrapporten 2026 visar att 66 % av unga vill påverka beslut i kommunen men bara 12 % upplever att de kan; Portugals nationella elevbudget visar att deltagande budgetering i skolor går att genomföra i stor skala. Ingen evidens prövar ännu direkt om ungas visioner tillför ny information. | Det indirekta stödet gäller effekter på deltagarna, inte informationsvärdet för besluten. Ungas bidrag kan spegla vuxnas eller de mest resursstarka ungas perspektiv. Inflytande utan verkan kan väcka frustration (Lundy 2007). Informationsvinst och legitimitetsvinst måste prövas var för sig. | Låg | Låg | Explorativ / olöst |
+| H24 | Ett system som belönar anpassning till sina normer ger mest inflytande åt dem som är mest anpassade, vilket minskar variationen av perspektiv i besluten och i sin tur förstärker normerna (normaliseringsslingan). | Formulerad i [utbildningsanalysen](/system-analys/utbildning/), avsnitt 9, med tre föreslagna test: utbildningsvägar hos beslutsfattare jämfört med elevgruppen, om alternativa vägar (folkhögskola, komvux) leder till inflytande, och om variationen bland förslag som når beslut minskar över tid. Formellt besläktad med H11 (korrelerade observationsfel) och H13 (pluralt observerande). Inga empiriska data sammanställda. | Viss normering är likvärdighet: gemensamma standarder skyddar mot godtycke, och betygsinflationen gynnade redan gynnade elever. Urval efter anpassning kan delvis spegla verklig kompetens. Slingan är svår att skilja från bakomliggande socioekonomisk selektion. Skiljer sig från H18 genom att peka ut en specifik mekanism: urvalet av vem som får inflytande. | Låg | Låg | Explorativ / olöst |
 
 *Fallen S2–S6 har nu egna fullständiga sidor — se [Fall](/evidens/fall/) för S2 (skoldecentralisering), S3 (Ädelreformen), S4 (kommunalekonomisk utjämning), S5 (mellankommunal samverkan) och S6 (räddningstjänsten).*
 
@@ -122,7 +124,8 @@ Det nuvarande korpuset motiverar **inte** påståenden som:
 - högre medborgerliga/utvecklingsmässiga "stadier" ger bättre styrning;
 - gemensamma räddningsnämnder eller räddningstjänstförbund förbättrar generellt utfallen — eller försämrar dem;
 - samverkan är generellt bättre än poolad auktoritet — eller tvärtom;
-- resultatet från 2002 visar ett allmänt "sammanslagningsstraff", eller Uppsala en allmän "integrationsvinst".
+- resultatet från 2002 visar ett allmänt "sammanslagningsstraff", eller Uppsala en allmän "integrationsvinst";
+- ungas deltagande i styrningen förbättrar i sig besluten, eller normer i skolan är generellt skadliga.
 
 Dessa förblir hypoteser, omtvistade tolkningar, eller öppna frågor.
 
@@ -150,6 +153,22 @@ Matrisen ska versioneras. Varje betydande statusändring ska registrera: datum, 
 ---
 
 ## Ändringslogg
+
+### v0.4 — efter utbildningsanalysen (20 december 2026)
+
+**Tillagt underlag:** [Utbildningsanalysen v1.0](/system-analys/utbildning/), avsnitt 8 (elevernas röst i styrningen) och avsnitt 9 (normaliseringsslingan). Underlaget är konceptuellt och delvis indirekt; inga nya fall eller utfallsstudier.
+
+**Ändringar:**
+
+| Post | Före | Efter | Skäl |
+|---|---|---|---|
+| H23 | — | Explorativ / olöst, Låg | Ny. Skiljer visioner från preferenser (H2) och behov (H2b) som signal till styrningen. Det indirekta stödet gäller deltagandets effekter på deltagarna, inte informationsvärdet. |
+| H24 | — | Explorativ / olöst, Låg | Ny. Pekar ut urvalet av vem som får inflytande som en specifik återkopplingsmekanism inom det H18 beskriver generellt. |
+| H17 | Villkorat stödd, Medel | Oförändrad, ny evidens | Mager & Nowak (2012) ger medelstark evidens för vinster i demokratiska färdigheter av elevers deltagande i skolans beslut. Det breddar stödet från mini-publics till skolan men motiverar ingen höjning. |
+
+**Medvetet inte ändrat.** H23 och H24 formulerades i samma arbete som den analys som använder dem. De ska därför inte användas som stöd för syntespåståenden förrän de har prövats på material som inte tagit fram dem. Analysen hämtar också designidéer från Global Governance Frameworks (Capacity Engine, Horizon Protocol, Discovery Commons). Det är designutkast, delvis AI-genererade, och de räknas inte som evidens i matrisen.
+
+---
 
 ### v0.3 — efter räddningstjänstprogrammet (30 september 2026)
 
@@ -209,4 +228,4 @@ Matrisen ska versioneras. Varje betydande statusändring ska registrera: datum, 
 
 ---
 
-*Version: v0.3. Motsvarar det svenska fallurvalet (S1–S6), forskningsämnet R1, de två frysta styrningsfaktoriseringstesten och räddningstjänstprogrammets två frysta grenar.*
+*Version: v0.4. Motsvarar det svenska fallurvalet (S1–S6), forskningsämnet R1, de två frysta styrningsfaktoriseringstesten, räddningstjänstprogrammets två frysta grenar och utbildningsanalysens hypoteser H23 och H24.*
