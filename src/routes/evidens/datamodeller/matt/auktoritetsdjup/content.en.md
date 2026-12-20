@@ -2,6 +2,8 @@
 
 **Status: proposed / not yet validated.** Defined here as a working framework for future data collection, not yet applied systematically to any case with real data.
 
+*The measure is now calculated from the [Chain of Mandates](/evidens/datamodeller/matt/mandatkedjan/) protocol, where criteria (a)–(d) correspond to the cells M formal, M actual, R actual and In actual.*
+
 ---
 
 ## What does it measure?

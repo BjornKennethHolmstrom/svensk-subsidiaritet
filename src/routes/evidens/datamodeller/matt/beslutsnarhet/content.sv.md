@@ -2,6 +2,8 @@
 
 **Status: föreslagen / ännu inte validerad.** Det här måttet definieras här som ett arbetsramverk för framtida datainsamling — det har ännu inte beräknats för något svenskt fall med verklig data. Behandla det som en specifikation, inte ett resultat.
 
+*Representationsdjup och handlingsutrymme beräknas numera från protokollet [Mandatkedjan](/evidens/datamodeller/matt/mandatkedjan/). Responsfördröjning kräver annat underlag.*
+
 ---
 
 ## Vad mäter det?

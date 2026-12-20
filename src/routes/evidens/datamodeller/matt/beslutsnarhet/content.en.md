@@ -2,6 +2,8 @@
 
 **Status: proposed / not yet validated.** This measure is defined here as a working framework for future data collection — it has not yet been calculated for any Swedish case with real data. Treat it as a specification, not a result.
 
+*Representation depth and discretion at the point of contact are now calculated from the [Chain of Mandates](/evidens/datamodeller/matt/mandatkedjan/) protocol. Response lag requires other material.*
+
 ---
 
 ## What does it measure?

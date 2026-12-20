@@ -2,6 +2,8 @@
 
 **Status: föreslaget / ännu inte validerat.** Definierat här som ett arbetsramverk för framtida datainsamling, ännu inte systematiskt tillämpat på något fall med verklig data.
 
+*Måttet beräknas numera från protokollet [Mandatkedjan](/evidens/datamodeller/matt/mandatkedjan/), där kriterierna (a)–(d) motsvarar cellerna M formellt, M faktiskt, R faktiskt och In faktiskt.*
+
 ---
 
 ## Vad mäter det?
