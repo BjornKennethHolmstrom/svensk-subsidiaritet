@@ -14,6 +14,7 @@
 - Forskningen ger inte stöd för att decentraliseringen ensam förklarar resultatfallet. Den ger däremot stöd för att formellt flyttat ansvar utan kapacitet att använda det ger svag styrning.
 - Reformerna 2028–2031 är en pågående omställning. Vi formulerar här i förväg vad vi förväntar oss ska hända, så att projektets idéer om övergångar kan prövas mot verkligheten.
 - Eleverna själva saknas nästan helt i styrningen. Två av tre unga vill påverka beslut i sin kommun, men bara en av åtta upplever att de kan. Avsnitt 8 och ett femte förslag tar upp hur deras röst, och deras visioner om framtiden, kan få en verklig plats.
+- Ett system som ger mest inflytande åt dem som passar dess normer bäst riskerar att förstärka sig självt. Avsnitt 9 formulerar den normaliseringsslingan som en prövbar hypotes och föreslår tre kanaler för att hålla variationen öppen, utan att ge upp det gemensamma golvet.
 
 ## 1. Hur skolan styrs i dag och vart den är på väg
 
@@ -117,6 +118,7 @@ Projektet beskriver [övergångsdalen](/overgang/overgangsdalen) som risken att 
 | **Kapacitetssambandet:** kombinationen av lokalt arbetssätt och central examination ger störst förbättring där kapaciteten redan är hög (H3, SRC-UTB-008) | Skillnad i kalibrerat meritvärde mellan huvudmän över tid | Att skillnaderna minskar lika mycket i små och resurssvaga kommuner |
 | **Normens räckvidd:** en vägledande finansieringsnorm används främst av kommuner som redan ligger nära den och minskar därför inte spridningen (H9) | Spridning i kostnad per elev före och efter, justerad för behov | Att spridningen minskar även bland kommuner som låg långt under normen |
 | **Röstdal:** när innehåll och tid regleras centralt sjunker elevernas upplevda inflytande i skolan, utan att något annat forum tar över (H4, H23) | Skolinspektionens Skolenkät, frågeområdet elevinflytande, 2026–2032 (SRC-UTB-036) | Att elevernas upplevda inflytande är oförändrat eller ökar under införandet |
+| **Smalare synfält:** när mätningen blir exaktare inom en kategori blir de elever som faller utanför den, som de som inte skriver slutproven eller är långvarigt frånvarande, sämre fångade i uppföljningen (H24) | Andelen elever som saknar kalibrerat meritvärde, och hur ofta de förekommer i huvudmännens kvalitetsrapporter, 2028–2032 | Att andelen utanför mätningen minskar och att de följs upp lika ofta som andra elever |
 
 Resultaten kommer att redovisas här när data finns, även där de talar emot projektets idéer.
 
@@ -145,6 +147,32 @@ Framtiden kan få institutionell form. Wales har sedan 2015 en lagstadgad kommis
 
 **Spänningen.** Barn behöver också vuxna som tar ansvar. Barnkonventionen säger att barnets åsikter ska tillmätas betydelse i förhållande till ålder och mognad. Det betyder att röst och vuxenansvar inte står mot varandra. Golvet, alltså kunskapskraven, är gemensamt, medan vägarna och syftet kan formas tillsammans med eleverna. Det femte förslaget, [elevmandat](./elevmandat), prövar hur det kan göras.
 
+## 9. Normaliseringsslingan
+
+Ett system som formar människor efter en norm och sedan ger mest inflytande åt dem som passar normen bäst riskerar att förstärka sig självt. Det är en självförstärkande urvalsslinga, och den saknas i evidensmatrisen.
+
+> **H24 (förslag), normaliseringsslingan:** Ett system som belönar anpassning till sina normer ger mest inflytande åt dem som är mest anpassade. Det minskar variationen av perspektiv i besluten, vilket i sin tur förstärker normerna. Säkerhet: Olöst.
+
+**Hur slingan hänger ihop med projektets övriga hypoteser.** H11 säger att fler observatörer inte hjälper när deras fel samvarierar. Normaliseringsslingan är en mekanism som skapar just sådan samvariation bland beslutsfattarna. H13 handlar om att bevara flera sätt att observera, och H18 och H20 om hur arkitektur och kompetens formar varandra. H24 lägger till det som saknas: *urvalet* av vem som får inflytande. I [Variety Gap-ramverkets](https://www.bjornkennethholmstrom.org/variety-gap-framework) termer verkar slingan främst på observation och värdering, alltså vad systemet ser och vad det räknar som viktigt (SRC-UTB-042).
+
+**Hur den kan prövas.**
+
+1. Jämför utbildningsvägarna hos dem som formar skolpolitiken, i skolnämnder, utbildningsutskott och myndigheter, med elevgruppens.
+2. Följ om alternativa vägar, som folkhögskola och komvux, leder till inflytande i samma utsträckning som de vanliga.
+3. Undersök om variationen bland de förslag som når beslut minskar över tid.
+
+Hypotesen försvagas om människor med atypiska skolvägar är lika representerade bland beslutsfattarna, eller om beslutsfattarnas syn på skolan inte hänger ihop med deras egen skolgång.
+
+**På gott och ont.** En del av stelheten är också likvärdighet. Gemensamma standarder skyddar mot godtycke, och betygsinflationen gynnade dem som redan hade det bra. Uppgiften är därför inte att lösa upp normen. Den är att hålla golvet gemensamt och öppna de kanaler där variation kan komma in:
+
+| Kanal | Fråga | I den här analysen |
+|---|---|---|
+| Vem som observeras | Vilka elever och förmågor syns i uppföljningen? | Periferiobservation, nedan |
+| Vem som validerar | Vem får intyga att någon kan något? | [Portföljer i två nivåer](./portfoljbaserad-bedomning) |
+| Vem som får forma | Vems röst når besluten? | [Elevmandat](./elevmandat), avsnitt 8 |
+
+**Periferiobservation.** Ett mått på variation som räknas inom befintliga kategorier märker inte när det som ligger utanför kategorierna försvinner. Ramverket Discovery Commons bygger därför in en fast skyldighet att observera utanför de egna kategorierna (SRC-UTB-041). Från 2028 mäter det kalibrerade meritvärdet allt exaktare inom en kategori. Därför föreslår analysen en motsvarighet: en fast andel av huvudmännens och Skolverkets uppföljning, förslagsvis 2 procent, riktas alltid mot det som mätningen inte fångar. Det kan vara elever utan kalibrerat meritvärde, elever som är långvarigt frånvarande, elever på introduktionsprogram och förmågor som proven inte mäter. Urvalet ska överrepresentera dem som står längst från normen, resultaten ska redovisas för sig och aldrig slås ihop med genomsnitt, och andelen får inte flyttas för att andra indikatorer ser bra ut. Det är en designidé med status [H], och den hittills enda indikatorn finns som "smalare synfält" i avsnitt 7.
+
 <Kunskapslage status="nuvarande">
 
 ### Det här vet vi
@@ -159,6 +187,7 @@ Framtiden kan få institutionell form. Wales har sedan 2015 en lagstadgad kommis
 - Att lärares professionella handlingsutrymme förbättrar undervisningen *när* kapaciteten är tillräcklig och resultaten följs upp externt. Förslagen bygger på det antagandet (H1, H3; säkerhet Medel, internationellt stöd).
 - Att samverkan med lokalsamhället kan öka motivationen utan att ta tid från kunskapsmålen (H17; säkerhet Låg).
 - Att ungas visioner om framtiden är en egen sorts kunskap som styrningen saknar i dag, skild från både preferenser och behov (H23, förslag; säkerhet Olöst).
+- Att systemets normer förstärks av att de mest anpassade får mest inflytande (H24, förslag; säkerhet Olöst).
 
 ### Det här vet vi inte
 
@@ -183,9 +212,21 @@ Förslagen är idéer att pröva i begränsade piloter med utvärdering. De gäl
 |--------|------------------|------|
 | [Läranderingar](./laranderingar) | Återkommande projekt med yrkespersoner och andra kunniga från lokalsamhället, under lärarens ledning, och en lokal förmedling som brygga för skolor med svaga nätverk | Behålls som pilot. Bäst underbyggt av de fyra, men främst för motivation och vägar till arbetslivet, inte för kunskapsresultat |
 | [Lokala profiler i undervisningen](./kommunal-laroplansautonomi) | Större utrymme att koppla delar av undervisningen till lokala förhållanden inom nationella kunskapskrav | Utforskande. Rättsläget ändras med de nya läroplanerna 2028, och erfarenheten från 1990-talets skolplaner talar för att utrymme inte räcker utan kapacitet |
-| [Portföljer som bedömningsunderlag](./portfoljbaserad-bedomning) | Elevportföljer som ett av flera underlag för lärarens betygssättning | Avgränsat. Prövas som underlag inom skolan, inte som urvalsgrund, eftersom meritvärdet från 2031 kalibreras mot proven |
+| [Portföljer som bedömningsunderlag](./portfoljbaserad-bedomning) | Elevportföljer som ett av flera underlag för lärarens betygssättning | Två nivåer: lokalt intygade färdigheter som inte påverkar meritvärdet, och underlag för betyg. Inte urvalsgrund, eftersom meritvärdet från 2031 kalibreras mot proven |
 | [Lärarkooperativ](./lararkooperativ) | Lärare som tillsammans driver en fristående skola som ekonomisk förening | Behålls som liten pilot. Evidensen är svag och mest beskrivande |
 | [Elevmandat](./elevmandat) | En elevbudget på varje skola och ett kommunalt elevråd, delvis lottat, vars yttranden kommunen måste besvara skriftligt | Nytt i december 2026. Pilot. Stöd för demokratiska färdigheter och skolklimat, inte för kunskapsresultat; största risken är skenbart inflytande |
+
+### Värdeprövning av förslagen
+
+Tabellen är ett värdeomdöme, inte en evidensbedömning, och visas för sig så att läsaren ser var värdena kommer in. Frågorna kommer från projektets normativa grund: skyddar effekterna värdighet, minskar de undvikbar skada, fördelar de meningsfull handlingskraft, och förblir de öppna för korrigering (SRC-UTB-038)?
+
+| Förslag | Värdighet | Undvikbar skada | Meningsfull handlingskraft | Öppet för korrigering |
+|---|---|---|---|---|
+| Läranderingar | Erkänner kunskap som finns utanför skolan | Kan ta tid från ämnen; kunskapsresultat är avbrottskriterium | Elever och lokalsamhälle får roller; förmedlingen jämnar ut tillgången | Avbryt, justera, fortsätt mot jämförelsegrupp |
+| Lokala profiler | Elevernas närmiljö räknas | Kan öka skillnaderna mellan skolor | Lärare, elever och lokalsamhälle formar profilen | Jämförelsegrupp och granskning av profilerna |
+| Portföljer i två nivåer | Förmågor utanför proven erkänns | Osäker bedömning, därför två nivåer | Eleverna kan visa vad de kan på fler sätt | Samstämmigheten mäts |
+| Lärarkooperativ | Lärarnas professionella omdöme | Fler huvudmän och ekonomisk sårbarhet | Lärarna får inflytande över sin arbetsplats | Tillsyn och avbrottskriterium |
+| Elevmandat | Elever som medborgare redan nu | Skenbart inflytande kan skapa frustration | Elever, även de som lottas, når besluten | Skriftliga svar, mätning av tokenism, avbrottskriterium |
 
 ## Invändningar
 
@@ -222,8 +263,11 @@ Svensk skola är varken ett centraliserat system som behöver decentraliseras el
 | Utjämning kan samexistera med lokal fördelning | H9 | SRC-UTB-013 |
 | Förväntningar för 2028–2031 | H3, H4, H7, H9, H20, H23 | Projektets egna hypoteser |
 | Elevernas formella rätt till inflytande når inte styrningen; visioner är en egen signal | H3, H4, H12, H17, H23 (förslag) | SRC-UTB-029 till 037 |
+| Normer förstärks av att de mest anpassade får mest inflytande; mätning inom kategorier ser inte det som faller utanför | H11, H13, H18, H20, H24 (förslag) | SRC-UTB-038 till 042 (designidéer och normativ grund, inte evidens) |
 
 ## Källregister
+
+GGF-ramverken (SRC-UTB-039 till 041) är designutkast vars text delvis är AI-genererad och inte systematiskt faktagranskad. De används som designidéer med status [H], inte som evidens.
 
 Status: *verified* = kontrollerad mot källan i denna version; *needs_recheck* = källan finns men uppgiften är hämtad från andrahandskälla eller sammanfattning; *planned* = källa som bör läggas till.
 
@@ -257,8 +301,13 @@ Status: *verified* = kontrollerad mot källan i denna version; *needs_recheck* =
 | SRC-UTB-035 | [Well-being of Future Generations (Wales) Act 2015](https://faolex.fao.org/en/documents/LEX-FAOC197360/well-being-of-future-generations-wales-act-2015-gbr-2015) | Lagstiftning | verified |
 | SRC-UTB-036 | Skolinspektionen, [Fakta om Skolenkäten 2024](https://skolinspektionen.se/globalassets/02-beslut-rapporter-stat/statistik/statistik-skolenkaten/2024/fakta-om-skolenkaten-2024.pdf) | Myndighet | verified |
 | SRC-UTB-037 | Skollag (2010:800) 4 kap. 9 § om elevinflytande; Lag (2018:1197) om FN:s konvention om barnets rättigheter; Europarådet om [artikel 12](https://www.coe.int/en/web/compasito/participation) | Lagstiftning | needs_recheck (lagrum) |
+| SRC-UTB-038 | Holmström, Hjärtats politiska filosofi: [översikt](https://www.bjornkennethholmstrom.org/political-philosophy-of-the-heart/outline) och [institutionellt uttryck](https://www.bjornkennethholmstrom.org/political-philosophy-of-the-heart/institutional-expression) | Projektets normativa grund | Normativ, inte evidens |
+| SRC-UTB-039 | Global Governance Frameworks, *The Capacity Engine* v3.1 (april 2026) | Designramverk | Läst i sin helhet; designidé [H] |
+| SRC-UTB-040 | Global Governance Frameworks, *Horizon Protocol* v3.0.1 (augusti 2026) | Designramverk | Läst i sin helhet; designidé [H] |
+| SRC-UTB-041 | Global Governance Frameworks, *The Discovery Commons* v1.2 (december 2026) | Designramverk | Läst i sin helhet; designidé [H] |
+| SRC-UTB-042 | Holmström, [The Variety Gap framework](https://www.bjornkennethholmstrom.org/variety-gap-framework) | Forskningsverktyg | Ej validerat |
 | – | Skollag (2010:800) | Lagstiftning | verified |
 
 Källor som bara används på förslagssidorna (SRC-UTB-018 till 024, 027 och 028) finns i registren där.
 
-*Sidan lyftes till evidensstandard i december 2026: uppdaterad med PISA 2025, Skolverkets likvärdighetsrapport 2025 och reformbesluten 2026; påståenden om decentraliseringsgrad och nordisk jämförelse nedtonade eller borttagna; avsnitt om decentraliseringskontroll, funktionsvis placering, förväntningar för 2028–2031 och elevernas röst i styrningen tillagda, liksom det femte förslaget elevmandat. Den tidigare versionen reviderades i september 2026.*
+*Sidan lyftes till evidensstandard i december 2026: uppdaterad med PISA 2025, Skolverkets likvärdighetsrapport 2025 och reformbesluten 2026; påståenden om decentraliseringsgrad och nordisk jämförelse nedtonade eller borttagna; avsnitt om decentraliseringskontroll, funktionsvis placering, förväntningar för 2028–2031 och elevernas röst i styrningen tillagda, liksom det femte förslaget elevmandat, avsnittet om normaliseringsslingan, värdeprövningen och portföljer i två nivåer. Den tidigare versionen reviderades i september 2026.*

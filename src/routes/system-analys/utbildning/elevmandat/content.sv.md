@@ -43,6 +43,14 @@ Upplägget följer Lundys fyra steg: utrymme, röst, publik och verkan (SRC-UTB-
 3. **Framtidsfrågan.** En gång om året formulerar rådet elevernas visioner för skolan och kommunen på tio till tjugo års sikt, som underlag till skolnämndens plan.
 4. **En ansvarig vuxen** i kommunen samordnar arbetet och ser till att återkopplingen sker. I projektets språk är det en [broinstitution](/overgang/broinstitutioner).
 
+### Tre verktyg från Horizon Protocol
+
+Tre verktyg från ramverket Horizon Protocol passar elevmandatet nästan direkt (SRC-UTB-040). Ramverket säger också att bindande makt bara kan komma från det beslutande organets egna regler, vilket stämmer med att nämnden här fattar besluten och ingen lagändring krävs.
+
+- **Skuggbedömning.** En gång om året bedömer rådet kommunens skolbudget eller en större skolfråga utifrån hur den påverkar dem som är unga i dag och kommande generationer, och publicerar bedömningen. Horizon använder ett viktat poängsystem, men vikterna saknar förankring i data. Här används i stället fasta frågor och en kvalitativ bedömning. Skuggbedömningen ingår i framtidsfrågan.
+- **Mätning av tokenism.** För varje möte dokumenteras om rådets frågor kom upp på dagordningen, hur mycket talartid eleverna fick och vilka beslut som påverkades. Det gör avbrottskriteriet mätbart, men får inte bli en poäng för legitimitet.
+- **Tidskapslar.** Vid större beslut skriver ledamöterna i skolnämnden ett kort brev till framtiden om varför de beslutade som de gjorde. Elevrådet förvarar breven och läser dem offentligt efter tio år.
+
 ## Vinster, nackdelar och osäkerheter
 
 | | |
@@ -70,7 +78,7 @@ Upplägget följer Lundys fyra steg: utrymme, röst, publik och verkan (SRC-UTB-
 
 **Omfattning:** Fem till tio kommuner av olika storlek under tre år. Piloten kan starta redan läsåret 2027/28, eftersom den inte rör undervisningstid, betyg eller läroplan.
 
-**Utvärdering:** Skolenkätens frågor om elevinflytande jämfört med liknande kommuner, skolklimat, andelen genomförda elevbudgetförslag, deltagarnas bakgrund jämfört med elevgruppen, och antalet nämndbeslut som ändrats efter rådets yttranden. Elevernas visioner sammanställs och jämförs med vad nämndens egna underlag redan innehöll, för att pröva H23.
+**Utvärdering:** Skolenkätens frågor om elevinflytande jämfört med liknande kommuner, mötesprotokollens uppgifter om dagordning, talartid och påverkade beslut, skolklimat, andelen genomförda elevbudgetförslag, deltagarnas bakgrund jämfört med elevgruppen, och antalet nämndbeslut som ändrats efter rådets yttranden. Elevernas visioner sammanställs och jämförs med vad nämndens egna underlag redan innehöll, för att pröva H23.
 
 ## Grov kostnadsuppskattning
 
@@ -118,9 +126,10 @@ Upplägget följer Lundys fyra steg: utrymme, röst, publik och verkan (SRC-UTB-
 | SRC-UTB-031 | MUCF (2026), [Ungdomsrapporten 2026](https://via.tt.se/pressmeddelande/4678295/tva-av-tre-unga-vill-paverka-kommuner-behover-ta-storre-ansvar?lang=sv), pressmeddelande 8 december 2026 | verified (hela rapporten: needs_recheck) |
 | SRC-UTB-032 | IIEP-UNESCO, [Open government empowers students](https://etico.iiep.unesco.org/en/open-government-empowers-students-portugal-peru) och [fallstudie om Portugal](https://etico.iiep.unesco.org/node/8388); Abrantes, [O orçamento participativo das escolas](https://ojs.up.pt/index.php/esc-ciie/article/download/610/447/1929) | verified |
 | SRC-UTB-033 | Skolverket (2023), [ICCS 2022](https://www.skolverket.se/download/18.676c5a2f18c1907a08f1d/1701245955387/pdf12176.pdf); IEA, [ICCS 2022 Assessment Framework, kap. 1](https://link.springer.com/chapter/10.1007/978-3-031-20113-4_1) | verified (delvis läst) |
+| SRC-UTB-040 | Global Governance Frameworks, *Horizon Protocol* v3.0.1 (augusti 2026). Designutkast, delvis AI-genererat | designidé [H] |
 | SRC-UTB-036 | Skolinspektionen, [Fakta om Skolenkäten 2024](https://skolinspektionen.se/globalassets/02-beslut-rapporter-stat/statistik/statistik-skolenkaten/2024/fakta-om-skolenkaten-2024.pdf) | verified |
 | SRC-UTB-037 | Skollag (2010:800) 4 kap. 9 §; Lag (2018:1197) om FN:s konvention om barnets rättigheter; Europarådet om [artikel 12](https://www.coe.int/en/web/compasito/participation) | needs_recheck (lagrum) |
 
-*Sidan skrevs i december 2026 som det femte förslaget i utbildningsanalysen.*
+*Sidan skrevs i december 2026 som det femte förslaget i utbildningsanalysen, och kompletterades samma månad med tre verktyg från Horizon Protocol.*
 
 [← Tillbaka till huvudartikeln](..)

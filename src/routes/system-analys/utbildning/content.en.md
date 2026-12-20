@@ -10,6 +10,7 @@
 - Research does not support the view that decentralisation alone explains the decline. It does support the view that formally transferred responsibility without the capacity to use it produces weak governance.
 - The reforms of 2028–2031 are an ongoing transition. We state in advance what we expect to happen, so that the project's ideas about transitions can be tested against reality.
 - Pupils themselves are almost entirely absent from governance. Two in three young people want to influence decisions in their municipality, but only one in eight feels able to. Section 8 and a fifth proposal address how their voice, and their visions of the future, can gain a real place.
+- A system that gives most influence to those who best fit its norms risks reinforcing itself. Section 9 states this normalisation loop as a testable hypothesis and proposes three channels for keeping variety open, without giving up the common floor.
 
 ## 1. How schools are governed today and where they are heading
 
@@ -113,6 +114,7 @@ The project describes the [transition valley](/overgang/overgangsdalen) as the r
 | **Capacity link:** local methods combined with central examination bring the largest improvement where capacity is already high (H3, SRC-UTB-008) | Differences in calibrated merit value between authorities over time | Differences shrinking as much in small and resource-poor municipalities |
 | **Reach of the norm:** a guiding funding norm is mainly used by municipalities already close to it and so does not reduce dispersion (H9) | Dispersion in cost per pupil before and after, adjusted for need | Dispersion falling also among municipalities that were far below the norm |
 | **Voice valley:** as content and time are regulated centrally, pupils' perceived influence in school falls, with no other forum taking over (H4, H23) | The Schools Inspectorate's school survey, question area on pupil influence, 2026–2032 (SRC-UTB-036) | Pupils' perceived influence being unchanged or rising during introduction |
+| **Narrower field of view:** as measurement becomes more precise within one category, pupils who fall outside it, such as those not sitting the final tests or with long-term absence, are less well captured in follow-up (H24) | Share of pupils without a calibrated merit value, and how often they appear in providers' quality reports, 2028–2032 | The share outside measurement falling, and those pupils being followed up as often as others |
 
 Results will be reported here when data are available, including where they speak against the project's ideas.
 
@@ -141,6 +143,32 @@ The future can be given institutional form. Since 2015 Wales has had a statutory
 
 **The tension.** Children also need adults who take responsibility. The Convention says that children's views should be given due weight in accordance with age and maturity. Voice and adult responsibility therefore do not stand against each other. The floor, that is the knowledge requirements, is common, while the paths and the purpose can be shaped together with pupils. The fifth proposal, [Pupil mandate](./elevmandat), tests how this can be done.
 
+## 9. The normalisation loop
+
+A system that shapes people to a norm and then gives most influence to those who fit the norm best risks reinforcing itself. This is a self-reinforcing selection loop, and it is missing from the evidence matrix.
+
+> **H24 (proposed), the normalisation loop:** A system that rewards adaptation to its norms gives most influence to those most adapted. This reduces the variety of perspectives in decisions, which in turn reinforces the norms. Confidence: Unresolved.
+
+**How the loop relates to the project's other hypotheses.** H11 says more observers do not help when their errors are correlated. The normalisation loop is a mechanism that creates exactly such correlation among decision-makers. H13 concerns preserving several ways of observing, and H18 and H20 how architecture and competence shape each other. H24 adds what is missing: the *selection* of who gains influence. In the terms of the [Variety Gap framework](https://www.bjornkennethholmstrom.org/variety-gap-framework), the loop acts mainly on observation and evaluation, that is, what the system sees and what it counts as important (SRC-UTB-042).
+
+**How it can be tested.**
+
+1. Compare the educational paths of those who shape school policy, on school boards, parliamentary committees and in agencies, with those of the pupil population.
+2. Follow whether alternative paths, such as folk high schools and municipal adult education, lead to influence to the same extent as the usual ones.
+3. Examine whether the variety among proposals that reach decisions narrows over time.
+
+The hypothesis is weakened if people with atypical school paths are equally represented among decision-makers, or if decision-makers' views of school are unrelated to their own schooling.
+
+**For better and worse.** Part of the rigidity is also equity. Common standards protect against arbitrariness, and grade inflation favoured those who were already advantaged. The task is therefore not to dissolve the norm. It is to keep the floor common and open the channels through which variety can enter:
+
+| Channel | Question | In this analysis |
+|---|---|---|
+| Who is observed | Which pupils and abilities show up in follow-up? | Peripheral observation, below |
+| Who validates | Who may certify that someone can do something? | [Portfolios in two tiers](./portfoljbaserad-bedomning) |
+| Who gets to shape | Whose voice reaches decisions? | [Pupil mandate](./elevmandat), section 8 |
+
+**Peripheral observation.** A measure of variety computed within existing categories does not notice when what lies outside those categories disappears. The Discovery Commons framework therefore builds in a fixed duty to observe outside its own categories (SRC-UTB-041). From 2028, the calibrated merit value measures ever more precisely within one category. The analysis therefore proposes an equivalent: a fixed share of providers' and the National Agency for Education's follow-up, suggested at 2 per cent, is always directed at what measurement does not capture. That can include pupils without a calibrated merit value, pupils with long-term absence, pupils on introductory programmes and abilities the tests do not measure. Sampling should over-represent those furthest from the norm, results should be reported separately and never merged into averages, and the share may not be moved because other indicators look good. This is a design idea with status [H], and its only indicator so far is "narrower field of view" in section 7.
+
 ### What we know
 
 - Responsible authorities have been municipal and independent since 1991–1992, and about one fifth of year 9 pupils attend independent schools.
@@ -153,6 +181,7 @@ The future can be given institutional form. Since 2015 Wales has had a statutory
 - That teachers' professional room for action improves teaching *when* capacity is sufficient and results are followed up externally. The proposals rest on this assumption (H1, H3; confidence Medium, international support).
 - That cooperation with the local community can increase motivation without taking time from knowledge goals (H17; confidence Low).
 - That young people's visions of the future are a distinct kind of knowledge that governance currently lacks, separate from both preferences and needs (H23, proposed; confidence Unresolved).
+- That the system's norms are reinforced by the most adapted gaining most influence (H24, proposed; confidence Unresolved).
 
 ### What we do not know
 
@@ -175,9 +204,21 @@ The proposals are ideas to test in limited pilots with evaluation. They concern 
 |--------|------------------|------|
 | [Learning Rings](./laranderingar) | Recurring projects with professionals and other knowledgeable people from the local community, led by the teacher, and a local brokerage as a bridge for schools with weak networks | Kept as a pilot. Best supported of the four, but mainly for motivation and pathways to work, not for knowledge results |
 | [Local profiles in teaching](./kommunal-laroplansautonomi) | More room to link parts of teaching to local conditions within national knowledge requirements | Exploratory. The legal framework changes with the new curricula in 2028, and the experience of 1990s school plans suggests room is not enough without capacity |
-| [Portfolios as assessment material](./portfoljbaserad-bedomning) | Pupil portfolios as one of several bases for the teacher's grading | Narrowed. Tested as evidence within the school, not as an admission criterion, since merit values from 2031 are calibrated against tests |
+| [Portfolios as assessment material](./portfoljbaserad-bedomning) | Pupil portfolios as one of several bases for the teacher's grading | Two tiers: locally certified skills that do not affect the merit value, and evidence for grading. Not an admission criterion, since merit values from 2031 are calibrated against tests |
 | [Teacher cooperatives](./lararkooperativ) | Teachers jointly running an independent school as an economic association | Kept as a small pilot. Evidence is weak and mostly descriptive |
 | [Pupil mandate](./elevmandat) | A pupil budget at every school and a municipal pupil council, partly chosen by lot, whose statements the municipality must answer in writing | New in December 2026. Pilot. Supported for democratic skills and school climate, not for knowledge results; the main risk is token influence |
+
+### Value review of the proposals
+
+The table is a value judgement, not an evidence assessment, and is shown separately so that readers can see where values enter. The questions come from the project's normative foundation: do the effects protect dignity, reduce avoidable harm, distribute meaningful agency, and remain open to correction (SRC-UTB-038)?
+
+| Proposal | Dignity | Avoidable harm | Meaningful agency | Open to correction |
+|---|---|---|---|---|
+| Learning Rings | Recognises knowledge that exists outside school | May take time from subjects; knowledge results are a stop criterion | Pupils and community get roles; the brokerage evens out access | Stop, adjust, continue against a comparison group |
+| Local profiles | Pupils' surroundings count | May widen differences between schools | Teachers, pupils and community shape the profile | Comparison group and review of profiles |
+| Portfolios in two tiers | Abilities beyond tests are recognised | Uncertain assessment, hence two tiers | Pupils can show what they can do in more ways | Rater agreement is measured |
+| Teacher cooperatives | Teachers' professional judgement | More providers and financial vulnerability | Teachers gain influence over their workplace | Supervision and stop criterion |
+| Pupil mandate | Pupils as citizens already now | Token influence may breed frustration | Pupils, including those chosen by lot, reach decisions | Written replies, measurement of tokenism, stop criterion |
 
 ## Objections
 
@@ -214,8 +255,11 @@ Swedish schooling is neither a centralised system that needs decentralising nor 
 | Equalisation can coexist with local allocation | H9 | SRC-UTB-013 |
 | Expectations for 2028–2031 | H3, H4, H7, H9, H20, H23 | The project's own hypotheses |
 | Pupils' formal right to influence does not reach governance; visions are a distinct signal | H3, H4, H12, H17, H23 (proposed) | SRC-UTB-029 to 037 |
+| Norms are reinforced by the most adapted gaining most influence; measurement within categories misses what falls outside | H11, H13, H18, H20, H24 (proposed) | SRC-UTB-038 to 042 (design ideas and normative foundation, not evidence) |
 
 ## Source register
+
+The GGF frameworks (SRC-UTB-039 to 041) are design drafts whose text is partly AI-generated and not systematically fact-checked. They are used as design ideas with status [H], not as evidence.
 
 Status: *verified* = checked against the source in this version; *needs_recheck* = the source exists but the information was taken from a secondary source or summary; *planned* = a source that should be added.
 
@@ -249,8 +293,13 @@ Status: *verified* = checked against the source in this version; *needs_recheck*
 | SRC-UTB-035 | [Well-being of Future Generations (Wales) Act 2015](https://faolex.fao.org/en/documents/LEX-FAOC197360/well-being-of-future-generations-wales-act-2015-gbr-2015) | Legislation | verified |
 | SRC-UTB-036 | Schools Inspectorate, [Fakta om Skolenkäten 2024](https://skolinspektionen.se/globalassets/02-beslut-rapporter-stat/statistik/statistik-skolenkaten/2024/fakta-om-skolenkaten-2024.pdf) | Agency | verified |
 | SRC-UTB-037 | Education Act (2010:800) Ch. 4 s. 9 on pupil influence; Act (2018:1197) on the UN Convention on the Rights of the Child; Council of Europe on [Article 12](https://www.coe.int/en/web/compasito/participation) | Legislation | needs_recheck (provisions) |
+| SRC-UTB-038 | Holmström, Political Philosophy of the Heart: [outline](https://www.bjornkennethholmstrom.org/political-philosophy-of-the-heart/outline) and [institutional expression](https://www.bjornkennethholmstrom.org/political-philosophy-of-the-heart/institutional-expression) | The project's normative foundation | Normative, not evidence |
+| SRC-UTB-039 | Global Governance Frameworks, *The Capacity Engine* v3.1 (April 2026) | Design framework | Read in full; design idea [H] |
+| SRC-UTB-040 | Global Governance Frameworks, *Horizon Protocol* v3.0.1 (August 2026) | Design framework | Read in full; design idea [H] |
+| SRC-UTB-041 | Global Governance Frameworks, *The Discovery Commons* v1.2 (December 2026) | Design framework | Read in full; design idea [H] |
+| SRC-UTB-042 | Holmström, [The Variety Gap framework](https://www.bjornkennethholmstrom.org/variety-gap-framework) | Research tool | Not validated |
 | – | Education Act (2010:800) | Legislation | verified |
 
 Sources used only on the proposal pages (SRC-UTB-018 to 024, 027 and 028) are listed in the registers there.
 
-*This page was brought up to the evidence standard in December 2026: updated with PISA 2025, the National Agency for Education's 2025 equity report and the 2026 reform decisions; claims about the degree of decentralisation and the Nordic comparison toned down or removed; sections on the decentralisation check, function-by-function placement, expectations for 2028–2031 and pupils' voice in governance added, together with the fifth proposal, Pupil mandate. The previous version was revised in September 2026.*
+*This page was brought up to the evidence standard in December 2026: updated with PISA 2025, the National Agency for Education's 2025 equity report and the 2026 reform decisions; claims about the degree of decentralisation and the Nordic comparison toned down or removed; sections on the decentralisation check, function-by-function placement, expectations for 2028–2031 and pupils' voice in governance added, together with the fifth proposal, Pupil mandate, the section on the normalisation loop, the value review and portfolios in two tiers. The previous version was revised in September 2026.*
