@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.2, utkast inför pilot.** Protokollet är ännu inte tillämpat på verklig data. Det prövas först i en metodpilot (se nedan). Efter piloten revideras det och fryses som version 0.3. När det frysts får det inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
+**Status: version 0.3, reviderad efter metodpiloten.** Protokollet är prövat på pilotmaterial och dubbelkodat, men ännu inte tillämpat skarpt. Innan det fryses kodas samma tolv positioner en gång till med de nya reglerna (se [metodnotisen](/evidens/datamodeller/matt/mandatkedjan/pilot/)). När det frysts får det inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
 
 ---
 
@@ -24,10 +24,10 @@ Protokollet ger en **profil**, inte ett index. Det finns ingen sammanvägd poän
 - **Beslutstyp:** ett avgränsat slags beslut inom funktionen. Mandat kartläggs per beslutstyp, eftersom samma nivå kan ha stort utrymme i ett beslut och inget i ett annat.
 - **Formellt:** vad lag, förordning och lokala styrdokument säger.
 - **Faktiskt:** vad som går att belägga om hur det fungerar i praktiken.
-- **Tidpunkt:** när läget gäller. Dokument daterade före en reform beskriver läget före, även om de läses senare.
+- **Period och tidsfönster:** *perioden* är den faktiska tid läget gäller, till exempel 2017/18. *Tidsfönstret* anger om perioden hör till något av projektets jämförelsefönster (T-1, T0, T1) eller ligger utanför. Dokument daterade före en reform beskriver läget före, även om de läses senare.
 - **Berörda:** de vars villkor beslutstypen direkt påverkar. För resursfördelning i grundskolan är det eleverna och, för B3 och B4, lärarna.
 
-**Analysenheten.** En *position* är en kombination av kedja, kedjetyp, tidpunkt, beslutstyp, nivå och dimension. Varje position har två *koder*: en formell och en faktisk. I kodningsmallen står de på samma rad. Samstämmighet, täckningsgrad och resultat beräknas och redovisas alltid separat för formella och faktiska koder.
+**Analysenheten.** En *position* är en kombination av kedja, kedjetyp, period, beslutstyp, nivå och dimension. Varje position har två *koder*: en formell och en faktisk. I kodningsmallen står de på samma rad. Samstämmighet, täckningsgrad och resultat beräknas och redovisas alltid separat för formella och faktiska koder.
 
 ---
 
@@ -72,7 +72,7 @@ Dimensionerna är det rekursiva testet från skolfallet: flyttade auktoriteten, 
 |---|---|
 | **M** Mandat | Har nivån rätt att fatta beslutet, och fattas det faktiskt här? |
 | **I** Information | Har nivån den information beslutet kräver, och används den? |
-| **R** Resurser | Kontrollerar nivån de medel och den personal som behövs för att handla? |
+| **R** Resurser | Kontrollerar nivån de medel, den tid och det stöd som behövs för att genomföra och följa upp beslutet? |
 | **K** Kapacitet | Har nivån kompetens, tid och analysförmåga att använda sitt mandat? |
 | **In** Initiativ | Kan nivån själv väcka frågan, och gör den det? |
 | **A** Ansvar | Kan utfallet spåras till nivån, och följs det upp med verkan? |
@@ -92,9 +92,15 @@ Varje kod sätts på en tregradig skala.
 
 **X är inte 0.** Det här är protokollets viktigaste regel. Att något inte syns i underlaget betyder inte att det saknas. En kod får bara vara 0 när det finns belägg för frånvaron, till exempel ett styrdokument som uttryckligen förlägger beslutet till en annan nivå, eller en granskning som konstaterar att funktionen saknas.
 
+**X har ingen säkerhet.** Fältet för säkerhet lämnas tomt när koden är X.
+
+**Typkedjor kodar den typiska huvudmannen.** I en typkedja avser koden mönstret hos den typiska huvudmannen bland de granskade (medianen). Om granskningen anger hur många huvudmän mönstret gäller förs andelen in i fältet *spridning*, till exempel 18/30. Enstaka exempel som avviker höjer eller sänker inte koden; de förs in i noteringen. Kod 1 betyder alltså *delvis hos den typiska huvudmannen*, aldrig *fullt ut hos hälften*.
+
+**När källan inte skiljer nämnd från förvaltning.** Lag och granskningar talar ofta om "huvudmannen". Koda då på den nivå som källans exempel, intervjuer eller beskrivningar pekar mot. Går det inte att avgöra sätts samma kod på både N2 och N3, och fältet *nivåbestämning* sätts till "ej bestämd". Regeln gäller både formella och faktiska koder. Positioner som inte är nivåbestämda behandlas som intervall i de härledda måtten.
+
 ### Kriterier och ankare per dimension
 
-Ankarna är exempel som visar var gränserna går. De är skrivna för grundskolans resursfördelning och revideras efter piloten.
+Ankarna är exempel som visar var gränserna går. De är skrivna för grundskolans resursfördelning och reviderades efter piloten.
 
 **M Mandat**
 
@@ -103,6 +109,8 @@ Ankarna är exempel som visar var gränserna går. De är skrivna för grundskol
 | 2 | Lag, förordning eller delegeringsordning ger nivån rätt att besluta | Rektor beslutar om fördelningen av tjänster mellan arbetslag, och besluten skiljer sig mellan skolor på ett sätt som spåras till rektors prioriteringar |
 | 1 | Rätten är villkorad eller kräver godkännande ovanför | Rektor fattar beslutet, men förvaltningen anger en mall som lämnar litet utrymme |
 | 0 | Styrdokument förlägger uttryckligen beslutet till annan nivå | Granskningen konstaterar att förvaltningen fattar beslutet och rektor verkställer |
+
+**Enstaka medverkan.** När underlaget visar att beslutet fattas på en annan nivå kodas M faktiskt 0, även om enstaka exempel på medverkan nämns. Exemplen förs in i noteringen. Kod 1 kräver att nivån regelmässigt medverkar i beslutet.
 
 **I Information**
 
@@ -114,11 +122,13 @@ Ankarna är exempel som visar var gränserna går. De är skrivna för grundskol
 
 **R Resurser**
 
+R avser de resurser som behövs för att *genomföra och följa upp* beslutet: tid, personal för analys och administration, och stödfunktioner. För beslut som själva gäller resurser (B1–B3) är de pengar och tjänster som fördelas beslutets innehåll. De kodas under M, inte under R. Det skiljer dimensionerna åt, vilket de inte gjorde i version 0.2.
+
 | Kod | Formellt | Faktiskt, ankare |
 |---|---|---|
-| 2 | Nivån disponerar en egen budget eller egen personal för beslutstypen | Rektor kan flytta medel mellan poster under året utan godkännande |
-| 1 | Omfördelning kräver godkännande, eller gäller en liten andel | Rektor disponerar bara medel för läromedel och fortbildning; tjänster beslutas ovanför |
-| 0 | Nivån har ingen egen budget för beslutstypen | Alla tjänster och medel fördelas centralt |
+| 2 | Nivån disponerar egen budget eller egen personal för att genomföra beslutstypen | Rektor har avsatt tid och administrativt stöd för att ta fram och följa upp fördelningen inom skolan |
+| 1 | Stöd ges från en annan nivå efter beslut där, eller gäller en liten del av arbetet | Fördelningen görs, men utan avsatt tid eller stöd, till exempel av rektor ensam vid sidan av andra uppgifter |
+| 0 | Nivån har inga egna medel eller egen personal för beslutstypen | Granskningen konstaterar att nivån saknar tid och stöd för att genomföra beslutet |
 
 **K Kapacitet**
 
@@ -130,6 +140,8 @@ Kapacitet bedöms efter om det finns en *funktion*, om den *används regelbundet
 | 1 | Funktionen nämns men utan krav eller resurser | Analys görs, men sporadiskt, av enskilda personer eller utan synlig påverkan på besluten |
 | 0 | Ingen sådan funktion förutses | Granskningen konstaterar att nivån saknar förmåga att analysera underlaget |
 
+**Allmänna krav på kvalitetsarbete.** Skollagens krav på systematiskt kvalitetsarbete (4 kap.) ger formell kod 1 för K på de nivåer kravet gäller, för alla beslutstyper. Formell kod 2 kräver ett styrdokument som anger en funktion eller resurser för analys som gäller beslutstypen.
+
 **In Initiativ**
 
 | Kod | Formellt | Faktiskt, ankare |
@@ -137,6 +149,8 @@ Kapacitet bedöms efter om det finns en *funktion*, om den *används regelbundet
 | 2 | Nivån får väcka ärenden eller föreslå förändringar | Rektorer har lyft behov som lett till ändrad fördelningsmodell |
 | 1 | Möjligheten finns men är otydlig | Frågor lyfts men tas sällan upp ovanför |
 | 0 | Nivån kan bara svara på uppdrag | Granskningen konstaterar att dialogen bara går uppifrån och ned |
+
+**Formellt initiativ följer formellt mandat.** En nivå som formellt får fatta beslutet får också väcka frågan. Formell In får då samma kod som formell M, om inte ett styrdokument begränsar initiativet. För en nivå utan formellt mandat kodas formell In efter om den uttryckligen får väcka ärenden eller lämna förslag; finns inget sådant belägg blir koden X.
 
 **A Ansvar**
 
@@ -147,6 +161,8 @@ Ansvar bedöms efter om ansvaret är *tilldelat*, om utfallet *följs upp* och o
 | 2 | Ansvaret för utfallet är tydligt tilldelat nivån | Svaga resultat följs upp med dokumenterade åtgärder eller förändrade beslut på nivån |
 | 1 | Ansvaret är tilldelat men otydligt i förhållande till andra nivåer | Uppföljning sker, men utan synliga följder, eller ansvarsfördelningen beskrivs som otydlig |
 | 0 | Ansvaret ligger uttryckligen på annan nivå | Granskningen konstaterar att ingen uppföljning sker på nivån |
+
+**Ansvar ovanför den beslutande nivån.** För en nivå ovanför den som fattar beslutet avser A ansvaret för att *följa upp* beslutet och dess utfall. Ett allmänt krav på uppföljning i lag ger formell kod 1. Formell kod 2 kräver ett styrdokument som ålägger nivån att följa upp just den beslutstypen.
 
 ### Typer av belägg
 
@@ -164,19 +180,23 @@ Ansvar bedöms efter om ansvaret är *tilldelat*, om utfallet *följs upp* och o
 ## Regler för belägg
 
 1. **Formellt kodas från D1 och D2.** Faktiskt får inte kodas från enbart D1 eller D2.
-2. **Ett D3-belägg räcker för faktisk kod 2 bara om det visar utövande.** Att ett beslut är fattat räcker inte. Dokumentet måste också visa genomförande, användning eller uppföljning, till exempel en budget som visar att medel faktiskt omfördelats, eller ett protokoll där ett tidigare beslut följs upp.
-3. **Annars krävs två oberoende belägg av typ D4 till D6.** Två belägg är oberoende bara om de inte bygger på samma datainsamling. En granskning som hämtar sina uppgifter från Skolenkäten är inte oberoende av Skolenkäten.
+2. **Faktisk kod 2 kräver något av tre slags belägg.** Kodens styrka och säkerheten bedöms var för sig.
+   - Ett D3-belägg som visar *utövande*: inte bara att ett beslut är fattat, utan genomförande, användning eller uppföljning, till exempel en budget som visar att medel faktiskt omfördelats. Säkerheten kan bli Hög.
+   - Ett D4-belägg som bygger på granskarens egna intervjuer eller dokumentstudier på den kodade nivån och beskriver dimensionen som i huvudsak närvarande. Säkerheten blir högst Medel.
+   - Två oberoende belägg av typ D4 till D6. Säkerheten kan bli Hög.
+3. **Oberoende belägg.** Två belägg är oberoende bara om de inte bygger på samma datainsamling. En granskning som hämtar sina uppgifter från Skolenkäten är inte oberoende av Skolenkäten.
 4. **Ett enskilt intervjuuttalande** återgivet i en granskning ger högst säkerhet Låg.
 5. **Variation som belägg för handlingsutrymme.** Att beslut skiljer sig mellan jämförbara enheter räknas som belägg för faktiskt mandat bara om skillnaden går att spåra till ett beslut på den nivån, och inte till exempelvis elevsammansättning. Utan en sådan koppling kodas högst 1, med en notering.
-6. **Kedjetypen styr tolkningen.** När en nationell granskning beskriver ett mönster bland granskade huvudmän kodas det i en typkedja. Uppgifter om en namngiven huvudman kodas i den huvudmannens kedja.
+6. **Kedjetypen styr tolkningen.** När en nationell granskning beskriver ett mönster bland granskade huvudmän kodas det i en typkedja. Huvudmannakedjor kodas bara från underlag som gäller den enskilda huvudmannen, till exempel Skolinspektionens beslut per huvudman eller lokala dokument. Att en huvudman nämns som exempel i en tematisk granskning räcker inte.
 7. **Kodning sker blint mot utfall.** Den som kodar tittar inte på skolornas eller kommunens resultat under kodningen.
+8. **Fulltext krävs.** Skarp kodning görs från källornas fulltext, inte från sammanfattningar, och varje belägg anges med sida.
 
 ### Säkerhet per kod
 
 | Säkerhet | Krav |
 |---|---|
 | Hög | Direkt belägg av typ D1–D3 som uttryckligen gäller nivån och beslutstypen, eller minst två oberoende belägg av typ D4–D6 som pekar åt samma håll |
-| Medel | Ett direkt belägg av typ D4–D6, eller flera belägg som stöder koden indirekt |
+| Medel | Ett direkt belägg av typ D4–D6, eller flera belägg som stöder koden indirekt. Kod 2 från ett enda D4-belägg enligt regel 2 får högst denna säkerhet |
 | Låg | Ett enskilt intervjuuttalande, ett indirekt belägg, eller belägg som pekar åt olika håll |
 
 ---
@@ -187,7 +207,7 @@ Måtten och deras trösklar bestäms här, före kodningen. Inget av dem slås i
 
 **Gapet mellan formellt och faktiskt.** Formell kod minus faktisk kod, per position. Ett positivt gap betyder att mer är tilldelat än vad som går att belägga i praktiken. Positioner där någon av koderna är X får inget gap.
 
-**[Auktoritetsdjup](/evidens/datamodeller/matt/auktoritetsdjup/).** Måttets fyra kriterier motsvarar fyra koder: juridisk befogenhet (M formellt), utövat handlingsutrymme (M faktiskt), kontroll över resurser (R faktiskt) och initiativ (In faktiskt). **Huvudtröskel:** auktoritetsdjupet är den lägsta nivån där minst tre av de fyra har kod 2. **Känslighet:** resultatet redovisas också med trösklarna två av fyra och fyra av fyra. Om en nivå har X i någon av de fyra redovisas auktoritetsdjupet som ett intervall.
+**[Auktoritetsdjup](/evidens/datamodeller/matt/auktoritetsdjup/).** Måttets fyra kriterier motsvarar fyra koder: juridisk befogenhet (M formellt), utövat handlingsutrymme (M faktiskt), kontroll över resurser (R faktiskt) och initiativ (In faktiskt). **Huvudtröskel:** auktoritetsdjupet är den lägsta nivån där minst tre av de fyra har kod 2. **Känslighet:** resultatet redovisas också med trösklarna två av fyra och fyra av fyra. Om en nivå har X i någon av de fyra, eller inte är nivåbestämd, redovisas auktoritetsdjupet som ett intervall.
 
 **[Beslutsnärhet](/evidens/datamodeller/matt/beslutsnarhet/).** *Representationsdjupet* är antalet nivåer mellan de berörda och den lägsta nivå där M faktiskt har kod 2. *Handlingsutrymmet där beslutet möter de berörda* är M faktiskt på den lägsta kodade nivån. Responsfördröjning går sällan att koda från dokument och lämnas som X tills annat underlag finns.
 
@@ -199,15 +219,23 @@ Måtten och deras trösklar bestäms här, före kodningen. Inget av dem slås i
 
 Ett gap utan sådana belägg räcker inte. Flaggan är en markering att granska närmare, inte en slutsats.
 
+**Signatur för lämnat ansvar, H4:s motsatta sida.** Piloten visade det omvända mönstret mot nästlad centralisering: ansvar som skjuts nedåt utan att stödet följer med. Flaggan sätts bara när båda villkoren är belagda för samma beslutstyp:
+1. A formellt har minst kod 1 på en nivå, med belägg av typ D1 eller D2.
+2. På samma nivå har A faktiskt kod 0 eller 1, medan In faktiskt eller A faktiskt på närmast lägre nivå har högre kod, med belägg av typ D3–D6.
+
+Om dessutom R faktiskt eller K faktiskt på den lägre nivån har kod 0 eller 1 noteras det som *lämnat ansvar utan stöd*. Även den här flaggan är en markering att granska närmare.
+
 ---
 
 ## Metodpilot före frysning
 
 Syftet med piloten är att pröva och revidera kodboken, inte att dra slutsatser.
 
+**Piloten är genomförd och dubbelkodad.** Resultat, brister och ändringar finns i [metodnotisen](/evidens/datamodeller/matt/mandatkedjan/pilot/).
+
 - **Material:** Skolinspektionens [*Kommuners styrning av gymnasieskolan*](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2018/kommuners-styrning-av-gymnasieskolan/slutrapport---kommuners-styrning-av-gymnasieskolan---2018.pdf) (2018). Piloten görs på *annat* material än den första skarpa tillämpningen, så att kodboken inte anpassas till de dokument den sedan ska koda.
 - **Avgränsning:** beslutstyperna B2 och B3, nivåerna N2–N4, en typkedja och om möjligt en namngiven huvudman. Pilotmaterialet gäller gymnasieskolan, så piloten prövar protokollet och kodboken, inte grundskolans förhållanden.
-- **Vad som redovisas:** var kodboken var otydlig, vilka ankare som saknades, andelen X per nivå och dimension, och vilka ändringar som gjordes. Redovisningen publiceras som en metodnotis tillsammans med version 0.3.
+- **Kontroll före frysning:** samma tolv positioner kodas på nytt av två andra modeller med version 0.3. Protokollet fryses om de faktiska koderna då använder mer än ett värde, så att samstämmigheten går att tolka, och ingen dimension visar tydlig oenighet. Med tolv positioner är det en grov kontroll, inte en mätning av reliabilitet.
 
 ---
 
@@ -217,7 +245,7 @@ Syftet med piloten är att pröva och revidera kodboken, inte att dra slutsatser
 2. **Frys protokollet.** Ange version och datum.
 3. **Samla underlag** och registrera varje källa med ID i projektets källregister.
 4. **Koda det formella först** för alla positioner, därefter det faktiska.
-5. **Dubbelkoda minst 20 procent** av positionerna, stratifierat så att varje nivå och dimension finns med. Redovisa Krippendorffs alfa, som hanterar fler än två kodare och saknade värden, separat för formella och faktiska koder och per dimension. X behandlas som en egen kategori, och samstämmigheten om huruvida en kod är X redovisas för sig. En andra kodning gjord av en AI-modell är bara en kontroll av konsekvens, inte en oberoende validering, eftersom modeller kan dela samma felkällor (jfr H11).
+5. **Dubbelkoda minst 20 procent** av positionerna, stratifierat så att varje nivå och dimension finns med. Redovisa Krippendorffs alfa, som hanterar fler än två kodare och saknade värden, separat för formella och faktiska koder och per dimension. X behandlas som en egen kategori, och samstämmigheten om huruvida en kod är X redovisas för sig. En andra kodning gjord av en AI-modell är bara en kontroll av konsekvens, inte en oberoende validering, eftersom modeller kan dela samma felkällor (jfr H11). När mer än 80 procent av koderna har samma värde blir alfa missvisande, eftersom den förväntade överensstämmelsen då är hög. Redovisa då också andelen exakt överensstämmelse, och tolka inte alfa ensamt.
 6. **Publicera alla positioner**, även X, med belägg och säkerhet, och redovisa **täckningsgrad**: andelen koder som inte är X, per nivå och dimension, separat för formellt och faktiskt.
 
 Kodningsmallen har en rad per position:
@@ -226,26 +254,31 @@ Kodningsmallen har en rad per position:
 |---|---|
 | kedja | Huvudmannens namn, eller namnet på typkedjan |
 | kedjetyp | typkedja, huvudmannakedja |
-| tidpunkt | T-1, T0, T1 |
+| period | Den faktiska tiden, till exempel 2017/18 |
+| tidsfönster | T-1, T0, T1, utanför |
 | beslutstyp | B1–B5 |
 | nivå | N1–N6 |
 | dimension | M, I, R, K, In, A |
+| spridning | I typkedjor: andelen huvudmän mönstret gäller, om källan anger det |
+| nivåbestämning | bestämd, ej bestämd |
 | formell_kod | 0, 1, 2, X |
 | formell_belägg | Källa-ID och sida eller avsnitt |
-| formell_säkerhet | Hög, Medel, Låg |
+| formell_säkerhet | Hög, Medel, Låg; tomt vid X |
 | faktisk_kod | 0, 1, 2, X |
 | faktisk_belägg | Källa-ID och sida eller avsnitt |
 | faktisk_beläggtyp | D3–D6 |
-| faktisk_säkerhet | Hög, Medel, Låg |
+| faktisk_säkerhet | Hög, Medel, Låg; tomt vid X |
 | notering | Fritext, bland annat "utlöst av uppföljning" och val vid överlappande beslutstyper |
 | kodare | Initialer eller modell |
 | datum | Kodningsdatum |
 
 ---
 
-## Tidpunkter
+## Tidsfönster
 
-| Tidpunkt | Period | Typiskt underlag |
+Perioden anges alltid som faktisk tid. Fönstren nedan används för jämförelser över tid. Underlag utanför dem kodas med tidsfönstret "utanför".
+
+| Tidsfönster | Period | Typiskt underlag |
 |---|---|---|
 | T-1 | 1990-talet, efter kommunaliseringen | IFAU:s analys av kommunala skolplaner, Skolinspektionens tidiga granskningar |
 | T0 | 2025–2027, före reformerna 2028 | Delegeringsordningar, resursfördelningsmodeller, Skolinspektionens beslut, Skolenkäten |
@@ -292,6 +325,7 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 
 - **Låg samstämmighet mellan kodare**, under 0,67 i Krippendorffs alfa för en dimension, innebär att kodboken för den dimensionen måste skrivas om.
 - **Fler än hälften av de faktiska koderna är X.** Då räcker inte dokumentunderlaget för det protokollet frågar efter.
+- **Den faktiska skalan används inte.** Om nästan alla faktiska koder får samma värde skiljer protokollet inte mellan nivåer, och de härledda måtten går inte att beräkna. Det hände i version 0.2.
 - **Dimensionerna följs alltid åt.** Då är de sex dimensionerna i praktiken färre, och modellen bör förenklas.
 
 ---
@@ -303,6 +337,18 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 ---
 
 ## Ändringslogg
+
+**Version 0.3 (december 2026).** Reviderad efter metodpiloten och dubbelkodningen:
+- Kodens styrka skiljs från säkerheten: ett D4-belägg med egna intervjuer eller dokumentstudier på nivån får ge faktisk kod 2, med högst säkerheten Medel.
+- R avser resurserna för att genomföra och följa upp beslutet, inte de resurser som fördelas.
+- Typkedjor kodar den typiska huvudmannen, med ett nytt fält för spridning.
+- Regel för källor som inte skiljer nämnd från förvaltning, med ett nytt fält för nivåbestämning.
+- Regler för enstaka medverkan (M), allmänna krav på kvalitetsarbete (K), formellt initiativ (In) och ansvar ovanför den beslutande nivån (A).
+- X har ingen säkerhet.
+- En ny flagga för lämnat ansvar, H4:s motsatta sida.
+- Period och tidsfönster ersätter tidpunkt.
+- Huvudmannakedjor bara från underlag om den enskilda huvudmannen, och krav på fulltext.
+- Varning för att tolka alfa när nästan alla koder har samma värde.
 
 **Version 0.2 (december 2026).** Reviderad efter extern granskning:
 - Analysenheten definieras som en position med två koder, och samstämmighet redovisas separat för formellt och faktiskt.

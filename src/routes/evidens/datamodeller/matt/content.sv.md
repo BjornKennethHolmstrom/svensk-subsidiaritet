@@ -9,7 +9,7 @@ Det här är projektets egna operationaliseringar av begrepp som annars skulle f
 ## Byggda hittills
 
 ### [Mandatkedjan →](/evidens/datamodeller/matt/mandatkedjan/)
-Protokoll och kodbok för att kartlägga mandat, information, resurser, kapacitet, initiativ och ansvar nivå för nivå i en styrningskedja. Beslutsnärhet och auktoritetsdjup beräknas från samma kodning. Version 0.2, utkast inför pilot.
+Protokoll och kodbok för att kartlägga mandat, information, resurser, kapacitet, initiativ och ansvar nivå för nivå i en styrningskedja. Beslutsnärhet och auktoritetsdjup beräknas från samma kodning. Version 0.3, reviderad efter metodpilot.
 
 ### [Beslutsnärhet →](/evidens/datamodeller/matt/beslutsnarhet/)
 Det faktiska avståndet mellan ett beslut och de personer som berörs av det — till skillnad från jurisdiktionsstorlek eller formellt ansvar. Korpusets enskilt högst prioriterade mätlucka.

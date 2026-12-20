@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.2, draft before pilot.** The protocol has not yet been applied to real data. It is first tested in a method pilot (see below). After the pilot it is revised and frozen as version 0.3. Once frozen, it may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
+**Status: version 0.3, revised after the method pilot.** The protocol has been tested on pilot material and double-coded, but not yet applied for real. Before it is frozen, the same twelve positions are coded once more with the new rules (see the [method note](/evidens/datamodeller/matt/mandatkedjan/pilot/)). Once frozen, it may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
 
 ---
 
@@ -24,10 +24,10 @@ The protocol produces a **profile**, not an index. There is no composite score, 
 - **Decision type:** a bounded kind of decision within the function. Mandates are mapped per decision type, since the same level may have wide room in one decision and none in another.
 - **Formal:** what law, ordinances and local governing documents say.
 - **Actual:** what can be evidenced about how it works in practice.
-- **Time point:** when the situation applies. Documents dated before a reform describe the situation before, even if they are read later.
+- **Period and time window:** the *period* is the actual time the situation applies, for example 2017/18. The *time window* states whether the period belongs to one of the project's comparison windows (T-1, T0, T1) or falls outside them. Documents dated before a reform describe the situation before, even if they are read later.
 - **Those affected:** those whose conditions the decision type directly affects. For resource allocation in compulsory school, the pupils and, for B3 and B4, the teachers.
 
-**The unit of analysis.** A *position* is a combination of chain, chain type, time point, decision type, level and dimension. Each position has two *codes*: one formal and one actual. In the coding template they share a row. Agreement, coverage and results are always calculated and reported separately for formal and actual codes.
+**The unit of analysis.** A *position* is a combination of chain, chain type, period, decision type, level and dimension. Each position has two *codes*: one formal and one actual. In the coding template they share a row. Agreement, coverage and results are always calculated and reported separately for formal and actual codes.
 
 ---
 
@@ -72,7 +72,7 @@ The dimensions are the recursive test from the school case: did authority, infor
 |---|---|
 | **M** Mandate | Does the level have the right to make the decision, and is it actually made here? |
 | **I** Information | Does the level have the information the decision requires, and is it used? |
-| **R** Resources | Does the level control the funds and staff needed to act? |
+| **R** Resources | Does the level control the funds, time and support needed to implement and follow up the decision? |
 | **K** Capacity | Does the level have the competence, time and analytical ability to use its mandate? |
 | **In** Initiative | Can the level raise the issue itself, and does it? |
 | **A** Accountability | Can the outcome be traced to the level, and is it followed up with effect? |
@@ -92,9 +92,15 @@ Each code is set on a three-point scale.
 
 **X is not 0.** This is the protocol's most important rule. That something does not show in the material does not mean it is absent. A code may only be 0 when there is evidence of absence, for example a governing document that explicitly places the decision at another level, or a review stating that the function is missing.
 
+**X has no confidence.** The confidence field is left empty when the code is X.
+
+**Type chains code the typical provider.** In a type chain the code refers to the pattern at the typical reviewed provider (the median). If the review states how many providers the pattern applies to, the share goes in the *spread* field, for example 18/30. Isolated examples that deviate do not raise or lower the code; they go in the note. Code 1 therefore always means *partly, at the typical provider*, never *fully, at half of them*.
+
+**When the source does not separate committee from administration.** Law and reviews often speak of "the provider". Code at the level the source's examples, interviews or descriptions point to. If that cannot be determined, the same code is set at both N2 and N3, and the *level_determination* field is set to "not determined". The rule applies to both formal and actual codes. Positions that are not level-determined are treated as ranges in the derived measures.
+
 ### Criteria and anchors per dimension
 
-The anchors are examples showing where the boundaries lie. They are written for resource allocation in compulsory school and will be revised after the pilot.
+The anchors are examples showing where the boundaries lie. They are written for resource allocation in compulsory school and were revised after the pilot.
 
 **M Mandate**
 
@@ -103,6 +109,8 @@ The anchors are examples showing where the boundaries lie. They are written for 
 | 2 | Law, ordinance or delegation order gives the level the right to decide | The principal decides how posts are distributed between teaching teams, and decisions differ between schools in ways traced to the principal's priorities |
 | 1 | The right is conditional or requires approval from above | The principal makes the decision, but the administration sets a template leaving little room |
 | 0 | Governing documents explicitly place the decision at another level | The review states that the administration makes the decision and the principal implements it |
+
+**Isolated participation.** When the material shows that the decision is made at another level, M actual is coded 0 even if isolated examples of participation are mentioned. The examples go in the note. Code 1 requires that the level regularly takes part in the decision.
 
 **I Information**
 
@@ -114,11 +122,13 @@ The anchors are examples showing where the boundaries lie. They are written for 
 
 **R Resources**
 
+R refers to the resources needed to *implement and follow up* the decision: time, staff for analysis and administration, and support functions. For decisions that are themselves about resources (B1–B3), the money and posts being allocated are the content of the decision. They are coded under M, not R. This separates the dimensions, which version 0.2 did not.
+
 | Code | Formal | Actual, anchor |
 |---|---|---|
-| 2 | The level has its own budget or staff for the decision type | The principal can move funds between budget lines during the year without approval |
-| 1 | Reallocation requires approval, or covers a small share | The principal controls only funds for materials and training; posts are decided above |
-| 0 | The level has no budget of its own for the decision type | All posts and funds are allocated centrally |
+| 2 | The level has its own budget or staff to implement the decision type | The principal has set aside time and administrative support to prepare and follow up allocation within the school |
+| 1 | Support is given by another level after a decision there, or covers a small part of the work | Allocation is done, but without dedicated time or support, for example by the principal alone alongside other tasks |
+| 0 | The level has no funds or staff of its own for the decision type | The review states that the level lacks time and support to implement the decision |
 
 **K Capacity**
 
@@ -130,6 +140,8 @@ Capacity is judged by whether a *function* exists, whether it is *used regularly
 | 1 | The function is mentioned but without requirements or resources | Analysis is done, but sporadically, by individuals, or without visible effect on decisions |
 | 0 | No such function is foreseen | The review states that the level lacks the ability to analyse the material |
 
+**General quality-work requirements.** The Education Act's requirement of systematic quality work (chapter 4) gives formal code 1 for K at the levels it covers, for all decision types. Formal code 2 requires a governing document that sets out a function or resources for analysis concerning the decision type.
+
 **In Initiative**
 
 | Code | Formal | Actual, anchor |
@@ -137,6 +149,8 @@ Capacity is judged by whether a *function* exists, whether it is *used regularly
 | 2 | The level may raise matters or propose changes | Principals have raised needs that led to a changed allocation model |
 | 1 | The possibility exists but is unclear | Issues are raised but rarely taken up above |
 | 0 | The level can only respond to assignments | The review states that dialogue only runs top-down |
+
+**Formal initiative follows formal mandate.** A level formally entitled to make the decision may also raise the issue. Formal In then takes the same code as formal M, unless a governing document restricts initiative. For a level without formal mandate, formal In is coded by whether it is explicitly allowed to raise matters or make proposals; without such evidence the code is X.
 
 **A Accountability**
 
@@ -147,6 +161,8 @@ Accountability is judged by whether responsibility is *assigned*, whether the ou
 | 2 | Responsibility for the outcome is clearly assigned to the level | Weak results are followed by documented measures or changed decisions at the level |
 | 1 | Responsibility is assigned but unclear relative to other levels | Follow-up happens, but without visible consequences, or the division of responsibility is described as unclear |
 | 0 | Responsibility explicitly lies at another level | The review states that no follow-up takes place at the level |
+
+**Accountability above the deciding level.** For a level above the one making the decision, A refers to responsibility for *following up* the decision and its outcome. A general follow-up requirement in law gives formal code 1. Formal code 2 requires a governing document obliging the level to follow up that specific decision type.
 
 ### Types of evidence
 
@@ -164,19 +180,23 @@ Accountability is judged by whether responsibility is *assigned*, whether the ou
 ## Rules of evidence
 
 1. **Formal is coded from D1 and D2.** Actual may not be coded from D1 or D2 alone.
-2. **A D3 item suffices for actual code 2 only if it shows the dimension being exercised.** That a decision was made is not enough. The document must also show implementation, use or follow-up, for example a budget showing that funds were actually reallocated, or minutes in which an earlier decision is followed up.
-3. **Otherwise two independent items of types D4 to D6 are required.** Two items are independent only if they do not build on the same data collection. A review that draws its data from the school survey is not independent of the school survey.
+2. **Actual code 2 requires one of three kinds of evidence.** The strength of a code and its confidence are judged separately.
+   - A D3 item showing the dimension being *exercised*: not only that a decision was made, but implementation, use or follow-up, for example a budget showing that funds were actually reallocated. Confidence can be High.
+   - A D4 item based on the reviewer's own interviews or document studies at the coded level that describes the dimension as mainly present. Confidence is at most Medium.
+   - Two independent items of types D4 to D6. Confidence can be High.
+3. **Independent evidence.** Two items are independent only if they do not build on the same data collection. A review that draws its data from the school survey is not independent of the school survey.
 4. **A single interview statement** reported in a review gives at most Low confidence.
 5. **Variation as evidence of discretion.** Differences in decisions between comparable units count as evidence of actual mandate only if the difference can be traced to a decision at that level, and not to, for example, pupil composition. Without such a link, code at most 1, with a note.
-6. **The chain type governs interpretation.** When a national review describes a pattern among reviewed providers, it is coded in a type chain. Information about a named provider is coded in that provider's chain.
+6. **The chain type governs interpretation.** When a national review describes a pattern among reviewed providers, it is coded in a type chain. Provider chains are coded only from material concerning that individual provider, for example the Schools Inspectorate's decisions per provider or local documents. A provider mentioned as an example in a thematic review is not enough.
 7. **Coding is blind to outcomes.** The coder does not look at the schools' or municipality's results while coding.
+8. **Full text is required.** Real coding is done from the sources' full text, not from summaries, and every item of evidence gives a page.
 
 ### Confidence per code
 
 | Confidence | Requirement |
 |---|---|
 | High | Direct evidence of type D1–D3 that explicitly concerns the level and decision type, or at least two independent items of type D4–D6 pointing the same way |
-| Medium | One direct item of type D4–D6, or several items supporting the code indirectly |
+| Medium | One direct item of type D4–D6, or several items supporting the code indirectly. Code 2 from a single D4 item under rule 2 gets at most this confidence |
 | Low | A single interview statement, indirect evidence, or evidence pointing in different directions |
 
 ---
@@ -187,7 +207,7 @@ The measures and their thresholds are set here, before coding. None of them is m
 
 **The gap between formal and actual.** Formal code minus actual code, per position. A positive gap means more is assigned than can be evidenced in practice. Positions where either code is X get no gap.
 
-**[Authority depth](/evidens/datamodeller/matt/auktoritetsdjup/).** The measure's four criteria correspond to four codes: legal authority (M formal), exercised discretion (M actual), resource control (R actual) and initiative (In actual). **Main threshold:** authority depth is the lowest level where at least three of the four are coded 2. **Sensitivity:** results are also reported with thresholds of two of four and four of four. If a level has X in any of the four, authority depth is reported as a range.
+**[Authority depth](/evidens/datamodeller/matt/auktoritetsdjup/).** The measure's four criteria correspond to four codes: legal authority (M formal), exercised discretion (M actual), resource control (R actual) and initiative (In actual). **Main threshold:** authority depth is the lowest level where at least three of the four are coded 2. **Sensitivity:** results are also reported with thresholds of two of four and four of four. If a level has X in any of the four, or is not level-determined, authority depth is reported as a range.
 
 **[Decision proximity](/evidens/datamodeller/matt/beslutsnarhet/).** *Representation depth* is the number of levels between those affected and the lowest level where M actual is coded 2. *Discretion at the point of contact* is M actual at the lowest coded level. Response lag can rarely be coded from documents and is left as X until other material exists.
 
@@ -199,15 +219,23 @@ The measures and their thresholds are set here, before coding. None of them is m
 
 A gap without such evidence is not enough. The flag marks something to examine more closely, not a conclusion.
 
+**Signature of left responsibility, the other side of H4.** The pilot showed the reverse pattern to nested centralisation: responsibility pushed downward without support following. The flag is set only when both conditions are evidenced for the same decision type:
+1. A formal is coded at least 1 at a level, with evidence of type D1 or D2.
+2. At the same level A actual is coded 0 or 1, while In actual or A actual at the next level down has a higher code, with evidence of type D3–D6.
+
+If in addition R actual or K actual at the lower level is coded 0 or 1, it is noted as *left responsibility without support*. This flag too marks something to examine more closely.
+
 ---
 
 ## Method pilot before freezing
 
 The purpose of the pilot is to test and revise the codebook, not to draw conclusions.
 
+**The pilot has been carried out and double-coded.** Results, weaknesses and changes are in the [method note](/evidens/datamodeller/matt/mandatkedjan/pilot/).
+
 - **Material:** the Schools Inspectorate's [*Kommuners styrning av gymnasieskolan*](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2018/kommuners-styrning-av-gymnasieskolan/slutrapport---kommuners-styrning-av-gymnasieskolan---2018.pdf) (2018). The pilot uses *different* material from the first real application, so that the codebook is not tailored to the documents it will later code.
 - **Scope:** decision types B2 and B3, levels N2–N4, one type chain and if possible one named provider. The pilot material concerns upper secondary school, so the pilot tests the protocol and codebook, not conditions in compulsory school.
-- **What is reported:** where the codebook was unclear, which anchors were missing, the share of X per level and dimension, and which changes were made. The report is published as a method note together with version 0.3.
+- **Check before freezing:** the same twelve positions are recoded by two other models using version 0.3. The protocol is frozen if the actual codes then use more than one value, so that agreement can be interpreted, and no dimension shows clear disagreement. With twelve positions this is a rough check, not a measurement of reliability.
 
 ---
 
@@ -217,7 +245,7 @@ The purpose of the pilot is to test and revise the codebook, not to draw conclus
 2. **Freeze the protocol.** State version and date.
 3. **Gather material** and register each source with an ID in the project's source register.
 4. **Code the formal first** for all positions, then the actual.
-5. **Double-code at least 20 per cent** of positions, stratified so that every level and dimension is included. Report Krippendorff's alpha, which handles more than two coders and missing values, separately for formal and actual codes and per dimension. X is treated as a category of its own, and agreement on whether a code is X is reported separately. A second coding by an AI model is only a consistency check, not independent validation, since models can share the same sources of error (cf. H11).
+5. **Double-code at least 20 per cent** of positions, stratified so that every level and dimension is included. Report Krippendorff's alpha, which handles more than two coders and missing values, separately for formal and actual codes and per dimension. X is treated as a category of its own, and agreement on whether a code is X is reported separately. A second coding by an AI model is only a consistency check, not independent validation, since models can share the same sources of error (cf. H11). When more than 80 per cent of codes share one value, alpha becomes misleading because expected agreement is then high. Also report the share of exact agreement, and do not interpret alpha alone.
 6. **Publish all positions**, including X, with evidence and confidence, and report **coverage**: the share of codes that are not X, per level and dimension, separately for formal and actual.
 
 The coding template has one row per position:
@@ -226,26 +254,31 @@ The coding template has one row per position:
 |---|---|
 | chain | Provider name, or name of the type chain |
 | chain_type | type chain, provider chain |
-| time_point | T-1, T0, T1 |
+| period | The actual time, for example 2017/18 |
+| time_window | T-1, T0, T1, outside |
 | decision_type | B1–B5 |
 | level | N1–N6 |
 | dimension | M, I, R, K, In, A |
+| spread | In type chains: the share of providers the pattern applies to, if the source states it |
+| level_determination | determined, not determined |
 | formal_code | 0, 1, 2, X |
 | formal_evidence | Source ID and page or section |
-| formal_confidence | High, Medium, Low |
+| formal_confidence | High, Medium, Low; empty for X |
 | actual_code | 0, 1, 2, X |
 | actual_evidence | Source ID and page or section |
 | actual_evidence_type | D3–D6 |
-| actual_confidence | High, Medium, Low |
+| actual_confidence | High, Medium, Low; empty for X |
 | note | Free text, including "triggered by follow-up" and choices between overlapping decision types |
 | coder | Initials or model |
 | date | Date of coding |
 
 ---
 
-## Time points
+## Time windows
 
-| Time point | Period | Typical material |
+The period is always given as actual time. The windows below are used for comparisons over time. Material outside them is coded with the time window "outside".
+
+| Time window | Period | Typical material |
 |---|---|---|
 | T-1 | The 1990s, after municipalisation | IFAU's analysis of municipal school plans, early Schools Inspectorate reviews |
 | T0 | 2025–2027, before the 2028 reforms | Delegation orders, resource allocation models, Schools Inspectorate decisions, the school survey |
@@ -292,6 +325,7 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 
 - **Low agreement between coders**, below 0.67 in Krippendorff's alpha for a dimension, means the codebook for that dimension must be rewritten.
 - **More than half of the actual codes are X.** Then the documentary material is insufficient for what the protocol asks.
+- **The actual scale is not used.** If almost all actual codes take the same value, the protocol does not distinguish between levels, and the derived measures cannot be calculated. This happened in version 0.2.
 - **The dimensions always move together.** Then the six dimensions are in practice fewer, and the model should be simplified.
 
 ---
@@ -303,6 +337,18 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 ---
 
 ## Changelog
+
+**Version 0.3 (December 2026).** Revised after the method pilot and double-coding:
+- The strength of a code is separated from its confidence: a D4 item with its own interviews or document studies at the level may give actual code 2, with at most Medium confidence.
+- R refers to the resources to implement and follow up the decision, not the resources being allocated.
+- Type chains code the typical provider, with a new field for spread.
+- A rule for sources that do not separate committee from administration, with a new field for level determination.
+- Rules for isolated participation (M), general quality-work requirements (K), formal initiative (In) and accountability above the deciding level (A).
+- X has no confidence.
+- A new flag for left responsibility, the other side of H4.
+- Period and time window replace time point.
+- Provider chains only from material on the individual provider, and a full-text requirement.
+- A warning against interpreting alpha when almost all codes share one value.
 
 **Version 0.2 (December 2026).** Revised after external review:
 - The unit of analysis is defined as a position with two codes, and agreement is reported separately for formal and actual.
