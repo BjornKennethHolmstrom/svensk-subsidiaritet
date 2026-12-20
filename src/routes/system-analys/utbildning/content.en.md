@@ -9,6 +9,7 @@
 - What has clearly worsened since 1998 is the difference *between schools*, and most of it is explained by changes in pupil composition. The overall weight of family background in pupils' results has not clearly increased.
 - Research does not support the view that decentralisation alone explains the decline. It does support the view that formally transferred responsibility without the capacity to use it produces weak governance.
 - The reforms of 2028–2031 are an ongoing transition. We state in advance what we expect to happen, so that the project's ideas about transitions can be tested against reality.
+- Pupils themselves are almost entirely absent from governance. Two in three young people want to influence decisions in their municipality, but only one in eight feels able to. Section 8 and a fifth proposal address how their voice, and their visions of the future, can gain a real place.
 
 ## 1. How schools are governed today and where they are heading
 
@@ -81,8 +82,9 @@ The project's evidence standard requires formal decentralisation to be kept apar
 | Implementation capacity | Uneven; about 10,600 qualified teachers and preschool teachers projected to be missing in 2038 (SRC-UTB-015), and small municipalities have thinner administrations | Unchanged in the short term | Medium |
 | Accountability | Schools Inspectorate; grade inflation weakens comparability | Stronger through calibrated merit values | Medium |
 | Coordination | Weak between authorities in the same municipality | Grading consultations within schools, not between them | Low |
+| Pupils' influence | Required by law, but mainly within teaching; pupil's choice removed in 2024; 12 per cent of young people feel able to influence their municipality (SRC-UTB-031) | Not addressed by the reforms; pupils' voice is absent from the new governance | Medium |
 
-The pattern is clear: the reforms strengthen information and accountability upwards but do not touch resources, capacity or coordination between authorities. That is where the largest remaining risks lie.
+The pattern is clear: the reforms strengthen information and accountability upwards but do not touch resources, capacity, coordination between authorities or pupils' influence. That is where the largest remaining risks lie.
 
 ## 6. Which level suits which function?
 
@@ -97,6 +99,7 @@ Instead of asking whether schools should be run by the state or the municipality
 | Follow-up and evaluation | Weak at many authorities; needs common infrastructure but local use | Hybrid | H4, H12 | Medium |
 | Teacher supply | Training national, labour market regional | Hybrid | H6 | Medium |
 | Cooperation with the local community | Builds on local networks, but schools with weak networks need a bridge | Local advantage with bridging function | H14, H17 | Low |
+| Pupils' influence over the school's environment and direction | Requires closeness to pupils, but only works with feedback and a responsible adult; without them it becomes token | Local advantage with a national floor | H4, H17, H23 (proposed) | Low–Medium |
 
 ## 7. An ongoing experiment: the transition of 2028–2031
 
@@ -109,8 +112,34 @@ The project describes the [transition valley](/overgang/overgangsdalen) as the r
 | **Legitimacy valley:** teachers' perceived professional room for action falls during introduction and then recovers (H20) | The agency's attitude surveys and teacher panel | Perceived room for action being unchanged or rising already during introduction |
 | **Capacity link:** local methods combined with central examination bring the largest improvement where capacity is already high (H3, SRC-UTB-008) | Differences in calibrated merit value between authorities over time | Differences shrinking as much in small and resource-poor municipalities |
 | **Reach of the norm:** a guiding funding norm is mainly used by municipalities already close to it and so does not reduce dispersion (H9) | Dispersion in cost per pupil before and after, adjusted for need | Dispersion falling also among municipalities that were far below the norm |
+| **Voice valley:** as content and time are regulated centrally, pupils' perceived influence in school falls, with no other forum taking over (H4, H23) | The Schools Inspectorate's school survey, question area on pupil influence, 2026–2032 (SRC-UTB-036) | Pupils' perceived influence being unchanged or rising during introduction |
 
 Results will be reported here when data are available, including where they speak against the project's ideas.
+
+## 8. Pupils' voice in governance
+
+The analysis follows responsibility from state to municipality, school and teacher, but those most affected and for longest, the pupils, are almost absent from governance. There are both rights-based and knowledge-based reasons to change that.
+
+**The current position.** The Education Act requires pupils to have influence over their education, and the UN Convention on the Rights of the Child has been Swedish law since 2020 *(SRC-UTB-037)*. In practice, influence mainly concerns teaching. When pupil's choice was removed in 2024, several consultation bodies were critical, among them the Swedish Pupils' Union *(High · SRC-UTB-034)*. Outside school, 66 per cent of young people want to influence decisions in their municipality, but only 12 per cent feel they have the opportunity. One in five municipalities or regions has no one responsible for youth participation, and youth forums exist more often where someone has that responsibility *(High · SRC-UTB-031)*.
+
+| Claim | Confidence | Source |
+|---|---|---|
+| Pupil participation in school decisions has positive effects on life skills, self-esteem, democratic skills, pupil–adult relationships and school ethos | Medium | SRC-UTB-029 |
+| Participation raises knowledge results | Low: limited evidence of positive effects and weak evidence of negative ones | SRC-UTB-029 |
+| Classroom climate, especially open discussion, matters for what pupils learn about democracy and society | Medium | SRC-UTB-033 |
+| Swedish pupils' civic knowledge is among the highest internationally but fell compared with 2016 | High | SRC-UTB-033 |
+| Participatory budgeting in schools can be run nationally: in Portugal since 2017, reaching about 200,000 young people in 90 per cent of public schools. It strengthens participation and ownership but does not cover the school's major decisions | Medium | SRC-UTB-032 |
+| Being heard without anything happening breeds frustration. Influence requires space, voice, audience and influence, not just voice | Medium | SRC-UTB-030 |
+
+**The same pattern as in the rest of the analysis.** A formal right to influence without real influence is **H4** one step further down: responsibility stops in the curriculum and does not reach the pupils. That forums exist where someone has designated responsibility is **H3**: capacity and a responsible bridge decide whether the room is used. Lundy's four steps can be read as a feedback loop. Without audience and influence the information never reaches the decision-maker (**H12**).
+
+**Three kinds of signal.** The evidence matrix distinguishes preferences (H2) from needs (H2b). Pupils' voice carries a third kind of signal: visions, that is, what young people hope for and worry about in the future they will live in. School choice made the system responsive to preferences, and measurement and experts capture needs, but visions have no channel. This is a knowledge problem, not only a fairness question: a system that must handle great variety needs to receive signals from that variety. The analysis therefore proposes a new hypothesis for the matrix:
+
+> **H23 (proposed):** Governance that receives and responds to young people's visions of the future gains information that neither market signals nor expert assessments provide, and makes decisions with greater legitimacy among those who live longest with the consequences. Confidence: Unresolved. Weakened if young people's input in structured processes does not differ from what adults have already identified, or changes no decisions.
+
+The future can be given institutional form. Since 2015 Wales has had a statutory commissioner who speaks for future generations towards public bodies *(High · SRC-UTB-035)*. That model, though, lets an adult represent the unborn. Young people alive now can speak for themselves.
+
+**The tension.** Children also need adults who take responsibility. The Convention says that children's views should be given due weight in accordance with age and maturity. Voice and adult responsibility therefore do not stand against each other. The floor, that is the knowledge requirements, is common, while the paths and the purpose can be shaped together with pupils. The fifth proposal, [Pupil mandate](./elevmandat), tests how this can be done.
 
 ### What we know
 
@@ -123,6 +152,7 @@ Results will be reported here when data are available, including where they spea
 
 - That teachers' professional room for action improves teaching *when* capacity is sufficient and results are followed up externally. The proposals rest on this assumption (H1, H3; confidence Medium, international support).
 - That cooperation with the local community can increase motivation without taking time from knowledge goals (H17; confidence Low).
+- That young people's visions of the future are a distinct kind of knowledge that governance currently lacks, separate from both preferences and needs (H23, proposed; confidence Unresolved).
 
 ### What we do not know
 
@@ -139,7 +169,7 @@ Results will be reported here when data are available, including where they spea
 
 ## Subsidiarity-based proposals
 
-The proposals are ideas to test in limited pilots with evaluation. They concern the functions where the analysis above finds a local advantage: teaching methods and cooperation with the local community. All four have been reviewed against the evidence standard in this version.
+The proposals are ideas to test in limited pilots with evaluation. They concern the functions where the analysis above finds a local advantage: teaching methods, cooperation with the local community and pupils' influence. All five have been reviewed against the evidence standard in this version.
 
 | Proposal | Short description | Status after review |
 |--------|------------------|------|
@@ -147,6 +177,7 @@ The proposals are ideas to test in limited pilots with evaluation. They concern 
 | [Local profiles in teaching](./kommunal-laroplansautonomi) | More room to link parts of teaching to local conditions within national knowledge requirements | Exploratory. The legal framework changes with the new curricula in 2028, and the experience of 1990s school plans suggests room is not enough without capacity |
 | [Portfolios as assessment material](./portfoljbaserad-bedomning) | Pupil portfolios as one of several bases for the teacher's grading | Narrowed. Tested as evidence within the school, not as an admission criterion, since merit values from 2031 are calibrated against tests |
 | [Teacher cooperatives](./lararkooperativ) | Teachers jointly running an independent school as an economic association | Kept as a small pilot. Evidence is weak and mostly descriptive |
+| [Pupil mandate](./elevmandat) | A pupil budget at every school and a municipal pupil council, partly chosen by lot, whose statements the municipality must answer in writing | New in December 2026. Pilot. Supported for democratic skills and school climate, not for knowledge results; the main risk is token influence |
 
 ## Objections
 
@@ -160,7 +191,7 @@ The proposals are ideas to test in limited pilots with evaluation. They concern 
 
 ## Conclusion
 
-Swedish schooling is neither a centralised system that needs decentralising nor a decentralised system that simply needs nationalising. It is moving towards a division in which knowledge requirements, grades and measurement become common while implementation stays local. From a subsidiarity perspective that is a reasonable direction. What is missing is what determines whether local responsibility works: capacity, common follow-up that is used locally, and coordination between authorities in the same area. The proposals on this page concern the local part and should be tested with that gap in mind.
+Swedish schooling is neither a centralised system that needs decentralising nor a decentralised system that simply needs nationalising. It is moving towards a division in which knowledge requirements, grades and measurement become common while implementation stays local. From a subsidiarity perspective that is a reasonable direction. What is missing is what determines whether local responsibility works: capacity, common follow-up that is used locally, and coordination between authorities in the same area. Pupils themselves are also missing: those who live longest with the consequences have almost no channel into governance today. The proposals on this page concern the local part and should be tested with that gap in mind.
 
 ### Three things you can do
 
@@ -181,7 +212,8 @@ Swedish schooling is neither a centralised system that needs decentralising nor 
 | Autonomy works with capacity and external examination | H3, C1 | SRC-UTB-008, SRC-UTB-009 |
 | Grades and calibration have a central advantage | H5, H7, C3 | SRC-UTB-012 |
 | Equalisation can coexist with local allocation | H9 | SRC-UTB-013 |
-| Expectations for 2028–2031 | H3, H4, H7, H9, H20 | The project's own hypotheses |
+| Expectations for 2028–2031 | H3, H4, H7, H9, H20, H23 | The project's own hypotheses |
+| Pupils' formal right to influence does not reach governance; visions are a distinct signal | H3, H4, H12, H17, H23 (proposed) | SRC-UTB-029 to 037 |
 
 ## Source register
 
@@ -208,8 +240,17 @@ Status: *verified* = checked against the source in this version; *needs_recheck*
 | SRC-UTB-017 | [Govt bill 2023/24:20](https://data.riksdagen.se/dokument/HB0320), pupil's choice removed | Legislation | verified |
 | SRC-UTB-025 | Skolverket (2024), [Fristående skolor och huvudmän](https://skolverket.se/download/18.482cb7b318fa88de3746/1716532156246/pdf12838.pdf) | Agency | verified |
 | SRC-UTB-026 | Government, [Overhaul of the independent school system](https://regeringen.se/sveriges-regering/utbildningsdepartementet/regeringen-gor-en-helrenovering-av-friskolesystemet/) | Government | verified |
+| SRC-UTB-029 | Mager and Nowak (2012), [Effects of student participation in decision making at school](https://independent.academia.edu/PeterNowak16), *Educational Research Review* | Research | verified (abstract) |
+| SRC-UTB-030 | Lundy (2007), "Voice" is not enough, *British Educational Research Journal*, here via the [EU description of the Lundy model](https://commission.europa.eu/system/files/2022-12/lundy_model_of_participation.pdf) and [Queen's University Belfast](https://www.qub.ac.uk/research-centres/cppa/policy-case-studies/childrens-participation-lundy-model.html) | Research | verified |
+| SRC-UTB-031 | Swedish Agency for Youth and Civil Society (2026), [Ungdomsrapporten 2026](https://via.tt.se/pressmeddelande/4678295/tva-av-tre-unga-vill-paverka-kommuner-behover-ta-storre-ansvar?lang=sv), press release 8 December 2026 | Agency | verified (full report: needs_recheck) |
+| SRC-UTB-032 | IIEP-UNESCO, [Open government empowers students](https://etico.iiep.unesco.org/en/open-government-empowers-students-portugal-peru) and [case study on Portugal](https://etico.iiep.unesco.org/node/8388); Abrantes, [O orçamento participativo das escolas](https://ojs.up.pt/index.php/esc-ciie/article/download/610/447/1929) | International report, research | verified |
+| SRC-UTB-033 | Skolverket (2023), [ICCS 2022](https://www.skolverket.se/download/18.676c5a2f18c1907a08f1d/1701245955387/pdf12176.pdf), Report 2023:14; IEA, [ICCS 2022 Assessment Framework, ch. 1](https://link.springer.com/chapter/10.1007/978-3-031-20113-4_1) | Agency, international study | verified (partly read) |
+| SRC-UTB-034 | SVT, [Beslut i dag: elevens val försvinner från skolan](https://www.svt.se/nyheter/inrikes/beslut-idag-elevens-val-forsvinner-fran-skolan) | News | verified |
+| SRC-UTB-035 | [Well-being of Future Generations (Wales) Act 2015](https://faolex.fao.org/en/documents/LEX-FAOC197360/well-being-of-future-generations-wales-act-2015-gbr-2015) | Legislation | verified |
+| SRC-UTB-036 | Schools Inspectorate, [Fakta om Skolenkäten 2024](https://skolinspektionen.se/globalassets/02-beslut-rapporter-stat/statistik/statistik-skolenkaten/2024/fakta-om-skolenkaten-2024.pdf) | Agency | verified |
+| SRC-UTB-037 | Education Act (2010:800) Ch. 4 s. 9 on pupil influence; Act (2018:1197) on the UN Convention on the Rights of the Child; Council of Europe on [Article 12](https://www.coe.int/en/web/compasito/participation) | Legislation | needs_recheck (provisions) |
 | – | Education Act (2010:800) | Legislation | verified |
 
 Sources used only on the proposal pages (SRC-UTB-018 to 024, 027 and 028) are listed in the registers there.
 
-*This page was brought up to the evidence standard in December 2026: updated with PISA 2025, the National Agency for Education's 2025 equity report and the 2026 reform decisions; claims about the degree of decentralisation and the Nordic comparison toned down or removed; sections on the decentralisation check, function-by-function placement and expectations for 2028–2031 added. The previous version was revised in September 2026.*
+*This page was brought up to the evidence standard in December 2026: updated with PISA 2025, the National Agency for Education's 2025 equity report and the 2026 reform decisions; claims about the degree of decentralisation and the Nordic comparison toned down or removed; sections on the decentralisation check, function-by-function placement, expectations for 2028–2031 and pupils' voice in governance added, together with the fifth proposal, Pupil mandate. The previous version was revised in September 2026.*

@@ -13,6 +13,7 @@
 - Det som tydligast har försämrats sedan 1998 är skillnaderna *mellan skolor*, och det beror till största delen på förändrad elevsammansättning. Familjebakgrundens samlade betydelse för elevernas resultat har däremot inte tydligt ökat.
 - Forskningen ger inte stöd för att decentraliseringen ensam förklarar resultatfallet. Den ger däremot stöd för att formellt flyttat ansvar utan kapacitet att använda det ger svag styrning.
 - Reformerna 2028–2031 är en pågående omställning. Vi formulerar här i förväg vad vi förväntar oss ska hända, så att projektets idéer om övergångar kan prövas mot verkligheten.
+- Eleverna själva saknas nästan helt i styrningen. Två av tre unga vill påverka beslut i sin kommun, men bara en av åtta upplever att de kan. Avsnitt 8 och ett femte förslag tar upp hur deras röst, och deras visioner om framtiden, kan få en verklig plats.
 
 ## 1. Hur skolan styrs i dag och vart den är på väg
 
@@ -85,8 +86,9 @@ Projektets evidensstandard kräver att formell decentralisering hålls isär fr�
 | Genomförandekapacitet | Ojämn; omkring 10 600 behöriga lärare och förskollärare beräknas saknas 2038 (SRC-UTB-015), och små kommuner har tunnare förvaltningar | Oförändrad på kort sikt | Medel |
 | Ansvarsutkrävande | Skolinspektionen, betygsinflation försvagar jämförbarhet | Starkare genom kalibrerade meritvärden | Medel |
 | Samordning | Svag mellan huvudmän i samma kommun | Bedömningssamråd inom skolor, inte mellan | Låg |
+| Elevernas inflytande | Lagstadgat, men främst i undervisningen; elevens val borttaget 2024; 12 procent av unga upplever att de kan påverka kommunen (SRC-UTB-031) | Inte berört av reformerna; elevernas röst saknas i den nya styrningen | Medel |
 
-Mönstret är tydligt: reformerna stärker information och ansvarsutkrävande uppåt men rör inte resurser, kapacitet eller samordning mellan huvudmän. Det är där de största kvarvarande riskerna finns.
+Mönstret är tydligt: reformerna stärker information och ansvarsutkrävande uppåt men rör inte resurser, kapacitet, samordning mellan huvudmän eller elevernas inflytande. Det är där de största kvarvarande riskerna finns.
 
 ## 6. Vilken nivå passar vilken funktion?
 
@@ -101,6 +103,7 @@ I stället för att fråga om skolan ska vara statlig eller kommunal frågar vi 
 | Uppföljning och utvärdering | Svag hos många huvudmän; behöver gemensam infrastruktur men lokal användning | Hybrid | H4, H12 | Medel |
 | Lärarförsörjning | Utbildning nationellt, arbetsmarknad regional | Hybrid | H6 | Medel |
 | Samverkan med lokalsamhället | Bygger på lokala nätverk, men skolor med svaga nätverk behöver en brygga | Lokal fördel med bryggfunktion | H14, H17 | Låg |
+| Elevernas inflytande över skolans miljö och riktning | Kräver närhet till eleverna, men fungerar bara med återkoppling och en ansvarig vuxen; utan det blir det skenbart | Lokal fördel med nationellt golv | H4, H17, H23 (förslag) | Låg–Medel |
 
 ## 7. Ett pågående experiment: omställningen 2028–2031
 
@@ -113,8 +116,34 @@ Projektet beskriver [övergångsdalen](/overgang/overgangsdalen) som risken att 
 | **Legitimitetsdal:** lärares upplevda professionella handlingsutrymme sjunker under införandet och återhämtar sig sedan (H20) | Skolverkets attitydundersökningar och lärarpanel | Att upplevt handlingsutrymme är oförändrat eller ökar redan under införandet |
 | **Kapacitetssambandet:** kombinationen av lokalt arbetssätt och central examination ger störst förbättring där kapaciteten redan är hög (H3, SRC-UTB-008) | Skillnad i kalibrerat meritvärde mellan huvudmän över tid | Att skillnaderna minskar lika mycket i små och resurssvaga kommuner |
 | **Normens räckvidd:** en vägledande finansieringsnorm används främst av kommuner som redan ligger nära den och minskar därför inte spridningen (H9) | Spridning i kostnad per elev före och efter, justerad för behov | Att spridningen minskar även bland kommuner som låg långt under normen |
+| **Röstdal:** när innehåll och tid regleras centralt sjunker elevernas upplevda inflytande i skolan, utan att något annat forum tar över (H4, H23) | Skolinspektionens Skolenkät, frågeområdet elevinflytande, 2026–2032 (SRC-UTB-036) | Att elevernas upplevda inflytande är oförändrat eller ökar under införandet |
 
 Resultaten kommer att redovisas här när data finns, även där de talar emot projektets idéer.
+
+## 8. Elevernas röst i styrningen
+
+Analysen följer ansvaret från stat till kommun, skola och lärare, men de som berörs mest och längst, eleverna, finns nästan inte med i styrningen. Det finns både rättighetsskäl och kunskapsskäl att ändra på det.
+
+**Vad som gäller i dag.** Skollagen kräver att eleverna ska ha inflytande över utbildningen, och barnkonventionen är svensk lag sedan 2020 *(SRC-UTB-037)*. I praktiken gäller inflytandet mest undervisningen. När elevens val togs bort 2024 var flera remissinstanser kritiska, bland dem Elevernas riksförbund *(Hög · SRC-UTB-034)*. Utanför skolan vill 66 procent av unga påverka beslut i sin kommun, men bara 12 procent upplever att de har möjlighet till det. Var femte kommun eller region saknar någon som ansvarar för ungas delaktighet, och forum för inflytande finns oftare där någon har ett sådant ansvar *(Hög · SRC-UTB-031)*.
+
+| Påstående | Säkerhet | Källa |
+|---|---|---|
+| Elevers deltagande i skolans beslut har positiva effekter på livskunskaper, självkänsla, demokratiska färdigheter, relationer mellan elever och vuxna och skolans klimat | Medel | SRC-UTB-029 |
+| Deltagande höjer kunskapsresultaten | Låg: begränsad evidens för positiva effekter och svag evidens för negativa | SRC-UTB-029 |
+| Klassrumsklimatet, särskilt öppna samtal, har betydelse för vad elever lär sig om demokrati och samhälle | Medel | SRC-UTB-033 |
+| Svenska elevers kunskaper om demokrati och samhälle hör till de högsta internationellt men sjönk jämfört med 2016 | Hög | SRC-UTB-033 |
+| Deltagande budgetering i skolor går att genomföra i nationell skala: i Portugal sedan 2017, med omkring 200 000 unga i 90 procent av de offentliga skolorna. Den stärker delaktighet och ägarskap men gäller inte skolans stora beslut | Medel | SRC-UTB-032 |
+| Att bli hörd utan att något händer väcker frustration. Inflytande kräver utrymme, röst, publik och verkan, inte bara röst | Medel | SRC-UTB-030 |
+
+**Samma mönster som i resten av analysen.** Formell rätt till inflytande utan verkligt inflytande är **H4** ett steg längre ned: ansvaret stannar i läroplanen och når inte eleverna. Att forum finns där någon har ett utpekat ansvar är **H3**: kapacitet och en ansvarig brygga avgör om utrymmet används. Lundys fyra steg kan läsas som en återkopplingsslinga. Utan publik och verkan når informationen aldrig den som beslutar (**H12**).
+
+**Tre slags signaler.** Evidensmatrisen skiljer mellan preferenser (H2) och behov (H2b). Elevernas röst bär en tredje sorts signal: visioner, alltså vad unga hoppas på och oroar sig för i den framtid de ska leva i. Skolvalet gjorde systemet lyhört för preferenser, och mätningar och experter fångar behov, men visionerna saknar kanal. Det är ett kunskapsproblem och inte bara en rättvisefråga: ett system som ska hantera stor variation behöver ta emot signaler från den variationen. Analysen föreslår därför en ny hypotes till matrisen:
+
+> **H23 (förslag):** Styrning som tar emot och svarar på ungas visioner om framtiden får information som varken marknadssignaler eller expertbedömningar ger, och fattar beslut med större legitimitet bland dem som lever längst med följderna. Säkerhet: Olöst. Försvagas om ungas bidrag i strukturerade processer inte skiljer sig från vad vuxna redan identifierat, eller inte ändrar några beslut.
+
+Framtiden kan få institutionell form. Wales har sedan 2015 en lagstadgad kommissionär som företräder framtida generationer gentemot offentliga organ *(Hög · SRC-UTB-035)*. Den modellen låter dock en vuxen företräda de ofödda. Unga som lever nu kan tala för sig själva.
+
+**Spänningen.** Barn behöver också vuxna som tar ansvar. Barnkonventionen säger att barnets åsikter ska tillmätas betydelse i förhållande till ålder och mognad. Det betyder att röst och vuxenansvar inte står mot varandra. Golvet, alltså kunskapskraven, är gemensamt, medan vägarna och syftet kan formas tillsammans med eleverna. Det femte förslaget, [elevmandat](./elevmandat), prövar hur det kan göras.
 
 <Kunskapslage status="nuvarande">
 
@@ -129,6 +158,7 @@ Resultaten kommer att redovisas här när data finns, även där de talar emot p
 
 - Att lärares professionella handlingsutrymme förbättrar undervisningen *när* kapaciteten är tillräcklig och resultaten följs upp externt. Förslagen bygger på det antagandet (H1, H3; säkerhet Medel, internationellt stöd).
 - Att samverkan med lokalsamhället kan öka motivationen utan att ta tid från kunskapsmålen (H17; säkerhet Låg).
+- Att ungas visioner om framtiden är en egen sorts kunskap som styrningen saknar i dag, skild från både preferenser och behov (H23, förslag; säkerhet Olöst).
 
 ### Det här vet vi inte
 
@@ -147,7 +177,7 @@ Resultaten kommer att redovisas här när data finns, även där de talar emot p
 
 ## Subsidiaritetsbaserade förslag
 
-Förslagen är idéer att pröva i begränsade piloter med utvärdering. De gäller den funktion där analysen ovan ger lokal fördel: arbetssätt och samverkan med lokalsamhället. Alla fyra har granskats mot evidensstandarden i den här versionen.
+Förslagen är idéer att pröva i begränsade piloter med utvärdering. De gäller de funktioner där analysen ovan ger lokal fördel: arbetssätt, samverkan med lokalsamhället och elevernas inflytande. Alla fem har granskats mot evidensstandarden i den här versionen.
 
 | Förslag | Kort beskrivning | Status efter granskning |
 |--------|------------------|------|
@@ -155,6 +185,7 @@ Förslagen är idéer att pröva i begränsade piloter med utvärdering. De gäl
 | [Lokala profiler i undervisningen](./kommunal-laroplansautonomi) | Större utrymme att koppla delar av undervisningen till lokala förhållanden inom nationella kunskapskrav | Utforskande. Rättsläget ändras med de nya läroplanerna 2028, och erfarenheten från 1990-talets skolplaner talar för att utrymme inte räcker utan kapacitet |
 | [Portföljer som bedömningsunderlag](./portfoljbaserad-bedomning) | Elevportföljer som ett av flera underlag för lärarens betygssättning | Avgränsat. Prövas som underlag inom skolan, inte som urvalsgrund, eftersom meritvärdet från 2031 kalibreras mot proven |
 | [Lärarkooperativ](./lararkooperativ) | Lärare som tillsammans driver en fristående skola som ekonomisk förening | Behålls som liten pilot. Evidensen är svag och mest beskrivande |
+| [Elevmandat](./elevmandat) | En elevbudget på varje skola och ett kommunalt elevråd, delvis lottat, vars yttranden kommunen måste besvara skriftligt | Nytt i december 2026. Pilot. Stöd för demokratiska färdigheter och skolklimat, inte för kunskapsresultat; största risken är skenbart inflytande |
 
 ## Invändningar
 
@@ -168,7 +199,7 @@ Förslagen är idéer att pröva i begränsade piloter med utvärdering. De gäl
 
 ## Slutsats
 
-Svensk skola är varken ett centraliserat system som behöver decentraliseras eller ett decentraliserat system som bara behöver förstatligas. Den är på väg mot en uppdelning där kunskapskrav, betyg och mätning blir gemensamma medan genomförandet förblir lokalt. Ur ett subsidiaritetsperspektiv är det i grunden en rimlig riktning. Det som saknas är det som avgör om lokalt ansvar fungerar: kapacitet, gemensam uppföljning som används lokalt och samordning mellan huvudmän i samma område. Förslagen på den här sidan rör den lokala delen och ska prövas med den bristen i åtanke.
+Svensk skola är varken ett centraliserat system som behöver decentraliseras eller ett decentraliserat system som bara behöver förstatligas. Den är på väg mot en uppdelning där kunskapskrav, betyg och mätning blir gemensamma medan genomförandet förblir lokalt. Ur ett subsidiaritetsperspektiv är det i grunden en rimlig riktning. Det som saknas är det som avgör om lokalt ansvar fungerar: kapacitet, gemensam uppföljning som används lokalt och samordning mellan huvudmän i samma område. Dessutom saknas eleverna själva: de som lever längst med följderna har i dag nästan ingen kanal in i styrningen. Förslagen på den här sidan rör den lokala delen och ska prövas med den bristen i åtanke.
 
 ### Tre saker du kan göra
 
@@ -189,7 +220,8 @@ Svensk skola är varken ett centraliserat system som behöver decentraliseras el
 | Självbestämmande fungerar med kapacitet och extern examination | H3, C1 | SRC-UTB-008, SRC-UTB-009 |
 | Betyg och kalibrering har central fördel | H5, H7, C3 | SRC-UTB-012 |
 | Utjämning kan samexistera med lokal fördelning | H9 | SRC-UTB-013 |
-| Förväntningar för 2028–2031 | H3, H4, H7, H9, H20 | Projektets egna hypoteser |
+| Förväntningar för 2028–2031 | H3, H4, H7, H9, H20, H23 | Projektets egna hypoteser |
+| Elevernas formella rätt till inflytande når inte styrningen; visioner är en egen signal | H3, H4, H12, H17, H23 (förslag) | SRC-UTB-029 till 037 |
 
 ## Källregister
 
@@ -216,8 +248,17 @@ Status: *verified* = kontrollerad mot källan i denna version; *needs_recheck* =
 | SRC-UTB-017 | [Prop. 2023/24:20](https://data.riksdagen.se/dokument/HB0320), elevens val tas bort | Lagstiftning | verified |
 | SRC-UTB-025 | Skolverket (2024), [Fristående skolor och huvudmän](https://skolverket.se/download/18.482cb7b318fa88de3746/1716532156246/pdf12838.pdf) | Myndighet | verified |
 | SRC-UTB-026 | Regeringen, [Regeringen gör en helrenovering av friskolesystemet](https://regeringen.se/sveriges-regering/utbildningsdepartementet/regeringen-gor-en-helrenovering-av-friskolesystemet/) | Regeringen | verified |
+| SRC-UTB-029 | Mager och Nowak (2012), [Effects of student participation in decision making at school](https://independent.academia.edu/PeterNowak16), *Educational Research Review* | Forskning | verified (sammanfattning) |
+| SRC-UTB-030 | Lundy (2007), "Voice" is not enough, *British Educational Research Journal*, här via [EU:s beskrivning av Lundymodellen](https://commission.europa.eu/system/files/2022-12/lundy_model_of_participation.pdf) och [Queen's University Belfast](https://www.qub.ac.uk/research-centres/cppa/policy-case-studies/childrens-participation-lundy-model.html) | Forskning | verified |
+| SRC-UTB-031 | MUCF (2026), [Ungdomsrapporten 2026](https://via.tt.se/pressmeddelande/4678295/tva-av-tre-unga-vill-paverka-kommuner-behover-ta-storre-ansvar?lang=sv), pressmeddelande 8 december 2026 | Myndighet | verified (hela rapporten: needs_recheck) |
+| SRC-UTB-032 | IIEP-UNESCO, [Open government empowers students](https://etico.iiep.unesco.org/en/open-government-empowers-students-portugal-peru) och [fallstudie om Portugal](https://etico.iiep.unesco.org/node/8388); Abrantes, [O orçamento participativo das escolas](https://ojs.up.pt/index.php/esc-ciie/article/download/610/447/1929) | Internationell rapport, forskning | verified |
+| SRC-UTB-033 | Skolverket (2023), [ICCS 2022](https://www.skolverket.se/download/18.676c5a2f18c1907a08f1d/1701245955387/pdf12176.pdf), Rapport 2023:14; IEA, [ICCS 2022 Assessment Framework, kap. 1](https://link.springer.com/chapter/10.1007/978-3-031-20113-4_1) | Myndighet, internationell studie | verified (delvis läst) |
+| SRC-UTB-034 | SVT, [Beslut i dag: elevens val försvinner från skolan](https://www.svt.se/nyheter/inrikes/beslut-idag-elevens-val-forsvinner-fran-skolan) | Nyhet | verified |
+| SRC-UTB-035 | [Well-being of Future Generations (Wales) Act 2015](https://faolex.fao.org/en/documents/LEX-FAOC197360/well-being-of-future-generations-wales-act-2015-gbr-2015) | Lagstiftning | verified |
+| SRC-UTB-036 | Skolinspektionen, [Fakta om Skolenkäten 2024](https://skolinspektionen.se/globalassets/02-beslut-rapporter-stat/statistik/statistik-skolenkaten/2024/fakta-om-skolenkaten-2024.pdf) | Myndighet | verified |
+| SRC-UTB-037 | Skollag (2010:800) 4 kap. 9 § om elevinflytande; Lag (2018:1197) om FN:s konvention om barnets rättigheter; Europarådet om [artikel 12](https://www.coe.int/en/web/compasito/participation) | Lagstiftning | needs_recheck (lagrum) |
 | – | Skollag (2010:800) | Lagstiftning | verified |
 
 Källor som bara används på förslagssidorna (SRC-UTB-018 till 024, 027 och 028) finns i registren där.
 
-*Sidan lyftes till evidensstandard i december 2026: uppdaterad med PISA 2025, Skolverkets likvärdighetsrapport 2025 och reformbesluten 2026; påståenden om decentraliseringsgrad och nordisk jämförelse nedtonade eller borttagna; avsnitt om decentraliseringskontroll, funktionsvis placering och förväntningar för 2028–2031 tillagda. Den tidigare versionen reviderades i september 2026.*
+*Sidan lyftes till evidensstandard i december 2026: uppdaterad med PISA 2025, Skolverkets likvärdighetsrapport 2025 och reformbesluten 2026; påståenden om decentraliseringsgrad och nordisk jämförelse nedtonade eller borttagna; avsnitt om decentraliseringskontroll, funktionsvis placering, förväntningar för 2028–2031 och elevernas röst i styrningen tillagda, liksom det femte förslaget elevmandat. Den tidigare versionen reviderades i september 2026.*
