@@ -2,11 +2,70 @@
 
 ## Kommunala huvudmän i grundskolan, 1991–2021
 
-**Status: första kodning enligt [version 0.3](/evidens/datamodeller/matt/mandatkedjan/), dubbelkodad med för låg samstämmighet.** Samstämmigheten ligger under protokollets tröskel, så kodboken för mandat och initiativ och reglerna för formell kodning ska skrivas om (se avsnittet om dubbelkodning). Resultaten får inte ändra konfidensen för H4, C2 eller någon annan hypotes.
+**Status: kodad enligt version 0.3 och omkodad enligt [version 0.4](/evidens/datamodeller/matt/mandatkedjan/), dubbelkodad i båda omgångarna.** Resultaten enligt version 0.4 gäller och redovisas först. Samstämmigheten ligger över tröskeln för formella koder och vid tröskeln för faktiska.
 
 ---
 
-## Kort sagt
+## Omkodning och dubbelkodning enligt version 0.4
+
+Hela tillämpningen kodades om enligt [version 0.4](/evidens/datamodeller/matt/mandatkedjan/). Därefter kodades 52 positioner blint av DeepSeek: de 29 från förra omgången och 23 nya. Underlaget var rapporternas egen text, uppdelad i tre paket, ett per källa. I två paket kunde DeepSeek bara läsa de första 83 procenten av filen. Det som föll bort var de sista sidorna: i SI2021 från ungefär s. 35, i SI2015 från ungefär s. 37. Ingen av oenigheterna gäller positioner som bygger på de sidorna.
+
+| | Lika | Alfa, X som kategori | Alfa, X som saknat värde |
+|---|---|---|---|
+| Faktiska koder, alla 52 | 42 | 0,62 | 0,67 |
+| Faktiska koder, utan 1990-talet (46) | 40 | 0,73 | 0,67 |
+| Faktiska koder, samma 29 som förra omgången | 24 | 0,65 | 0,67 |
+| Faktiska koder, 23 nya | 18 | 0,54 | ej beräkningsbar |
+| Formella koder, alla 52 | 43 | 0,75 | 0,90 |
+
+Jämfört med version 0.3 (0,45 för faktiska och 0,22 för formella koder) har samstämmigheten stigit tydligt. För formella koder ligger den över tröskeln 0,67. För faktiska koder ligger den vid tröskeln: över den utan 1990-talet, strax under med det. Protokollet frystes som version 0.4 efter tre förtydliganden.
+
+### Jämkning
+
+De tio oenigheterna om faktiska koder gicks igenom. I sex av dem hade DeepSeek bättre stöd i reglerna, och Claudes kod ändrades:
+
+- "Många" huvudmän ger enligt gränsen högst 1. Det gäller fördelningsmodellen 2013/14.
+- Skolplanernas innehåll är ett lokalt styrdokument, och faktisk kod får inte sättas från ett sådant ensamt. Det gäller tre positioner för 1990-talet.
+- Majoriteten i SI2021 s. 17 gäller delegerade uppgifter i allmänhet, inte uppföljning. Det gäller rektors mandat 2020/21.
+- Budgetkraven i SI2015 s. 34 gäller inte fördelningen inom enheten.
+
+I tre fall behölls Claudes kod. Att gränsen mellan politik och profession har tydliggjorts (SI2021 s. 6, 13–14) visar inte att rektor faktiskt beslutar om fördelningen inom enheten. Att två tredjedelar har tydliga krav på återrapportering (s. 22) gäller rapporteringen till den som delegerat, inte till nämnden. Kontrollen av delegerade uppgifter (s. 28, 31) gäller inte rektors fördelning inom enheten, som rektor har enligt lag och inte genom delegering.
+
+Av de nio formella oenigheterna ledde tre till förtydliganden i protokollet, och elevernas formella initiativ sänktes från 2 till 1. I övriga fall följde DeepSeek inte en regel, till exempel att frågor om kvalitet inte får delegeras.
+
+### Vad jämkningen lämnar
+
+Efter jämkningen finns en enda faktisk tvåa kvar bland 43 satta faktiska koder: att de flesta skolchefer är väl insatta 2020/21 (SI2021 s. 6). Resten är ettor, utom tre nollor.
+
+**Skalan har nästan kollapsat igen, men av ett annat skäl än i piloten.** Granskningarna säger sällan att något gäller mer än hälften av huvudmännen. De är gjorda för att hitta utvecklingsområden och redovisar därför oftast andelar som "flera" eller "en tredjedel". Med en sträng gräns blir nästan allt "delvis". Samstämmigheten blir högre, men protokollet skiljer mindre mellan nivåer och perioder.
+
+| Täckning enligt version 0.4 | Formellt | Faktiskt |
+|---|---|---|
+| 1991–2006 | 12 av 24 | 2 av 24 |
+| 2013/14 | 40 av 60 | 25 av 60 |
+| 2020/21 | 41 av 60 | 16 av 60 |
+
+**Vad som håller:**
+- Nämnden får "delvis" på allt i uppföljningen i båda perioderna, med gap 1 mot det formella på mandat, information, initiativ och ansvar. Båda kodarna är eniga.
+- Förvaltningen deltar i praktiken (1) i uppföljningsbeslut som formellt inte får delegeras (0), i båda perioderna. Det kan vara beredning snarare än beslut.
+- Huvudmännen följer 2013/14 inte upp om fördelningen mellan skolor påverkar resultaten (A 0). Båda kodarna är eniga.
+
+**Vad som inte håller:**
+- Förskjutningen i förvaltningens roll. Förvaltningen får 1 på mandat och initiativ i båda perioderna; det som återstår är att informationen samlas där 2020/21 (I 2).
+- Auktoritetsdjupet. Ingen nivå når tröskeln i någon period.
+- Flaggorna för lämnat ansvar 2020/21. De försvinner. Ingen flagga sätts i någon period.
+
+### Slutsats om metoden
+
+Andrahandsanalys av Skolinspektionens tematiska granskningar ger en grov profil som går att koda samstämmigt, men som nästan bara skiljer mellan "delvis" och "okänt". Den kan inte pröva H4. Det konsekventa gapet på nämndnivån är förenligt med C2, men bygger på andrahandsmaterial och ändrar inte konfidensen. För att se var mandat faktiskt ligger behövs huvudmannakedjor från kommunernas egna dokument.
+
+Alla koder enligt version 0.4 finns i `mandatkedjan-tillampning-1-v04.csv`, och jämförelsen mellan kodarna i `mandatkedjan-tillampning-1-v04-dubbelkodning.csv`.
+
+---
+
+*Avsnitten nedan redovisar den ursprungliga kodningen enligt version 0.3 och dess dubbelkodning. De står kvar för spårbarhet.*
+
+## Kort sagt (version 0.3)
 
 - **Materialet räcker bara för uppföljning (B5).** Av alla faktiska koder är mer än hälften X i varje period, vilket är protokollets egen varningssignal. Uppföljning och åtgärder på nivåerna N2–N4 är undantaget: där är 14 av 18 respektive 15 av 18 koder satta.
 - **Den politiska nivån får "delvis" på allt.** I båda perioderna får nämnden kod 1 på alla fem kodade dimensioner i uppföljningen, medan lagen ger den kod 2 på fyra av dem.
@@ -180,10 +239,9 @@ Version 0.3 är fryst, så ändringarna tillämpas inte i den här kodningen. De
 
 ## Nästa steg
 
-1. **Version 0.4** med omskriven kodbok för mandat och initiativ, och regler för formell kodning. Därefter kodas samma 29 positioner om, av Claude och av en annan modell.
-2. **Huvudmannakedjor från kommunernas egna dokument.** Delegeringsordningar och resursfördelningsmodeller är offentliga. Några kommuner skulle ge de formella koderna för förvaltningen och göra H4 möjlig att pröva.
-3. **Material för T0**, till exempel nyare granskningar eller Skolinspektionens beslut per huvudman.
+1. **Huvudmannakedjor från kommunernas egna dokument.** Delegeringsordningar och resursfördelningsmodeller är offentliga. Några kommuner skulle ge de formella koderna för förvaltningen och göra H4 möjlig att pröva.
+2. **Material för T0**, till exempel nyare granskningar eller Skolinspektionens beslut per huvudman.
 
 ---
 
-*Första tillämpningen, december 2026. Protokollversion 0.3.*
+*Första tillämpningen, december 2026. Kodad enligt protokollversion 0.3 och omkodad enligt version 0.4.*

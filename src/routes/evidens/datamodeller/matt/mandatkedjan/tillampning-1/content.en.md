@@ -2,11 +2,70 @@
 
 ## Municipal providers of compulsory school, 1991–2021
 
-**Status: first coding under [version 0.3](/evidens/datamodeller/matt/mandatkedjan/), double-coded with too little agreement.** Agreement is below the protocol's threshold, so the codebook for mandate and initiative and the rules for formal coding are to be rewritten (see the section on double-coding). The results may not change the confidence for H4, C2 or any other hypothesis.
+**Status: coded under version 0.3 and recoded under [version 0.4](/evidens/datamodeller/matt/mandatkedjan/), double-coded in both rounds.** The results under version 0.4 apply and are reported first. Agreement is above the threshold for formal codes and at the threshold for actual codes.
 
 ---
 
-## In brief
+## Recoding and double-coding under version 0.4
+
+The whole application was recoded under [version 0.4](/evidens/datamodeller/matt/mandatkedjan/). Then 52 positions were coded blind by DeepSeek: the 29 from the previous round and 23 new ones. The material was the reports' own text, split into three packages, one per source. In two packages DeepSeek could only read the first 83 per cent of the file. What fell away were the last pages: in SI2021 from about p. 35, in SI2015 from about p. 37. None of the disagreements concern positions based on those pages.
+
+| | Match | Alpha, X as category | Alpha, X as missing |
+|---|---|---|---|
+| Actual codes, all 52 | 42 | 0.62 | 0.67 |
+| Actual codes, without the 1990s (46) | 40 | 0.73 | 0.67 |
+| Actual codes, same 29 as the previous round | 24 | 0.65 | 0.67 |
+| Actual codes, 23 new | 18 | 0.54 | not computable |
+| Formal codes, all 52 | 43 | 0.75 | 0.90 |
+
+Compared with version 0.3 (0.45 for actual and 0.22 for formal codes), agreement has risen clearly. For formal codes it is above the 0.67 threshold. For actual codes it is at the threshold: above it without the 1990s, just below with them. The protocol was frozen as version 0.4 after three clarifications.
+
+### Adjudication
+
+The ten disagreements on actual codes were reviewed. In six of them DeepSeek had better support in the rules, and Claude's code was changed:
+
+- "Many" providers gives at most 1 under the line for code 2. This concerns the allocation model in 2013/14.
+- The content of school plans is a local governing document, and an actual code may not be set from such a document alone. This concerns three positions for the 1990s.
+- The majority in SI2021 p. 17 concerns delegated tasks in general, not follow-up. This concerns the principal's mandate in 2020/21.
+- The budget demands in SI2015 p. 34 do not concern allocation within the unit.
+
+In three cases Claude's code was kept. That the boundary between politics and profession has been clarified (SI2021 pp. 6, 13–14) does not show that the principal actually decides allocation within the unit. That two thirds have clear reporting requirements (p. 22) concerns reporting to whoever delegated, not to the committee. Control of delegated tasks (pp. 28, 31) does not concern the principal's allocation within the unit, which the principal holds by law, not by delegation.
+
+Of the nine formal disagreements, three led to clarifications in the protocol, and pupils' formal initiative was lowered from 2 to 1. In the other cases DeepSeek did not follow a rule, for example that matters of quality may not be delegated.
+
+### What adjudication leaves
+
+After adjudication a single actual 2 remains among 43 set actual codes: that most school directors are well informed in 2020/21 (SI2021 p. 6). The rest are ones, except three zeros.
+
+**The scale has nearly collapsed again, but for a different reason than in the pilot.** The reviews rarely say that something applies to more than half of providers. They are designed to find areas for development and therefore mostly report shares such as "several" or "a third". With a strict line, nearly everything becomes "partly". Agreement rises, but the protocol distinguishes less between levels and periods.
+
+| Coverage under version 0.4 | Formal | Actual |
+|---|---|---|
+| 1991–2006 | 12 of 24 | 2 of 24 |
+| 2013/14 | 40 of 60 | 25 of 60 |
+| 2020/21 | 41 of 60 | 16 of 60 |
+
+**What holds:**
+- The committee scores "partly" on everything in follow-up in both periods, with a gap of 1 against the formal on mandate, information, initiative and accountability. Both coders agree.
+- The administration takes part in practice (1) in follow-up decisions that formally may not be delegated (0), in both periods. This may be preparation rather than decision.
+- In 2013/14 providers do not follow up whether allocation between schools affects results (A 0). Both coders agree.
+
+**What does not hold:**
+- The shift in the administration's role. The administration gets 1 on mandate and initiative in both periods; what remains is that information gathers there in 2020/21 (I 2).
+- Authority depth. No level reaches the threshold in any period.
+- The left-responsibility flags in 2020/21. They disappear. No flag is set in any period.
+
+### Conclusion on the method
+
+Secondary analysis of the Schools Inspectorate's thematic reviews gives a coarse profile that can be coded consistently, but that distinguishes almost only between "partly" and "unknown". It cannot test H4. The consistent gap at committee level is compatible with C2, but rests on secondary material and does not change the confidence. To see where mandate actually lies, provider chains from municipalities' own documents are needed.
+
+All codes under version 0.4 are in `mandatkedjan-tillampning-1-v04.csv`, and the comparison between coders in `mandatkedjan-tillampning-1-v04-dubbelkodning.csv`.
+
+---
+
+*The sections below report the original coding under version 0.3 and its double-coding. They remain for traceability.*
+
+## In brief (version 0.3)
 
 - **The material only suffices for follow-up (B5).** More than half of all actual codes are X in every period, which is the protocol's own warning sign. Follow-up and measures at levels N2–N4 are the exception: 14 of 18 and 15 of 18 codes are set there.
 - **The political level scores "partly" on everything.** In both periods the committee is coded 1 on all five coded dimensions of follow-up, while the law gives it 2 on four of them.
@@ -180,10 +239,9 @@ Version 0.3 is frozen, so the changes are not applied in this coding. After exte
 
 ## Next steps
 
-1. **Version 0.4** with a rewritten codebook for mandate and initiative, and rules for formal coding. The same 29 positions are then recoded, by Claude and by another model.
-2. **Provider chains from municipalities' own documents.** Delegation orders and allocation models are public. A few municipalities would give the formal codes for the administration and make H4 testable.
-3. **Material for T0**, for example newer reviews or the Schools Inspectorate's decisions per provider.
+1. **Provider chains from municipalities' own documents.** Delegation orders and allocation models are public. A few municipalities would give the formal codes for the administration and make H4 testable.
+2. **Material for T0**, for example newer reviews or the Schools Inspectorate's decisions per provider.
 
 ---
 
-*First application, December 2026. Protocol version 0.3.*
+*First application, December 2026. Coded under protocol version 0.3 and recoded under version 0.4.*

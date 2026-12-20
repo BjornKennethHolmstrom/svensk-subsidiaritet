@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.4, draft after the first application.** Version 0.3 was frozen on 20 December 2026 and used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), where agreement between coders was too low. Version 0.4 builds on that experience and on external review. It will be frozen once the first application has been recoded and double-coded. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
+**Status: version 0.4, frozen 20 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), where agreement between coders was too low. Version 0.4 builds on that experience and on external review. The first application has been recoded and double-coded under version 0.4, with agreement above the threshold for formal codes and at the threshold for actual codes. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
 
 ---
 
@@ -128,7 +128,7 @@ The anchors are examples showing where the boundaries lie. They are written for 
 - N3 gets formal M 2 when a delegation order (D2) gives the administration the right to decide, and 1 when the decision requires approval above.
 - Otherwise N3's formal M is X.
 
-The same rule applies to formal accountability (A), since the committee retains accountability for decisions made under delegation.
+The same rule applies to formal accountability (A), since the committee retains accountability for decisions made under delegation. The committee's right to decide which delegated decisions are to be reported to it gives formal I 2 at N2 for follow-up (B5).
 
 **I Information**
 
@@ -158,7 +158,7 @@ Capacity is judged by whether a *function* exists, whether it is *used regularly
 | 1 | The function is mentioned but without requirements or resources | Analysis is done, but sporadically, by individuals, or without visible effect on decisions |
 | 0 | No such function is foreseen | The review states that the level lacks the ability to analyse the material |
 
-**General quality-work requirements.** The Education Act's requirement of systematic quality work (chapter 4) gives formal code 1 for K at the levels it covers, for all decision types. Formal code 2 requires a governing document that sets out a function or resources for analysis concerning the decision type.
+**General quality-work requirements.** The Education Act's requirement of systematic quality work (chapter 4) gives formal code 1 for K at the levels it covers, for all decision types. The requirement at provider level applies to both N2 and N3. Formal code 2 requires a governing document that sets out a function or resources for analysis concerning the decision type.
 
 **In Initiative**
 
@@ -168,7 +168,7 @@ Capacity is judged by whether a *function* exists, whether it is *used regularly
 | 1 | The possibility exists but is unclear | Issues are raised but rarely taken up above |
 | 0 | The level can only respond to assignments | The review states that dialogue only runs top-down |
 
-**Formal initiative follows formal mandate.** A level formally entitled to make the decision may also raise the issue. Formal In then takes the same code as formal M, unless a governing document restricts initiative. For a level without formal mandate, formal In is coded by whether it is explicitly allowed to raise matters or make proposals; without such evidence the code is X.
+**Formal initiative follows formal mandate.** A level formally entitled to make the decision may also raise the issue. Formal In then takes the same code as formal M, unless a governing document restricts initiative. For a level without formal mandate, formal In is coded by whether it is explicitly allowed to raise matters or make proposals; without such evidence the code is X. A right to take part in consultation or express views, without an explicit right to raise matters, gives formal In 1.
 
 **A Accountability**
 
@@ -336,7 +336,7 @@ The protocol provides indicators for the [transition valleys](/overgang/overgang
 
 The first application after freezing builds on material others have already collected. It is done as a secondary analysis and reported as such.
 
-**Carried out in December 2026; double-coding gave too little agreement.** The results are under [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). The National Agency for Education's 2018 mapping was not coded, since its sample was purposive.
+**Carried out in December 2026, then recoded and double-coded under version 0.4.** The results are under [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). The National Agency for Education's 2018 mapping was not coded, since its sample was purposive.
 
 - The Schools Inspectorate's quality reviews [*Huvudmannens styrning av grundskolan*](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2015/huvudmannens-styrning/slutrapport---huvudmannens-styrning-av-grundskolan.pdf) (2015:01) and the review of [providers' governance through delegation and follow-up](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2021/huvudmannens-styrning/hm-styrning-rapport.pdf) (2021).
 - The National Agency for Education's [mapping of providers' work on local governance](https://skolverket.se/download/18.6bfaca41169863e6a65d3cb/1553967992536/pdf396) (2018).
@@ -370,7 +370,7 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 
 ## Changelog
 
-**Version 0.4 (December 2026, draft).** Revised after the first application and its double-coding, and after external review:
+**Version 0.4 (frozen 20 December 2026).** Revised after the first application and its double-coding, and after external review:
 - A line for code 2 in type chains, tied to the share of providers; spread mandatory when the source states a share.
 - A rule for formal mandate and accountability for tasks the law gives the provider, taking the Local Government Act's delegation rules into account.
 - Examples of when level determination becomes "not determined", and a rule for how such positions are handled in the measures.
@@ -379,6 +379,7 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 - Purposive samples are not coded.
 - Coverage is also reported per source.
 - A checklist for the second coder, and recoding of both old and new positions after a revision.
+- After double-coding and before freezing: clarifications on the committee's formal information, on the provider-level quality-work requirement applying to both N2 and N3, and on formal initiative given a right to consultation.
 
 **Version 0.3 (December 2026).** Revised after the method pilot and double-coding:
 - The strength of a code is separated from its confidence: a D4 item with its own interviews or document studies at the level may give actual code 2, with at most Medium confidence.

@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.4, utkast efter den första tillämpningen.** Version 0.3 frystes 20 december 2026 och användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), där samstämmigheten mellan kodare blev för låg. Version 0.4 bygger på de erfarenheterna och på extern granskning. Den fryses när den första tillämpningen har kodats om och dubbelkodats. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
+**Status: version 0.4, fryst 20 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), där samstämmigheten mellan kodare blev för låg. Version 0.4 bygger på de erfarenheterna och på extern granskning. Den första tillämpningen har kodats om och dubbelkodats enligt version 0.4, med samstämmighet över tröskeln för formella koder och vid tröskeln för faktiska. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
 
 ---
 
@@ -128,7 +128,7 @@ Ankarna är exempel som visar var gränserna går. De är skrivna för grundskol
 - N3 får formell M 2 när en delegeringsordning (D2) ger förvaltningen rätt att besluta, och 1 när beslutet kräver godkännande ovanför.
 - Annars är N3:s formella M X.
 
-Samma regel gäller formellt ansvar (A), eftersom nämnden behåller ansvaret för beslut som fattas på delegation.
+Samma regel gäller formellt ansvar (A), eftersom nämnden behåller ansvaret för beslut som fattas på delegation. Nämndens rätt att besluta vilka beslut fattade på delegation som ska anmälas till den ger formell I 2 på N2 för uppföljning (B5).
 
 **I Information**
 
@@ -158,7 +158,7 @@ Kapacitet bedöms efter om det finns en *funktion*, om den *används regelbundet
 | 1 | Funktionen nämns men utan krav eller resurser | Analys görs, men sporadiskt, av enskilda personer eller utan synlig påverkan på besluten |
 | 0 | Ingen sådan funktion förutses | Granskningen konstaterar att nivån saknar förmåga att analysera underlaget |
 
-**Allmänna krav på kvalitetsarbete.** Skollagens krav på systematiskt kvalitetsarbete (4 kap.) ger formell kod 1 för K på de nivåer kravet gäller, för alla beslutstyper. Formell kod 2 kräver ett styrdokument som anger en funktion eller resurser för analys som gäller beslutstypen.
+**Allmänna krav på kvalitetsarbete.** Skollagens krav på systematiskt kvalitetsarbete (4 kap.) ger formell kod 1 för K på de nivåer kravet gäller, för alla beslutstyper. Kravet på huvudmannanivå gäller både N2 och N3. Formell kod 2 kräver ett styrdokument som anger en funktion eller resurser för analys som gäller beslutstypen.
 
 **In Initiativ**
 
@@ -168,7 +168,7 @@ Kapacitet bedöms efter om det finns en *funktion*, om den *används regelbundet
 | 1 | Möjligheten finns men är otydlig | Frågor lyfts men tas sällan upp ovanför |
 | 0 | Nivån kan bara svara på uppdrag | Granskningen konstaterar att dialogen bara går uppifrån och ned |
 
-**Formellt initiativ följer formellt mandat.** En nivå som formellt får fatta beslutet får också väcka frågan. Formell In får då samma kod som formell M, om inte ett styrdokument begränsar initiativet. För en nivå utan formellt mandat kodas formell In efter om den uttryckligen får väcka ärenden eller lämna förslag; finns inget sådant belägg blir koden X.
+**Formellt initiativ följer formellt mandat.** En nivå som formellt får fatta beslutet får också väcka frågan. Formell In får då samma kod som formell M, om inte ett styrdokument begränsar initiativet. För en nivå utan formellt mandat kodas formell In efter om den uttryckligen får väcka ärenden eller lämna förslag; finns inget sådant belägg blir koden X. En rätt att delta i samråd eller framföra synpunkter, utan uttrycklig rätt att väcka ärenden, ger formell In 1.
 
 **A Ansvar**
 
@@ -336,7 +336,7 @@ Protokollet ger indikatorer för de [övergångsdalar](/overgang/overgangsdalen/
 
 Den första tillämpningen efter frysningen bygger på underlag som andra redan har samlat in. Den görs som andrahandsanalys och redovisas som sådan.
 
-**Genomförd i december 2026; dubbelkodningen gav för låg samstämmighet.** Resultaten finns under [första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Skolverkets kartläggning från 2018 kodades inte, eftersom urvalet var avsiktligt.
+**Genomförd i december 2026 och omkodad och dubbelkodad enligt version 0.4.** Resultaten finns under [första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Skolverkets kartläggning från 2018 kodades inte, eftersom urvalet var avsiktligt.
 
 - Skolinspektionens kvalitetsgranskningar [*Huvudmannens styrning av grundskolan*](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2015/huvudmannens-styrning/slutrapport---huvudmannens-styrning-av-grundskolan.pdf) (2015:01) och granskningen av [huvudmannens styrning genom delegering och uppföljning](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2021/huvudmannens-styrning/hm-styrning-rapport.pdf) (2021).
 - Skolverkets [kartläggning av huvudmäns arbete med den lokala styrningen](https://skolverket.se/download/18.6bfaca41169863e6a65d3cb/1553967992536/pdf396) (2018).
@@ -370,7 +370,7 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 
 ## Ändringslogg
 
-**Version 0.4 (december 2026, utkast).** Reviderad efter den första tillämpningen och dess dubbelkodning, och efter extern granskning:
+**Version 0.4 (fryst 20 december 2026).** Reviderad efter den första tillämpningen och dess dubbelkodning, och efter extern granskning:
 - Gräns för kod 2 i typkedjor, knuten till andelen huvudmän; spridning obligatoriskt när källan anger en andel.
 - Regel för formellt mandat och ansvar för uppgifter som lagen ger huvudmannen, med hänsyn till kommunallagens delegeringsregler.
 - Exempel på när nivåbestämningen blir "ej bestämd", och en regel för hur sådana positioner hanteras i måtten.
@@ -379,6 +379,7 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 - Avsiktliga urval kodas inte.
 - Täckning redovisas också per källa.
 - Kontrollista för den andra kodaren, och omkodning av både gamla och nya positioner efter en revision.
+- Efter dubbelkodningen och före frysningen: förtydliganden om nämndens formella information, om att kravet på kvalitetsarbete på huvudmannanivå gäller både N2 och N3, och om formellt initiativ vid rätt till samråd.
 
 **Version 0.3 (december 2026).** Reviderad efter metodpiloten och dubbelkodningen:
 - Kodens styrka skiljs från säkerheten: ett D4-belägg med egna intervjuer eller dokumentstudier på nivån får ge faktisk kod 2, med högst säkerheten Medel.
