@@ -2,7 +2,7 @@
 
 ## Municipal providers of compulsory school, 1991–2021
 
-**Status: first coding under [version 0.3](/evidens/datamodeller/matt/mandatkedjan/), not yet double-coded.** The results may not change the confidence for H4, C2 or any other hypothesis until agreement between coders has been reported. That is the protocol's own rule.
+**Status: first coding under [version 0.3](/evidens/datamodeller/matt/mandatkedjan/), double-coded with too little agreement.** Agreement is below the protocol's threshold, so the codebook for mandate and initiative and the rules for formal coding are to be rewritten (see the section on double-coding). The results may not change the confidence for H4, C2 or any other hypothesis.
 
 ---
 
@@ -13,6 +13,7 @@
 - **The administration's role shifts.** In 2013/14 the administration decides on measures but follows national signals. In 2020/21 the school director sets the agenda and often proposes what should be delegated to them.
 - **H4 cannot be tested with this material.** Allocation within the school unit, where nested centralisation should show, is almost entirely uncoded, and delegation orders are missing.
 - **The left-responsibility flag is triggered twice in 2020/21**, but cannot distinguish responsibility that is abandoned from responsibility that is entrusted.
+- **Double-coding gave too little agreement**: 20 of 29 actual codes match, but alpha is 0.45. Disagreement concerns mainly mandate and initiative, and two of the patterns above rest partly on contested codes.
 
 ---
 
@@ -88,7 +89,7 @@ The pattern resembles what research has described as officials gaining influence
 
 The principal mainly holds the mandate for follow-up at the school unit in both periods (M 2). Initiative goes from 1 to 2: in 2013/14 dialogue is missing at several providers and general initiatives are decided despite principals' analyses (SI2015 pp. 25–27). In 2020/21 tasks are often identified in the schools and passed upward (SI2021 p. 33).
 
-**Authority depth for follow-up:** in 2013/14 no level reaches the threshold (the principal meets 2 of 4 criteria). In 2020/21 authority depth is the principal level (3 of 4). With the lower threshold of 2 of 4, it is the principal level in both periods.
+**Authority depth for follow-up:** in 2013/14 no level reaches the threshold (the principal meets 2 of 4 criteria). In 2020/21 authority depth is the principal level (3 of 4). With the lower threshold of 2 of 4, it is the principal level in both periods. **The 2020/21 result hinges on a contested code:** the second coder set the principal's initiative to 1, and then no level reaches the threshold in either period.
 
 ### 4. Allocation between schools in 2013/14
 
@@ -125,12 +126,41 @@ One municipality in SI2021 names the principle of subsidiarity as a guiding prin
 
 ---
 
+## Double-coding
+
+29 positions (20 per cent, stratified across periods, levels and dimensions) were coded blind by Gemini from the reviews' full text. DeepSeek could not handle the files. Gemini did not see Claude's codes. This is a consistency check between two language models, not independent validation.
+
+| | Match | Agreement on X | Alpha, X as category | Alpha, X as missing |
+|---|---|---|---|---|
+| Actual codes | 20 of 29 | 26 of 29 | 0.45 | 0.32 |
+| Formal codes | 13 of 29 | 23 of 29 | 0.22 | 0.23 |
+
+Both are below the 0.67 threshold. Under the protocol, the codebook must then be rewritten for the dimensions where disagreement lies.
+
+**Where disagreement lies:**
+
+| Dimension | Actual codes matching | Formal codes matching |
+|---|---|---|
+| M Mandate | 5 of 10 | 5 of 10 |
+| In Initiative | 3 of 6 | 1 of 6 |
+| I Information | 4 of 5 | 2 of 5 |
+| A Accountability | 6 of 6 | 3 of 6 |
+| R, K | 2 of 2 | 2 of 2 |
+
+**Three causes:**
+
+1. **Where the line for "mainly" goes.** Claude set actual code 2 more often than Gemini, especially for mandate. Gemini set 2 only once. In at least one case Gemini has better support: tasks passed upward from principals applies to "several" providers (SI2021 p. 33), not the typical provider, and rule 1 then points to code 1.
+2. **How general legal requirements are coded formally.** Claude read the provider's general responsibility together with the Local Government Act's ban on delegating matters of quality as code 2 for the committee. Gemini set 1. The codebook does not say which applies.
+3. **Rules that were not followed.** Gemini did not use the rule that formal initiative follows formal mandate, and never gave a "not determined" level. Part of the disagreement on initiative is therefore about rule compliance, not only the codebook.
+
+**What this means for the patterns above:** that the committee scores "partly" in follow-up holds, since both coders agree on the actual codes there. That the school director takes the initiative in 2020/21 also holds; both set 2. By contrast, authority depth for 2020/21, and partly the shift in the administration's mandate, rest on codes the second coder did not share.
+
 ## What the material cannot say
 
 - **There is no T0.** No material concerns 2025–2027, so the baseline before the 2028 reforms is still missing.
 - **The periods are hard to compare.** The reviews have different samples and questions. A difference between periods may reflect what was asked, not what changed.
 - **Secondary analysis inherits the reviews' limits.** What the reviews did not ask about becomes X.
-- **A single coder.** Double-coding of 29 positions (20 per cent, stratified) remains.
+- **Agreement is too low.** The codebook needs rewriting before the results can be tested against the hypotheses.
 
 ---
 
@@ -142,12 +172,15 @@ The protocol is frozen. The following changes are therefore not applied in this 
 2. **The left-responsibility flag** needs evidence on support to be interpretable. The condition compares the lower level's initiative or accountability with the higher level's actual accountability; this should be stated explicitly.
 3. **Process-oriented reviews** fit decision types poorly. Either a category for delegation in general is needed, or low coverage must be accepted.
 4. **Purposive samples**, such as SV2018, need a chain type of their own or an explicit rule that they are not coded.
+5. **The line for actual code 2 in type chains** needs anchors tied to the share of providers: "most" or more gives 2, "several" or "some" gives at most 1.
+6. **Formal coding of general legal requirements** needs a rule: when the law gives the provider a task and the Local Government Act bans delegation, which code does the committee get?
+7. **Double-coding material** should include a per-row checklist for the rules on initiative and level determination.
 
 ---
 
 ## Next steps
 
-1. **Double-coding** of 29 positions with ChatGPT and DeepSeek, from the reviews' full text. The material is in the file `mandatkedjan-tillampning-1-dubbelkodning.md`.
+1. **Version 0.4** with a rewritten codebook for mandate and initiative, and rules for formal coding. The same 29 positions are then recoded, by Claude and by another model.
 2. **Provider chains from municipalities' own documents.** Delegation orders and allocation models are public. A few municipalities would give the formal codes for the administration and make H4 testable.
 3. **Material for T0**, for example newer reviews or the Schools Inspectorate's decisions per provider.
 

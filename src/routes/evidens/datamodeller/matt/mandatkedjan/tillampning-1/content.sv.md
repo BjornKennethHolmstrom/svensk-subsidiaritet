@@ -2,7 +2,7 @@
 
 ## Kommunala huvudmän i grundskolan, 1991–2021
 
-**Status: första kodning enligt [version 0.3](/evidens/datamodeller/matt/mandatkedjan/), inte dubbelkodad ännu.** Resultaten får inte ändra konfidensen för H4, C2 eller någon annan hypotes förrän samstämmigheten mellan kodare är redovisad. Det är protokollets egen regel.
+**Status: första kodning enligt [version 0.3](/evidens/datamodeller/matt/mandatkedjan/), dubbelkodad med för låg samstämmighet.** Samstämmigheten ligger under protokollets tröskel, så kodboken för mandat och initiativ och reglerna för formell kodning ska skrivas om (se avsnittet om dubbelkodning). Resultaten får inte ändra konfidensen för H4, C2 eller någon annan hypotes.
 
 ---
 
@@ -13,6 +13,7 @@
 - **Förvaltningens roll förskjuts.** 2013/14 fattar förvaltningen beslut om insatser men följer nationella signaler. 2020/21 sätter skolchefen dagordningen och föreslår ofta själv vad som ska delegeras till hen.
 - **H4 går inte att pröva med det här materialet.** Fördelningen inom skolenheten, där nästlad centralisering borde synas, är nästan helt okodad, och delegeringsordningar saknas.
 - **Flaggan för lämnat ansvar slår till två gånger 2020/21**, men skiljer inte mellan att ansvar lämnas och att det anförtros.
+- **Dubbelkodningen gav för låg samstämmighet**: 20 av 29 faktiska koder lika, men alfa 0,45. Oenigheten gäller främst mandat och initiativ, och två av mönstren ovan vilar delvis på omstridda koder.
 
 ---
 
@@ -88,7 +89,7 @@ Mönstret liknar det forskningen beskrivit som tjänstemännens ökade inflytand
 
 Rektor har i huvudsak mandat i uppföljningen på skolenheten i båda perioderna (M 2). Initiativet går från 1 till 2: 2013/14 saknas dialog hos flera huvudmän och generella satsningar beslutas trots rektorernas analyser (SI2015 s. 25–27). 2020/21 identifieras uppgifter ofta i verksamheten och förs uppåt (SI2021 s. 33).
 
-**Auktoritetsdjup för uppföljning:** 2013/14 når ingen nivå tröskeln (rektor har 2 av 4 kriterier). 2020/21 är auktoritetsdjupet rektorsnivån (3 av 4). Med den lägre tröskeln, 2 av 4, är det rektorsnivån i båda perioderna.
+**Auktoritetsdjup för uppföljning:** 2013/14 når ingen nivå tröskeln (rektor har 2 av 4 kriterier). 2020/21 är auktoritetsdjupet rektorsnivån (3 av 4). Med den lägre tröskeln, 2 av 4, är det rektorsnivån i båda perioderna. **Resultatet för 2020/21 hänger på en omstridd kod:** den andra kodaren satte rektors initiativ till 1, och då når ingen nivå tröskeln i någon period.
 
 ### 4. Fördelningen mellan skolor 2013/14
 
@@ -125,12 +126,41 @@ En kommun i SI2021 anger subsidiaritetsprincipen som bärande princip för sin s
 
 ---
 
+## Dubbelkodning
+
+29 positioner (20 procent, stratifierade över perioder, nivåer och dimensioner) kodades blint av Gemini utifrån rapporternas fulltext. DeepSeek klarade inte filmängden. Gemini såg inte Claudes koder. Det är en kontroll av konsekvens mellan två språkmodeller, inte en oberoende validering.
+
+| | Lika | Enighet om X | Alfa, X som kategori | Alfa, X som saknat värde |
+|---|---|---|---|---|
+| Faktiska koder | 20 av 29 | 26 av 29 | 0,45 | 0,32 |
+| Formella koder | 13 av 29 | 23 av 29 | 0,22 | 0,23 |
+
+Båda ligger under tröskeln 0,67. Enligt protokollet ska kodboken då skrivas om för de dimensioner där oenigheten ligger.
+
+**Var oenigheten ligger:**
+
+| Dimension | Faktiska koder lika | Formella koder lika |
+|---|---|---|
+| M Mandat | 5 av 10 | 5 av 10 |
+| In Initiativ | 3 av 6 | 1 av 6 |
+| I Information | 4 av 5 | 2 av 5 |
+| A Ansvar | 6 av 6 | 3 av 6 |
+| R, K | 2 av 2 | 2 av 2 |
+
+**Tre orsaker:**
+
+1. **Var gränsen för "i huvudsak" går.** Claude satte faktisk kod 2 oftare än Gemini, särskilt för mandat. Gemini satte 2 en enda gång. I minst ett fall har Gemini bättre stöd: att uppgifter förs uppåt från rektorerna gäller "flera" huvudmän (SI2021 s. 33), inte den typiska huvudmannen, och regel 1 talar då för kod 1.
+2. **Hur allmänna lagkrav ska kodas formellt.** Claude läste huvudmannens allmänna ansvar tillsammans med kommunallagens förbud mot att delegera frågor om kvalitet som kod 2 för nämnden. Gemini satte 1. Kodboken säger inte vilket som gäller.
+3. **Regler som inte följdes.** Gemini använde inte regeln att formellt initiativ följer formellt mandat, och angav aldrig "ej bestämd" nivå. En del av oenigheten om initiativ beror alltså på regelföljsamhet, inte bara på kodboken.
+
+**Vad det betyder för mönstren ovan:** att nämnden får "delvis" i uppföljningen håller, eftersom båda kodarna är eniga om de faktiska koderna där. Att skolchefen tar initiativet 2020/21 håller också; båda satte 2. Däremot vilar auktoritetsdjupet för 2020/21, och delvis förskjutningen i förvaltningens mandat, på koder som den andra kodaren inte delade.
+
 ## Vad materialet inte kan säga
 
 - **Det finns ingen T0.** Inget material gäller 2025–2027, så utgångsläget före reformerna 2028 saknas fortfarande.
 - **Perioderna är svåra att jämföra.** Granskningarna har olika urval och frågor. En skillnad mellan perioderna kan bero på vad som frågades, inte på vad som ändrades.
 - **Andrahandsanalys ärver granskningarnas gränser.** Det granskningarna inte frågade om blir X.
-- **En kodare.** Dubbelkodning av 29 positioner (20 procent, stratifierat) återstår.
+- **Samstämmigheten är för låg.** Kodboken behöver skrivas om innan resultaten kan prövas mot hypoteserna.
 
 ---
 
@@ -142,12 +172,15 @@ Protokollet är fryst. Följande ändringar tillämpas därför inte i den här 
 2. **Flaggan för lämnat ansvar** behöver belägg om stöd för att kunna tolkas. Villkoret jämför den lägre nivåns initiativ eller ansvar med den högre nivåns faktiska ansvar; det bör stå uttryckligen.
 3. **Processinriktade granskningar** passar dåligt till beslutstyper. Antingen behövs en kategori för delegering i allmänhet, eller så får låg täckning accepteras.
 4. **Avsiktliga urval**, som SV2018, behöver en egen kedjetyp eller en uttrycklig regel om att de inte kodas.
+5. **Gränsen för faktisk kod 2 i typkedjor** behöver ankare som knyter den till andelen huvudmän: "de flesta" eller fler ger 2, "flera" eller "en del" ger högst 1.
+6. **Formell kodning av allmänna lagkrav** behöver en regel: när lagen ger huvudmannen en uppgift och kommunallagen förbjuder delegering, vilken kod får nämnden?
+7. **Underlaget till dubbelkodning** bör innehålla en kontrollista per rad för reglerna om initiativ och nivåbestämning.
 
 ---
 
 ## Nästa steg
 
-1. **Dubbelkodning** av 29 positioner med ChatGPT och DeepSeek, utifrån rapporternas fulltext. Underlaget finns i filen `mandatkedjan-tillampning-1-dubbelkodning.md`.
+1. **Version 0.4** med omskriven kodbok för mandat och initiativ, och regler för formell kodning. Därefter kodas samma 29 positioner om, av Claude och av en annan modell.
 2. **Huvudmannakedjor från kommunernas egna dokument.** Delegeringsordningar och resursfördelningsmodeller är offentliga. Några kommuner skulle ge de formella koderna för förvaltningen och göra H4 möjlig att pröva.
 3. **Material för T0**, till exempel nyare granskningar eller Skolinspektionens beslut per huvudman.
 

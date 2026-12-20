@@ -306,7 +306,7 @@ The protocol provides indicators for the [transition valleys](/overgang/overgang
 
 The first application after freezing builds on material others have already collected. It is done as a secondary analysis and reported as such.
 
-**Carried out in December 2026, not yet double-coded.** The results are under [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). The National Agency for Education's 2018 mapping was not coded, since its sample was purposive.
+**Carried out in December 2026; double-coding gave too little agreement.** The results are under [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). The National Agency for Education's 2018 mapping was not coded, since its sample was purposive.
 
 - The Schools Inspectorate's quality reviews [*Huvudmannens styrning av grundskolan*](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2015/huvudmannens-styrning/slutrapport---huvudmannens-styrning-av-grundskolan.pdf) (2015:01) and the review of [providers' governance through delegation and follow-up](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2021/huvudmannens-styrning/hm-styrning-rapport.pdf) (2021).
 - The National Agency for Education's [mapping of providers' work on local governance](https://skolverket.se/download/18.6bfaca41169863e6a65d3cb/1553967992536/pdf396) (2018).
