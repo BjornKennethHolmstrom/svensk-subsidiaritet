@@ -417,11 +417,9 @@ A protocol must both give similar codes across coders and distinguish between di
 2. The rules are tested on material not coded before, for example actual evidence for Alingsås or Tibro.
 3. Agreement per dimension and the distribution of codes are reported.
 
-### Expected consequences for Gothenburg's codes
+### Recoding under the draft
 
-- The committee's actual resources for allocation between schools and for follow-up are coded 2 today. Under point 4 they fall to 1 unless it can be shown that the committee itself commissions and directs the analytical work. The material shows the administration choosing what is analysed.
-- The administration's formal mandate in follow-up (1) should stand under point 1.
-- Gothenburg's delegation order was coded in the version revised in June 2026, after the March 2026 interim report. Under point 5 the cited items are to be checked against the December 2024 version.
+All three [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) have been recoded. Two formal and three actual codes changed. The administration now gets formal code 1 for its mandate in follow-up in all three municipalities, and in Gothenburg allocation between schools reaches no authority depth, since the committee decides on material the administration directs. Gothenburg's delegation order has been checked against the version in force during the period. The code distribution stays well above the limit in point 6. The third double-coding remains.
 
 ### Noted for later
 

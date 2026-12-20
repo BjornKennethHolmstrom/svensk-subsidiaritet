@@ -417,11 +417,9 @@ Ett protokoll ska både ge liknande koder hos olika kodare och skilja mellan oli
 2. Reglerna prövas på material som inte kodats tidigare, till exempel faktiska underlag för Alingsås eller Tibro.
 3. Samstämmighet per dimension och kodernas fördelning redovisas.
 
-### Väntade följder för Göteborgs koder
+### Omkodning enligt utkastet
 
-- Nämndens faktiska resurser för fördelningen mellan skolor och för uppföljningen har i dag kod 2. Enligt punkt 4 sjunker de till 1, om det inte kan beläggas att nämnden själv beställer och styr analysarbetet. Underlaget visar att förvaltningen väljer vad som analyseras.
-- Förvaltningens formella mandat i uppföljningen (1) bör stå sig enligt punkt 1.
-- Göteborgs delegationsordning kodades i den version som reviderades i juni 2026, efter delårsrapporten från mars 2026. Enligt punkt 5 ska de citerade punkterna kontrolleras mot versionen från december 2024.
+Alla tre [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) har kodats om. Två formella och tre faktiska koder ändrades. Förvaltningen får nu formell kod 1 för mandatet i uppföljningen i alla tre kommunerna, och i Göteborg når fördelningen mellan skolor inget auktoritetsdjup, eftersom nämnden fattar besluten på underlag som förvaltningen styr. Göteborgs delegationsordning har kontrollerats mot versionen som gällde under perioden. Kodernas fördelning håller sig långt över gränsen i punkt 6. Den tredje dubbelkodningen återstår.
 
 ### Noterat för senare
 
