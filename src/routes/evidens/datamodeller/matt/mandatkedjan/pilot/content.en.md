@@ -98,17 +98,39 @@ The changes are included in [version 0.3](/evidens/datamodeller/matt/mandatkedja
 
 ---
 
+## Check-coding of version 0.3
+
+The same twelve positions were recoded by ChatGPT and DeepSeek, in new chats, with the rules of version 0.3. Claude's new codes are not counted, since Claude had already seen the other coders' answers.
+
+| ChatGPT and DeepSeek | Version 0.2 | Version 0.3 |
+|---|---|---|
+| Formal codes agreeing | 10 of 12 | 11 of 12 |
+| Actual codes agreeing | 10 of 12 | 10 of 12 |
+| Alpha, formal codes | 0.78 | 0.89 |
+| Alpha, actual codes | 0.45 | 0.73 |
+| Values used by the actual codes | 0, 1, X | 0, 1, 2, X |
+
+**The scale now works.** Two positions received actual code 2 from both coders, both on the principal's mandate and initiative within the school. Three positions received 0. This makes the derived measures possible to calculate.
+
+**Remaining disagreement** concerned accountability at administrative level (1 against X) and the committee's actual accountability (1 against 0). The first is the same level problem as before; ChatGPT followed the level-determination rule, DeepSeek set X. In the second, 1 fits the anchor better, since follow-up happens but without effect, and 0 requires that no follow-up takes place.
+
+**An error in the check material, not in the protocol.** The material abbreviated N2 as "committee". Both coders therefore set 0 for the committee's mandate between school units, although the municipal council decides the principles of allocation. In the protocol the municipal council is part of N2, and the code would then have been 1. Material for future checks gives the levels in full.
+
+**Spread** was sometimes filled in with shares that do not concern providers, for example the share of principals with short tenure. The protocol was clarified before freezing.
+
+The protocol was frozen as version 0.3 on 20 December 2026.
+
 ## What the material hinted at, without counting as a result
 
 The pattern in point 5 is the most interesting thing that emerged, and it should be tested in the real coding, not drawn as a conclusion here. If it holds, the problem with decentralisation is not only that mandates get stuck above (H4). Responsibility can also be pushed down without capacity and support following. That fits the core question of the recursive test in the [school case](/evidens/fall/sverige/skoldecentralisering/), but from the other direction.
+
+With both check coders' codes, the new left-responsibility flag is set for decision type B3: the committee has formal accountability but actual code at most 1, while the principal's actual initiative is coded 2. The principal's resources and capacity are coded 1, so the flag becomes *left responsibility without support*. This shows that the flag can be calculated, nothing more.
 
 ---
 
 ## Next steps
 
-1. **Check of version 0.3.** The same twelve positions are recoded by ChatGPT and DeepSeek with the new rules. The key question is whether the actual codes now use more than one value. Since Claude has already seen the other coders' answers, Claude's new codes do not count as blind; the comparison between ChatGPT and DeepSeek carries most weight.
-2. **Freezing** if the check shows no new problems.
-3. **The real coding** is done on the 2015 and 2021 reviews, in full text.
+1. **The real coding** is done on the 2015 and 2021 reviews, in full text.
 
 ---
 

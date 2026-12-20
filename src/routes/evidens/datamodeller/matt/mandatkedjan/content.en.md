@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.3, revised after the method pilot.** The protocol has been tested on pilot material and double-coded, but not yet applied for real. Before it is frozen, the same twelve positions are coded once more with the new rules (see the [method note](/evidens/datamodeller/matt/mandatkedjan/pilot/)). Once frozen, it may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
+**Status: version 0.3, frozen 20 December 2026.** The protocol has been tested in a method pilot, double-coded and check-coded (see the [method note](/evidens/datamodeller/matt/mandatkedjan/pilot/)), but not yet applied for real. It may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
 
 ---
 
@@ -94,7 +94,7 @@ Each code is set on a three-point scale.
 
 **X has no confidence.** The confidence field is left empty when the code is X.
 
-**Type chains code the typical provider.** In a type chain the code refers to the pattern at the typical reviewed provider (the median). If the review states how many providers the pattern applies to, the share goes in the *spread* field, for example 18/30. Isolated examples that deviate do not raise or lower the code; they go in the note. Code 1 therefore always means *partly, at the typical provider*, never *fully, at half of them*.
+**Type chains code the typical provider.** In a type chain the code refers to the pattern at the typical reviewed provider (the median). If the review states how many providers the pattern applies to, the share goes in the *spread* field, for example 18/30. Spread always means the share of providers, not of principals, schools or politicians. Isolated examples that deviate do not raise or lower the code; they go in the note. Code 1 therefore always means *partly, at the typical provider*, never *fully, at half of them*.
 
 **When the source does not separate committee from administration.** Law and reviews often speak of "the provider". Code at the level the source's examples, interviews or descriptions point to. If that cannot be determined, the same code is set at both N2 and N3, and the *level_determination* field is set to "not determined". The rule applies to both formal and actual codes. Positions that are not level-determined are treated as ranges in the derived measures.
 
@@ -235,7 +235,7 @@ The purpose of the pilot is to test and revise the codebook, not to draw conclus
 
 - **Material:** the Schools Inspectorate's [*Kommuners styrning av gymnasieskolan*](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2018/kommuners-styrning-av-gymnasieskolan/slutrapport---kommuners-styrning-av-gymnasieskolan---2018.pdf) (2018). The pilot uses *different* material from the first real application, so that the codebook is not tailored to the documents it will later code.
 - **Scope:** decision types B2 and B3, levels N2–N4, one type chain and if possible one named provider. The pilot material concerns upper secondary school, so the pilot tests the protocol and codebook, not conditions in compulsory school.
-- **Check before freezing:** the same twelve positions are recoded by two other models using version 0.3. The protocol is frozen if the actual codes then use more than one value, so that agreement can be interpreted, and no dimension shows clear disagreement. With twelve positions this is a rough check, not a measurement of reliability.
+- **Check before freezing:** the same twelve positions were recoded by ChatGPT and DeepSeek using version 0.3. The actual codes then used all three values, and the two coders agreed on 10 of 12 actual and 11 of 12 formal codes. With twelve positions this is a rough check, not a measurement of reliability.
 
 ---
 
@@ -349,6 +349,7 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 - Period and time window replace time point.
 - Provider chains only from material on the individual provider, and a full-text requirement.
 - A warning against interpreting alpha when almost all codes share one value.
+- Frozen 20 December 2026 after check-coding, with a clarification that spread means the share of providers.
 
 **Version 0.2 (December 2026).** Revised after external review:
 - The unit of analysis is defined as a position with two codes, and agreement is reported separately for formal and actual.

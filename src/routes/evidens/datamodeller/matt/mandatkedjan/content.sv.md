@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.3, reviderad efter metodpiloten.** Protokollet är prövat på pilotmaterial och dubbelkodat, men ännu inte tillämpat skarpt. Innan det fryses kodas samma tolv positioner en gång till med de nya reglerna (se [metodnotisen](/evidens/datamodeller/matt/mandatkedjan/pilot/)). När det frysts får det inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
+**Status: version 0.3, fryst 20 december 2026.** Protokollet är prövat i en metodpilot, dubbelkodat och kontrollkodat (se [metodnotisen](/evidens/datamodeller/matt/mandatkedjan/pilot/)), men ännu inte tillämpat skarpt. Det får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
 
 ---
 
@@ -94,7 +94,7 @@ Varje kod sätts på en tregradig skala.
 
 **X har ingen säkerhet.** Fältet för säkerhet lämnas tomt när koden är X.
 
-**Typkedjor kodar den typiska huvudmannen.** I en typkedja avser koden mönstret hos den typiska huvudmannen bland de granskade (medianen). Om granskningen anger hur många huvudmän mönstret gäller förs andelen in i fältet *spridning*, till exempel 18/30. Enstaka exempel som avviker höjer eller sänker inte koden; de förs in i noteringen. Kod 1 betyder alltså *delvis hos den typiska huvudmannen*, aldrig *fullt ut hos hälften*.
+**Typkedjor kodar den typiska huvudmannen.** I en typkedja avser koden mönstret hos den typiska huvudmannen bland de granskade (medianen). Om granskningen anger hur många huvudmän mönstret gäller förs andelen in i fältet *spridning*, till exempel 18/30. Spridning avser alltid andelen huvudmän, inte andelen rektorer, skolor eller politiker. Enstaka exempel som avviker höjer eller sänker inte koden; de förs in i noteringen. Kod 1 betyder alltså *delvis hos den typiska huvudmannen*, aldrig *fullt ut hos hälften*.
 
 **När källan inte skiljer nämnd från förvaltning.** Lag och granskningar talar ofta om "huvudmannen". Koda då på den nivå som källans exempel, intervjuer eller beskrivningar pekar mot. Går det inte att avgöra sätts samma kod på både N2 och N3, och fältet *nivåbestämning* sätts till "ej bestämd". Regeln gäller både formella och faktiska koder. Positioner som inte är nivåbestämda behandlas som intervall i de härledda måtten.
 
@@ -235,7 +235,7 @@ Syftet med piloten är att pröva och revidera kodboken, inte att dra slutsatser
 
 - **Material:** Skolinspektionens [*Kommuners styrning av gymnasieskolan*](https://www.skolinspektionen.se/globalassets/02-beslut-rapporter-stat/granskningsrapporter/tkg/2018/kommuners-styrning-av-gymnasieskolan/slutrapport---kommuners-styrning-av-gymnasieskolan---2018.pdf) (2018). Piloten görs på *annat* material än den första skarpa tillämpningen, så att kodboken inte anpassas till de dokument den sedan ska koda.
 - **Avgränsning:** beslutstyperna B2 och B3, nivåerna N2–N4, en typkedja och om möjligt en namngiven huvudman. Pilotmaterialet gäller gymnasieskolan, så piloten prövar protokollet och kodboken, inte grundskolans förhållanden.
-- **Kontroll före frysning:** samma tolv positioner kodas på nytt av två andra modeller med version 0.3. Protokollet fryses om de faktiska koderna då använder mer än ett värde, så att samstämmigheten går att tolka, och ingen dimension visar tydlig oenighet. Med tolv positioner är det en grov kontroll, inte en mätning av reliabilitet.
+- **Kontroll före frysning:** samma tolv positioner kodades på nytt av ChatGPT och DeepSeek med version 0.3. De faktiska koderna använde då alla tre värdena, och de två kodarna var överens om 10 av 12 faktiska och 11 av 12 formella koder. Med tolv positioner är det en grov kontroll, inte en mätning av reliabilitet.
 
 ---
 
@@ -349,6 +349,7 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 - Period och tidsfönster ersätter tidpunkt.
 - Huvudmannakedjor bara från underlag om den enskilda huvudmannen, och krav på fulltext.
 - Varning för att tolka alfa när nästan alla koder har samma värde.
+- Fryst 20 december 2026 efter kontrollkodning, med ett förtydligande om att spridning avser andelen huvudmän.
 
 **Version 0.2 (december 2026).** Reviderad efter extern granskning:
 - Analysenheten definieras som en position med två koder, och samstämmighet redovisas separat för formellt och faktiskt.

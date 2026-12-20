@@ -98,17 +98,39 @@ ChatGPT satte dessutom säkerheten Låg på koden X. Version 0.3 slår fast att 
 
 ---
 
+## Kontrollkodning av version 0.3
+
+Samma tolv positioner kodades på nytt av ChatGPT och DeepSeek, i nya chattar, med reglerna i version 0.3. Claudes nya koder räknas inte, eftersom Claude redan sett de andra kodarnas svar.
+
+| ChatGPT och DeepSeek | Version 0.2 | Version 0.3 |
+|---|---|---|
+| Formella koder lika | 10 av 12 | 11 av 12 |
+| Faktiska koder lika | 10 av 12 | 10 av 12 |
+| Alfa, formella koder | 0,78 | 0,89 |
+| Alfa, faktiska koder | 0,45 | 0,73 |
+| Värden som de faktiska koderna använde | 0, 1, X | 0, 1, 2, X |
+
+**Skalan fungerar nu.** Två positioner fick faktisk kod 2 från båda kodarna, båda om rektorns mandat och initiativ inom skolan. Tre positioner fick 0. Det gör de härledda måtten möjliga att beräkna.
+
+**Kvarvarande oenighet** gällde ansvar på förvaltningsnivån (1 mot X) och nämndens faktiska ansvar (1 mot 0). Den första är samma nivåproblem som tidigare; ChatGPT följde regeln om nivåbestämning, DeepSeek satte X. I den andra stämmer 1 bättre med ankaret, eftersom uppföljning sker men utan verkan, och 0 kräver att ingen uppföljning sker.
+
+**Ett fel i kontrollunderlaget, inte i protokollet.** I underlaget stod N2 förkortat som "nämnd". Båda kodarna satte därför 0 för nämndens mandat mellan skolenheterna, trots att kommunfullmäktige beslutar om principerna för fördelningen. I protokollet ingår kommunfullmäktige i N2, och då hade koden blivit 1. Underlag till framtida kontroller återger nivåerna i sin helhet.
+
+**Spridning** fylldes ibland i med andelar som inte gäller huvudmän, till exempel andelen rektorer med kort tjänstetid. Protokollet förtydligades före frysningen.
+
+Protokollet frystes som version 0.3 den 20 december 2026.
+
 ## Vad materialet antydde, utan att det räknas som resultat
 
 Mönstret i punkt 5 är det mest intressanta som kom fram, och det ska prövas i den skarpa kodningen, inte dras som slutsats här. Om det håller visar det att decentraliseringens problem inte bara är att mandat fastnar ovanför (H4). Ansvar kan också skjutas nedåt utan att kapacitet och stöd följer med. Det stämmer med det rekursiva testets grundfråga i [skolfallet](/evidens/fall/sverige/skoldecentralisering/), men från andra hållet.
+
+Med båda kontrollkodarnas koder sätts den nya flaggan för lämnat ansvar för beslutstyp B3: nämnden har formellt ansvar men faktiskt högst kod 1, medan rektorns faktiska initiativ har kod 2. Rektorns resurser och kapacitet har kod 1, så flaggan blir *lämnat ansvar utan stöd*. Det visar att flaggan går att beräkna, inget mer.
 
 ---
 
 ## Nästa steg
 
-1. **Kontroll av version 0.3.** Samma tolv positioner kodas på nytt av ChatGPT och DeepSeek med de nya reglerna. Det viktigaste är om de faktiska koderna nu använder mer än ett värde. Eftersom Claude redan har sett de andra kodarnas svar räknas Claudes nya koder inte som blinda; jämförelsen mellan ChatGPT och DeepSeek väger tyngst.
-2. **Frysning** om kontrollen inte visar nya problem.
-3. **Den skarpa kodningen** görs på granskningarna från 2015 och 2021, i fulltext.
+1. **Den skarpa kodningen** görs på granskningarna från 2015 och 2021, i fulltext.
 
 ---
 
