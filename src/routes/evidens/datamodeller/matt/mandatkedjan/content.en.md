@@ -427,18 +427,20 @@ A protocol must both give similar codes across coders and distinguish between di
 
 ### Testing so far
 
-All three [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) have been recoded under the draft, and the Gothenburg chain has been double-coded by the same second coder (ChatGPT) as in the second round under version 0.4.
+All three [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) have been recoded under the draft, and the Gothenburg chain has been double-coded in two rounds under it. Alpha refers to Claude against ChatGPT, the same second coder in all three rounds.
 
-| | Round 2 (v0.4) | Round 3 (draft 0.5) |
-|---|---|---|
-| Actual codes, alpha with X as category | 0.43 | 0.66 |
-| Actual codes, alpha with X as missing | 0.51 | 0.57 |
-| Formal codes, alpha with X as category | 0.69 | 0.53 |
-| Formal codes, alpha with X as missing | 0.82 | 0.68 |
+| | Round 2 (v0.4) | Round 3 (draft) | Round 4 (refined draft) |
+|---|---|---|---|
+| Actual codes, X as category | 0.43 | 0.66 | 0.73 |
+| Actual codes, X as missing | 0.51 | 0.57 | 0.74 |
+| Formal codes, X as category | 0.69 | 0.53 | 0.84 |
+| Formal codes, X as missing | 0.82 | 0.68 | 0.96 |
 
-Actual codes almost reached the threshold. Per dimension, R, In, I and K are above it, but M (0.49) and A (0.39) below. Formal codes fell, almost entirely in M and In. The cause was a wording in the draft: the example "within frames the committee has set" was read so that the principal's statutory decisions became conditional. The wording is now refined, and the rules on the committee's resources, the head of schools' initiative, teaching time, structure and decision type have been added above. The disagreements on actual M and A mainly concerned precisely structure and decision type.
+After the refinement, both formal and actual codes are above the threshold. Per dimension, actual codes for mandate (0.57) and information (0.54) are below it, but with ten positions per dimension a single disagreement decides whether the measure lands above or below.
 
-The draft is not frozen yet. The next step is a fourth round with the refined rules. Since the rules have now been adjusted after the same second coder's answers, there is a risk that agreement becomes too good: the rules adapt to one coder. Before freezing, the rules should therefore also be tested by a coder who has not coded the material before, or on new material.
+The rules have been adjusted after the same second coder's answers, so agreement may be inflated. In the fourth round Gemini therefore also coded the package, as an independent check. Gemini's formal codes matched Claude's well (0.70 with X as category, 0.91 with X as missing). But Gemini set X on 59 of 60 actual positions and quoted nothing. That is not disagreement about evidence but a sign that the coder did not work with the material. It may also be a side effect of the rule that X is normal, which a weaker model can read as an instruction. The actual side therefore still lacks an independent check.
+
+The draft is not frozen yet. The next step is an independent round with the same package and unchanged rules, by a coder who has not coded Gothenburg under version 0.5. If it reaches the threshold, version 0.5 is frozen. If it does not, it is first examined whether the cause is the coder or the rules, before anything is changed.
 
 ### Noted for later
 
@@ -470,7 +472,7 @@ If point 4 works, *knowledge dependence* could become a derived measure of its o
 
 ## Changelog
 
-**Version 0.5 (draft, December 2026).** After the provider chains, their three double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution. After the third double-coding: a refined boundary for conditional decision-making power, the committee's formal resources, the head of schools' formal initiative, teaching time as B4, and rules on structure and decision type.
+**Version 0.5 (draft, December 2026).** After the provider chains, their four double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution. After the third and fourth double-codings: a refined boundary for conditional decision-making power, the committee's formal resources, the head of schools' formal initiative, teaching time as B4, and rules on structure and decision type.
 
 **Version 0.4 (frozen 20 December 2026).** Revised after the first application and its double-coding, and after external review:
 - A line for code 2 in type chains, tied to the share of providers; spread mandatory when the source states a share.

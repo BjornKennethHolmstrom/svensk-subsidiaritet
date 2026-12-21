@@ -14,7 +14,7 @@
 - **Protokollets första H4-flagga:** i uppföljningen har förvaltningen egna resurser för analys, medan rektorerna har dem delvis. Flaggan är en markering att granska, inte ett belägg för nästlad centralisering.
 - **Två flaggor för anförtrott ansvar**, i fördelningen mellan skolor och i uppföljningen. I båda tar förvaltningen initiativen och har resurser och kapacitet för det, medan nämndens faktiska ansvar är delvis.
 - **Samma uppgift, olika form.** Tibro delegerar uttryckligen åtgärder efter uppföljning till skolchefen (formell kod 2). Göteborgs nämnd ger förvaltningen i en instruktion mandat att i praktiken utföra huvudmannens uppgifter (formell kod 1), och förvaltningen fattar besluten (faktisk kod 2).
-- **Enligt utkastet till version 0.5** står flaggorna och auktoritetsdjupen kvar, men nämndens resurser sjunker till 1: den beslutar och prioriterar på underlag som förvaltningen styr. Förvaltningen får formell kod 1 för mandatet i uppföljningen i alla tre kommunerna, så skillnaden i form mellan Tibros delegering och Göteborgs instruktion försvinner.
+- **Enligt utkastet till version 0.5**, efter fyra dubbelkodningar, står auktoritetsdjupen och H4-flaggan kvar. Nämndens resurser sjunker till 1: den beslutar och prioriterar på underlag som förvaltningen styr. Flaggan för anförtrott ansvar i fördelningen mellan skolor försvinner. Förvaltningen får formell kod 1 för mandatet i uppföljningen i alla tre kommunerna, så skillnaden i form mellan Tibros delegering och Göteborgs instruktion försvinner.
 - **Formellt skiljer sig kommunerna också i hur mycket som delegeras till rektor.** Alingsås och Tibro delegerar även fördelningen av undervisningstid mellan årskurser, som Göteborg behåller i nämnden. Tibro låter en del av fördelningen mellan skolor gå via en reserv hos förvaltningen, som fördelas efter analys av måluppfyllelse.
 
 ---
@@ -195,7 +195,7 @@ Jämförelsen för alla tre kodarna finns i `mandatkedjan-huvudmannakedjor-t0-du
 
 ---
 
-## Omkodning och tredje dubbelkodningen enligt utkastet till version 0.5
+## Omkodning och dubbelkodning enligt utkastet till version 0.5
 
 Två förslag kom ur den här tillämpningen: att skilja delegering, instruktion och verkställighet åt, och att skärpa hur egenrapportering räknas som belägg. Efter extern granskning har de arbetats in i [utkastet till version 0.5](/evidens/datamodeller/matt/mandatkedjan/). Alla tre kedjorna har kodats om enligt utkastet, och Göteborgskedjan har dubbelkodats av ChatGPT, samma andrakodare som i den andra omgången. Koderna enligt version 0.4 ligger kvar oförändrade.
 
@@ -223,6 +223,30 @@ De formella koderna föll från 0,69 till 0,53. Fallet ligger nästan helt i man
 
 Claude behöll sina koder där ChatGPT:s citat inte räckte, bland annat för skolstängningarna i december 2025. ChatGPT räknade dem som nämndens åtgärd i uppföljningen, men ett beslut som flyttar resurser är B2 enligt regeln om beslutstyp.
 
+### Den fjärde dubbelkodningen
+
+Efter jämkningen preciserades utkastet, och samma paket gick till ChatGPT och, som oberoende kontroll, till Gemini.
+
+| | Lika | Alfa, X som kategori | Alfa, X som saknat värde |
+|---|---|---|---|
+| Claude–ChatGPT, formella | 53 av 60 | 0,84 | 0,96 |
+| Claude–ChatGPT, faktiska | 49 av 60 | 0,73 | 0,74 |
+| Claude–Gemini, formella | 47 av 60 | 0,70 | 0,91 |
+| Claude–Gemini, faktiska | 24 av 60 | ej meningsfullt | ej meningsfullt |
+
+Mellan Claude och ChatGPT ligger båda leden nu över tröskeln. Där båda satte en faktisk kod var de eniga i 27 av 32 fall. Gemini satte X på 59 av 60 faktiska positioner och citerade ingenting, så dess faktiska koder kan inte användas som kontroll. Dess formella koder stämmer väl med Claudes.
+
+**Jämkning.** En formell och sju faktiska koder ändrades:
+
+- *Nämndens ansvar i fördelningen mellan skolor* höjdes till 2. ChatGPT har två omgångar i rad citerat budgetens motivering till nolluppräkningen för anpassad grundskola: uppföljning och jämförelse leder till dokumenterade fördelningsbeslut. Skolinspektionens krav på effektuppföljning av de kompensatoriska insatserna gäller en del av ansvaret, inte huvuddraget.
+- *Förvaltningens kapacitet i fördelningen mellan skolor* sänktes till 1. ChatGPT har gett 1 tre omgångar i rad, och den aktuella analysens genomslag i beslut är inte dokumenterat.
+- *Förvaltningens och rektors information i fördelningen inom skolan* höjdes till 2. Uppgifterna används i prognos och uppföljning, vilket är utkastets kriterium för information.
+- *Nämndens resurser i fördelningen inom skolan* fick 1, av samma skäl som i de andra beslutstyperna.
+- *Rektors information och kapacitet i uppföljningen* blev X. Underlaget visar stöd från förvaltningen, inte rektors egen användning eller analys.
+- *Nämndens formella information i fördelningen mellan skolor* blev X. Både ChatGPT och Gemini påpekade att ingen uttrycklig rätt till uppgifter för den beslutstypen finns i styrdokumenten.
+
+Claude behöll två omtvistade koder: rektors mandat i fördelningen inom skolan (1) och förvaltningens mandat i uppföljningen (2). Den senare har ChatGPT gett 1 två omgångar i rad. Den avgör auktoritetsdjupet för uppföljningen, se nedan.
+
 ### Koder och mått enligt utkastet
 
 **Ändringar mot version 0.4**
@@ -230,38 +254,43 @@ Claude behöll sina koder där ChatGPT:s citat inte räckte, bland annat för sk
 | Position | 0.4 | 0.5 |
 |---|---|---|
 | Tibro, förvaltningens formella mandat, initiativ och ansvar i uppföljningen | 2 | 1 |
+| Göteborg, nämndens formella information i fördelningen mellan skolor | 2 | X |
 | Göteborg, rektors formella mandat och ansvar i fördelningen mellan skolor | 1 | 0 |
 | Göteborg, nämndens formella mandat i fördelningen inom skolan | 1 | 0 |
 | Alla tre, nämndens formella resurser i fördelningen inom skolan | X | 2 |
 | Göteborg, förvaltningens formella resurser i uppföljningen | X | 1 |
-| Göteborg, nämndens faktiska resurser i fördelningen och i uppföljningen | 2 | 1 |
+| Göteborg, nämndens faktiska resurser i alla tre beslutstyperna | 2 eller X | 1 |
+| Göteborg, nämndens faktiska initiativ och ansvar i fördelningen mellan skolor | 1 | 2 |
 | Göteborg, nämndens faktiska mandat i uppföljningen | 2 | 1 |
-| Göteborg, nämndens faktiska initiativ i fördelningen mellan skolor | 1 | 2 |
+| Göteborg, förvaltningens faktiska kapacitet i fördelningen mellan skolor | 2 | 1 |
+| Göteborg, förvaltningens och rektors faktiska information i fördelningen inom skolan | 1 | 2 |
 | Göteborg, förvaltningens faktiska ansvar i fördelningen inom skolan | X | 1 |
-| Göteborg, rektors faktiska kapacitet i fördelningen inom skolan och mandat i uppföljningen | 1 | X |
+| Göteborg, rektors faktiska kapacitet i fördelningen inom skolan, och mandat, information och kapacitet i uppföljningen | 1 | X |
 | Göteborg, elevernas faktiska mandat | 0 | X |
 
-Med de preciserade reglerna får förvaltningen formell kod 1 för mandatet i uppföljningen i alla tre kommunerna. Skillnaden i form mellan Tibros delegering och Göteborgs instruktion försvinner, vilket var syftet.
+Förvaltningen får formell kod 1 för mandatet i uppföljningen i alla tre kommunerna. Skillnaden i form mellan Tibros delegering och Göteborgs instruktion försvinner, vilket var syftet.
 
-**Kodernas fördelning.** Av 37 faktiska koder är 14 tvåor, 21 ettor och 2 nollor. Tvåor och nollor utgör 43 procent.
+**Kodernas fördelning.** Av 36 faktiska koder är 16 tvåor, 18 ettor och 2 nollor. Tvåor och nollor utgör hälften.
 
-**Härledda mått.** Flaggorna är desamma: H4-flaggan i uppföljningen och de två flaggorna för anförtrott ansvar.
+**Flaggor.** H4-flaggan i uppföljningen (förvaltningens resurser 2, rektors 1) och flaggan för anförtrott ansvar i uppföljningen står kvar. Flaggan för anförtrott ansvar i fördelningen mellan skolor försvann, eftersom nämndens ansvar där nu har kod 2.
 
 | Beslutstyp | N2 | N3 | N4 | Auktoritetsdjup |
 |---|---|---|---|---|
 | B2 | 2 2 1 2 | 1 0 2 2 | 0 0 X X | N2 |
-| B3 | 0 X X X | 0 X X X | 2 1 1 X | Inte avgörbart |
+| B3 | 0 X 1 X | 0 X X X | 2 1 1 X | Inte avgörbart |
 | B5 | 2 1 1 X | 1 2 2 2 | 2 X 1 X | N3 |
 
-Fördelningen mellan skolor når djup på nämnden: mandat och initiativ ligger där. Men resurserna för analysen gör det inte, och de ligger hos förvaltningen, som också tar egna initiativ. En tidigare version av omkodningen visade att ingen nivå nådde djup. Den slutsatsen byggde på att nämndens initiativ var 1, och den höll inte vid dubbelkodningen. Det som står sig är bilden av en nämnd som beslutar och prioriterar, men på underlag som förvaltningen styr.
+**Känslighet.** Auktoritetsdjupet för uppföljningen vilar på förvaltningens faktiska mandat. Med ChatGPT:s kod 1 i stället för Claudes 2 har förvaltningen två av fyra, och då nås inget djup vid huvudtröskeln.
 
-Alla koder enligt utkastet finns i `mandatkedjan-huvudmannakedjor-t0-v05.csv`, och jämförelsen med ChatGPT i `mandatkedjan-huvudmannakedjor-t0-v05-dubbelkodning.csv`.
+**Vad som står sig.** Fördelningen mellan skolor ligger hos nämnden: den beslutar, prioriterar och följer upp med följder, men på underlag som förvaltningen tar fram och styr. Uppföljningen är förvaltningens. Den har mandat, information, resurser, kapacitet, initiativ och ansvar, medan nämndens ansvar och rektors resurser där är delvis. Rektors egen roll syns knappt i underlaget: rektor fördelar inom skolan med information om elevutvecklingen, men flera av rektors positioner är X.
+
+Alla koder enligt utkastet finns i `mandatkedjan-huvudmannakedjor-t0-v05.csv`, och jämförelsen mellan kodarna i `mandatkedjan-huvudmannakedjor-t0-v05-dubbelkodning.csv`.
 
 ---
 
 ## Nästa steg
 
-1. **En fjärde omgång** med de preciserade reglerna i utkastet till version 0.5, och därefter en prövning med en kodare som inte har kodat materialet tidigare.
+1. **En oberoende omgång** med samma paket och oförändrade regler, av en kodare som inte har kodat Göteborg enligt version 0.5. Därefter fryses version 0.5 eller prövas orsaken till oenigheten.
 2. **Faktiska underlag för Alingsås och Tibro**: verksamhetsberättelser 2025, nämndprotokoll från 2025–2026 och revisionsrapporter. Tibros protokoll från 2024 visar att delegationsbeslut redovisas vid varje sammanträde och att internkontrollen omfattar en årlig revidering av resursfördelningsmodellen; motsvarande protokoll inom T0 skulle ge faktiska koder för nämnden.
 3. **Ett oberoende belägg för Göteborg**: Skolinspektionens beslut efter huvudmannagranskningen 2025.
 

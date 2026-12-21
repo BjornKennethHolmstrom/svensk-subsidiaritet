@@ -427,18 +427,20 @@ Ett protokoll ska både ge liknande koder hos olika kodare och skilja mellan oli
 
 ### Prövning hittills
 
-Alla tre [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) har kodats om enligt utkastet, och Göteborgskedjan har dubbelkodats av samma andrakodare (ChatGPT) som i den andra omgången enligt version 0.4.
+Alla tre [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) har kodats om enligt utkastet, och Göteborgskedjan har dubbelkodats i två omgångar enligt det. Alfa avser Claude mot ChatGPT, samma andrakodare i alla tre omgångarna.
 
-| | Omgång 2 (v0.4) | Omgång 3 (utkast 0.5) |
-|---|---|---|
-| Faktiska koder, alfa med X som kategori | 0,43 | 0,66 |
-| Faktiska koder, alfa med X som saknat värde | 0,51 | 0,57 |
-| Formella koder, alfa med X som kategori | 0,69 | 0,53 |
-| Formella koder, alfa med X som saknat värde | 0,82 | 0,68 |
+| | Omgång 2 (v0.4) | Omgång 3 (utkast) | Omgång 4 (preciserat utkast) |
+|---|---|---|---|
+| Faktiska koder, X som kategori | 0,43 | 0,66 | 0,73 |
+| Faktiska koder, X som saknat värde | 0,51 | 0,57 | 0,74 |
+| Formella koder, X som kategori | 0,69 | 0,53 | 0,84 |
+| Formella koder, X som saknat värde | 0,82 | 0,68 | 0,96 |
 
-De faktiska koderna nådde nästan tröskeln. Per dimension ligger R, In, I och K över den, men M (0,49) och A (0,39) under. De formella koderna föll, nästan helt i M och In. Orsaken var en formulering i utkastet: exemplet "inom ramar som nämnden beslutat" lästes så att rektors lagstadgade beslut blev villkorade. Formuleringen är nu preciserad, och reglerna om nämndens resurser, skolchefens initiativ, timfördelningen, struktur och beslutstyp har lagts till ovan. Oenigheterna om M och A i det faktiska ledet gällde främst just struktur och beslutstyp.
+Efter preciseringen ligger både formella och faktiska koder över tröskeln. Per dimension ligger de faktiska koderna för mandat (0,57) och information (0,54) under den, men med tio positioner per dimension avgör en enda oenighet om måttet hamnar över eller under.
 
-Utkastet fryses inte än. Nästa steg är en fjärde omgång med de preciserade reglerna. Eftersom reglerna nu har justerats efter samma andrakodares svar finns en risk att samstämmigheten blir för god: reglerna anpassas till en kodare. Innan frysning bör reglerna därför också prövas av en kodare som inte har kodat materialet tidigare, eller på nytt material.
+Reglerna har justerats efter samma andrakodares svar, så samstämmigheten kan vara uppdriven. I den fjärde omgången kodade därför också Gemini paketet, som en oberoende kontroll. Geminis formella koder stämde väl med Claudes (0,70 med X som kategori, 0,91 med X som saknat värde). Men Gemini satte X på 59 av 60 faktiska positioner och citerade ingenting. Det är ingen oenighet om belägg, utan ett tecken på att kodaren inte arbetade med underlaget. Det kan också vara en bieffekt av regeln att X är det normala, som en svagare modell kan läsa som en uppmaning. Det faktiska ledet saknar därmed fortfarande en oberoende kontroll.
+
+Utkastet fryses inte än. Nästa steg är en oberoende omgång med samma paket och oförändrade regler, med en kodare som inte har kodat Göteborg enligt version 0.5. Når den tröskeln fryses version 0.5. Gör den det inte prövas först om det beror på kodaren eller på reglerna, innan något ändras.
 
 ### Noterat för senare
 
@@ -470,7 +472,7 @@ Om punkt 4 visar sig fungera kan *kunskapsberoende* bli ett eget härlett mått:
 
 ## Ändringslogg
 
-**Version 0.5 (utkast, december 2026).** Efter huvudmannakedjorna, deras tre dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning. Efter den tredje dubbelkodningen: preciserad gräns för villkorad beslutanderätt, nämndens formella resurser, skolchefens formella initiativ, timfördelningen som B4, och regler om struktur och beslutstyp.
+**Version 0.5 (utkast, december 2026).** Efter huvudmannakedjorna, deras fyra dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning. Efter den tredje och fjärde dubbelkodningen: preciserad gräns för villkorad beslutanderätt, nämndens formella resurser, skolchefens formella initiativ, timfördelningen som B4, och regler om struktur och beslutstyp.
 
 **Version 0.4 (fryst 20 december 2026).** Reviderad efter den första tillämpningen och dess dubbelkodning, och efter extern granskning:
 - Gräns för kod 2 i typkedjor, knuten till andelen huvudmän; spridning obligatoriskt när källan anger en andel.
