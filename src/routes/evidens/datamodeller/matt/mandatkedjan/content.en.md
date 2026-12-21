@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.5, frozen 21 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 was used when the first application was recoded and in the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 builds on the provider chains, five double-codings and external review. The codebook below is written for version 0.4; the section *Version 0.5: changes from version 0.4* takes precedence where they differ. A draft of version 0.6 is further down. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
+**Status: version 0.5, frozen 21 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 was used when the first application was recoded and in the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 builds on the provider chains, five double-codings and external review. The codebook below is written for version 0.4; the section *Version 0.5: changes from version 0.4* takes precedence where they differ. Version 0.6 is frozen for testing and described further down. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
 
 ---
 
@@ -449,7 +449,7 @@ Version 0.5 is therefore frozen as tested, without new changes. The ambiguities 
 
 ### Candidates for version 0.6
 
-After external review, the candidates have become the version 0.6 draft below.
+After external review, the candidates have become version 0.6 below.
 
 ### Noted for later
 
@@ -457,9 +457,9 @@ If point 4 works, *knowledge dependence* could become a derived measure of its o
 
 ---
 
-## Version 0.6, draft
+## Version 0.6
 
-**Status: draft, not frozen.** Version 0.5 applies until version 0.6 has been tested and frozen. The draft builds on the independent check of version 0.5 and on an external review. It separates three tasks that have so far been mixed up in the coding: finding evidence, judging evidence, and measuring institutional conditions. The dimensions and the code scale are unchanged.
+**Status: frozen for testing 21 December 2026.** Version 0.5 applies until version 0.6 has been tested and finally frozen. The draft builds on the independent check of version 0.5 and on an external review. It separates three tasks that have so far been mixed up in the coding: finding evidence, judging evidence, and measuring institutional conditions. The dimensions and the code scale are unchanged.
 
 ### 1. Two-step coding
 
@@ -548,6 +548,30 @@ The Gothenburg material has been used in five rounds and has become development 
 
 **Decided in advance.** Version 0.6 is frozen if coding from the shared register reaches alpha 0.67 with X as category for both formal and actual codes, with at least two second coders. If coding from the register reaches the threshold but the whole procedure does not, the problem lies in the search, and the extraction instruction is improved. If coding from the register does not reach the threshold either, the problem lies in the rules. The code distribution is reported under point 6 of version 0.5.
 
+### Progress of the test
+
+**0.6-A, frozen for testing.** The seven points have been written into the coding package as rules. The delegation ban applies only to mandate (F3). Zero requires evidence (F8). Accountability is judged on its own (F9). Formal resources require control (F10). The follow-up rule is rewritten (A4c), and X is given with a reason (A8). For Tibro a rule on document versions is added. The delegation order in force in 2025 is missing, so items in the 2026 version give a formal code with confidence at most Medium, unless they also appear in the 2024 decision.
+
+**0.6-B, extraction.** Four extractors independently searched the same material for evidence: six documents on Tibro's compulsory schools, 70 pages in all. Claude's register was frozen with a checksum before the others were read.
+
+| | Claude | ChatGPT | DeepSeek | Gemini |
+|---|---|---|---|---|
+| Rows | 91 | 527 | 140 | 67 |
+| Quotes that were not verbatim | 0 | 0 | 3 | 12 |
+| Passages | 89 | 476 | 133 | 66 |
+| Of passages found by at least two others | 62 of 140 | 77 of 79 | 73 of 96 | 48 of 150 |
+
+DeepSeek read only 83 per cent of the second part and missed the delegation order and the 2024 minutes. Its share is therefore counted only on the documents it read. No quote had to be struck. All that were not verbatim could be traced to the right passage: Gemini had joined table cells or a list item to its introduction, and DeepSeek had reworded three sentences.
+
+Two observations:
+
+- **The search varies more than expected.** The extractors found between 66 and 476 passages. Two in three passages (330 of 494) were found by only one of them, almost always ChatGPT. These were mainly budget lines, indicator tables and single items in lists. Overlap between two extractors was low (Jaccard 0.13–0.36). Claude's extraction was narrow. It included what directly answered the six search questions, but missed descriptions of the organisation and repeated standard text in the minutes. The rule to include rather than leave out was thus applied very differently.
+- **The coverage measure is coarse.** A passage is a continuous excerpt. A table row and the line below it can therefore count as two passages, and the figures are approximate.
+
+**0.6-C, shared register.** The rows were merged into 494 passages. Conflicting readings are kept: 48 passages have two or more evidence types, 36 have several decision types and 51 are linked to several levels. 23 have been marked by someone as of uncertain relevance. The register is in the file `mandatkedjan-v06-register-tibro-2025.csv`, with who found each passage.
+
+**0.6-D, coding from the register, under way.** Coders receive the register without information on who found what, and without the extractors' descriptions of the actions. Claude's coding was frozen with a checksum before the package was sent out. Of the actual codes, 30 of 60 are X: 14 where evidence is missing (X1) and 16 where evidence exists but is not enough (X2). That is exactly at the limit for when the documentary material is not enough. The comparison will be reported when the second codings are in.
+
 ### Noted for later
 
 Knowledge dependence as a measure of its own waits until resources, information and capacity have become more stable.
@@ -578,7 +602,7 @@ Knowledge dependence as a measure of its own waits until resources, information 
 
 ## Changelog
 
-**Version 0.6 (draft, December 2026).** After the independent check of version 0.5 and external review: two-step coding with a shared evidence register, X with a reason instead of the rule that X is normal, formal accountability judged on its own, a distinction between follow-up of a decision and decisions on follow-up, formal resources require control, a formal zero requires evidence, and authority depth with evidenced and possible bounds.
+**Version 0.6 (frozen for testing 21 December 2026).** After the independent check of version 0.5 and external review: two-step coding with a shared evidence register, X with a reason instead of the rule that X is normal, formal accountability judged on its own, a distinction between follow-up of a decision and decisions on follow-up, formal resources require control, a formal zero requires evidence, and authority depth with evidenced and possible bounds.
 
 **Version 0.5 (frozen 21 December 2026).** After the provider chains, their double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution. After the third and fourth double-codings: a refined boundary for conditional decision-making power, the committee's formal resources, the head of schools' formal initiative, teaching time as B4, and rules on structure and decision type.
 

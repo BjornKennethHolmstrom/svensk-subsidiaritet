@@ -306,7 +306,7 @@ Alla koder enligt version 0.5 finns i `mandatkedjan-huvudmannakedjor-t0-v05.csv`
 
 ## Nästa steg
 
-1. **Prövning av version 0.6 på nytt material.** Göteborgsmaterialet har använts i fem omgångar och har blivit utvecklingsmaterial för protokollet. Nästa prövning görs på Tibro, kalenderåret 2025, med kodning i två steg enligt [utkastet till version 0.6](/evidens/datamodeller/matt/mandatkedjan/). Tibros faktiska koder har aldrig satts.
+1. **Prövning av version 0.6 på nytt material.** Göteborgsmaterialet har använts i fem omgångar och har blivit utvecklingsmaterial för protokollet. Nästa prövning görs på Tibro, kalenderåret 2025, med kodning i två steg enligt [version 0.6](/evidens/datamodeller/matt/mandatkedjan/). Extraktionen och det gemensamma registret är klara, och kodningen från registret pågår.
 2. **Faktiska underlag för Alingsås**: verksamhetsberättelse eller årsredovisning 2025, nämndprotokoll och revisionsrapporter.
 3. **Ett oberoende belägg för Göteborg**: Skolinspektionens beslut efter huvudmannagranskningen 2025.
 

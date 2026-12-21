@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.5, fryst 21 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 användes när den första tillämpningen kodades om och i [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 bygger på huvudmannakedjorna, fem dubbelkodningar och extern granskning. Kodboken nedan är skriven för version 0.4; avsnittet *Version 0.5: ändringar mot version 0.4* gäller före den där de skiljer sig. Ett utkast till version 0.6 finns längre ned. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
+**Status: version 0.5, fryst 21 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 användes när den första tillämpningen kodades om och i [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 bygger på huvudmannakedjorna, fem dubbelkodningar och extern granskning. Kodboken nedan är skriven för version 0.4; avsnittet *Version 0.5: ändringar mot version 0.4* gäller före den där de skiljer sig. Version 0.6 är fryst för prövning och beskrivs längre ned. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
 
 ---
 
@@ -449,7 +449,7 @@ Version 0.5 frysts därför som den prövades, utan nya ändringar. Oklarheterna
 
 ### Kandidater till version 0.6
 
-Kandidaterna har efter extern granskning blivit utkastet till version 0.6 nedan.
+Kandidaterna har efter extern granskning blivit version 0.6 nedan.
 
 ### Noterat för senare
 
@@ -457,9 +457,9 @@ Om punkt 4 visar sig fungera kan *kunskapsberoende* bli ett eget härlett mått:
 
 ---
 
-## Version 0.6, utkast
+## Version 0.6
 
-**Status: utkast, inte fryst.** Version 0.5 gäller tills version 0.6 har prövats och frysts. Utkastet bygger på den oberoende kontrollen av version 0.5 och på en extern granskning. Det skiljer tre uppgifter som hittills har blandats ihop i kodningen: att hitta belägg, att bedöma belägg och att mäta institutionella förhållanden. Dimensionerna och kodskalan är oförändrade.
+**Status: fryst för prövning 21 december 2026.** Version 0.5 gäller tills version 0.6 har prövats och frysts slutligt. Utkastet bygger på den oberoende kontrollen av version 0.5 och på en extern granskning. Det skiljer tre uppgifter som hittills har blandats ihop i kodningen: att hitta belägg, att bedöma belägg och att mäta institutionella förhållanden. Dimensionerna och kodskalan är oförändrade.
 
 ### 1. Kodning i två steg
 
@@ -548,6 +548,30 @@ Göteborgsmaterialet har använts i fem omgångar och har blivit utvecklingsmate
 
 **Bestämt i förväg.** Version 0.6 fryses om kodningen från det gemensamma registret når alfa 0,67 med X som kategori för både formella och faktiska koder, med minst två andrakodare. Når kodningen från registret tröskeln men inte hela arbetsgången, ligger problemet i sökandet, och extraktionsinstruktionen förbättras. Når inte heller kodningen från registret tröskeln, ligger problemet i reglerna. Kodernas fördelning redovisas enligt punkt 6 i version 0.5.
 
+### Prövningens gång
+
+**0.6-A, frysning för prövning.** De sju punkterna har skrivits in som regler i kodningspaketet. Delegeringsförbudet gäller bara mandat (F3). Noll kräver belägg (F8). Ansvar bedöms för sig (F9). Formella resurser kräver förfogande (F10). Regeln om uppföljning är omskriven (A4c), och X anges med orsak (A8). För Tibro tillkommer en regel om dokumentversioner. Delegationsordningen som gällde 2025 saknas, så punkter i 2026 års version ger formell kod med säkerhet högst Medel, om de inte också finns i beslutet från 2024.
+
+**0.6-B, extraktion.** Fyra extraherare letade självständigt efter belägg i samma underlag: sex dokument om Tibros grundskola, med 70 sidor. Claudes register frystes med kontrollsumma innan de andras lästes.
+
+| | Claude | ChatGPT | DeepSeek | Gemini |
+|---|---|---|---|---|
+| Rader | 91 | 527 | 140 | 67 |
+| Citat som inte var ordagranna | 0 | 0 | 3 | 12 |
+| Textställen | 89 | 476 | 133 | 66 |
+| Av textställen som minst två andra hittade | 62 av 140 | 77 av 79 | 73 av 96 | 48 av 150 |
+
+DeepSeek läste bara 83 procent av den andra delen och missade delegationsordningen och protokollet från 2024. Dess andel räknas därför bara på de dokument den läste. Inget citat behövde strykas. Alla som inte var ordagranna gick att återföra till rätt textställe: Gemini hade fogat ihop tabellceller eller en uppräkning med sin inledning, och DeepSeek hade formulerat om tre meningar.
+
+Två iakttagelser:
+
+- **Sökandet varierar mer än väntat.** Extraherarna hittade mellan 66 och 476 textställen. Två av tre textställen (330 av 494) hittades av bara en av dem, nästan alltid ChatGPT. Det gällde främst budgetrader, indikatortabeller och enskilda punkter i uppräkningar. Överlappet mellan två extraherare var lågt (Jaccard 0,13–0,36). Claudes extraktion var smal. Den tog med det som direkt svarade på de sex sökfrågorna, men missade beskrivningar av organisationen och upprepade standardtexter i protokollen. Regeln att hellre ta med än utelämna tillämpades alltså mycket olika.
+- **Måttet på täckning är grovt.** Ett textställe är ett sammanhängande utdrag. En tabellrad och raden under den kan därför räknas som två textställen, och siffrorna är ungefärliga.
+
+**0.6-C, gemensamt register.** Raderna fördes samman till 494 textställen. Motstridiga uppfattningar finns kvar: 48 textställen har två eller fler beläggstyper, 36 har flera beslutstyper och 51 knyts till flera nivåer. 23 har någon markerat som osäkra i relevans. Registret finns i filen `mandatkedjan-v06-register-tibro-2025.csv`, med uppgift om vem som hittade varje textställe.
+
+**0.6-D, kodning från registret, pågår.** Kodarna får registret utan uppgift om vem som hittade vad, och utan extraherarnas beskrivningar av handlingarna. Claudes kodning frystes med kontrollsumma innan paketet skickades ut. Av de faktiska koderna är 30 av 60 X: 14 där belägg saknas (X1) och 16 där belägg finns men inte räcker (X2). Det ligger precis på gränsen för när dokumentunderlaget inte räcker. Jämförelsen redovisas när andrakodningarna har kommit in.
+
 ### Noterat för senare
 
 Kunskapsberoende som eget mått väntar tills resurser, information och kapacitet har blivit stabilare.
@@ -578,7 +602,7 @@ Kunskapsberoende som eget mått väntar tills resurser, information och kapacite
 
 ## Ändringslogg
 
-**Version 0.6 (utkast, december 2026).** Efter den oberoende kontrollen av version 0.5 och extern granskning: kodning i två steg med gemensamt beläggsregister, X med orsak i stället för regeln att X är det normala, formellt ansvar bedömt för sig, åtskillnad mellan uppföljning av ett beslut och beslut om uppföljning, formella resurser kräver förfogande, formell nolla kräver belägg, och auktoritetsdjup med belagd och möjlig gräns.
+**Version 0.6 (fryst för prövning 21 december 2026).** Efter den oberoende kontrollen av version 0.5 och extern granskning: kodning i två steg med gemensamt beläggsregister, X med orsak i stället för regeln att X är det normala, formellt ansvar bedömt för sig, åtskillnad mellan uppföljning av ett beslut och beslut om uppföljning, formella resurser kräver förfogande, formell nolla kräver belägg, och auktoritetsdjup med belagd och möjlig gräns.
 
 **Version 0.5 (fryst 21 december 2026).** Efter huvudmannakedjorna, deras dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning. Efter den tredje och fjärde dubbelkodningen: preciserad gräns för villkorad beslutanderätt, nämndens formella resurser, skolchefens formella initiativ, timfördelningen som B4, och regler om struktur och beslutstyp.
 
