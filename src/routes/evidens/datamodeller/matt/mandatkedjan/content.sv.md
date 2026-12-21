@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.4, fryst 20 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), där samstämmigheten mellan kodare blev för låg. Version 0.4 bygger på de erfarenheterna och på extern granskning. Den första tillämpningen har kodats om och dubbelkodats enligt version 0.4, med samstämmighet över tröskeln för formella koder och vid tröskeln för faktiska. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde. Ett utkast till version 0.5 finns längre ned på sidan; det gäller inte förrän det har prövats och frysts.
+**Status: version 0.5, fryst 21 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 användes när den första tillämpningen kodades om och i [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 bygger på huvudmannakedjorna, fem dubbelkodningar och extern granskning. Kodboken nedan är skriven för version 0.4; avsnittet *Version 0.5: ändringar mot version 0.4* gäller före den där de skiljer sig. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
 
 ---
 
@@ -348,9 +348,9 @@ Granskningarna ger först en typkedja. Skolinspektionen fattar också beslut per
 
 ---
 
-## Version 0.5, utkast
+## Version 0.5: ändringar mot version 0.4
 
-**Status: utkast, inte fryst.** Ändringarna bygger på [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/), deras två dubbelkodningar och en extern granskning. De gäller inte förrän de har prövats och frysts, och till dess gäller version 0.4. Revisionen hålls avgränsad. Dimensionerna, kodskalan, huvudtröskeln för auktoritetsdjup och flaggornas explorativa status är oförändrade.
+**Status: fryst 21 december 2026.** Ändringarna bygger på [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/), deras dubbelkodningar och en extern granskning. Revisionen hölls avgränsad. Dimensionerna, kodskalan, huvudtröskeln för auktoritetsdjup och flaggornas explorativa status är oförändrade.
 
 ### 1. Formellt mandat efter handlingsutrymme, inte efter dokumentets form
 
@@ -419,28 +419,40 @@ Formella och faktiska koder får paras ihop i härledda mått (gap, flaggor, auk
 
 Ett protokoll ska både ge liknande koder hos olika kodare och skilja mellan olika institutionella förhållanden. Varje revision redovisar därför, utöver alfa per dimension, hur de faktiska koderna fördelar sig på 0, 1, 2 och X. En revision som höjer samstämmigheten genom att tvåor och nollor försvinner har inte lyckats. Är andelen faktiska tvåor och nollor tillsammans under en tiondel av de kodade positionerna ska det redovisas och prövas om skalan fortfarande skiljer mellan nivåer.
 
-### Prövning före frysning
+### Planerad prövning
 
 1. Göteborgskedjan kodas om enligt version 0.5 och dubbelkodas. Samma andrakodare som i den andra omgången (ChatGPT) används, så att effekten av reglerna kan skiljas från effekten av att byta kodare. Det gick inte mellan de två första omgångarna.
 2. Reglerna prövas på material som inte kodats tidigare, till exempel faktiska underlag för Alingsås eller Tibro.
 3. Samstämmighet per dimension och kodernas fördelning redovisas.
 
-### Prövning hittills
+### Prövning och frysning
 
-Alla tre [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) har kodats om enligt utkastet, och Göteborgskedjan har dubbelkodats i två omgångar enligt det. Alfa avser Claude mot ChatGPT, samma andrakodare i alla tre omgångarna.
+Alla tre huvudmannakedjorna kodades om enligt utkastet, och Göteborgskedjan dubbelkodades i tre omgångar enligt det.
 
-| | Omgång 2 (v0.4) | Omgång 3 (utkast) | Omgång 4 (preciserat utkast) |
+| | Omgång 3, ChatGPT (utkast) | Omgång 4, ChatGPT (preciserat utkast) | Omgång 5, DeepSeek (oberoende, samma regler) |
 |---|---|---|---|
-| Faktiska koder, X som kategori | 0,43 | 0,66 | 0,73 |
-| Faktiska koder, X som saknat värde | 0,51 | 0,57 | 0,74 |
-| Formella koder, X som kategori | 0,69 | 0,53 | 0,84 |
-| Formella koder, X som saknat värde | 0,82 | 0,68 | 0,96 |
+| Formella koder, X som kategori | 0,53 | 0,84 | 0,71 |
+| Formella koder, X som saknat värde | 0,68 | 0,96 | 0,87 |
+| Faktiska koder, X som kategori | 0,66 | 0,73 | 0,21 |
+| Faktiska koder, X som saknat värde | 0,57 | 0,74 | 0,51 |
 
-Efter preciseringen ligger både formella och faktiska koder över tröskeln. Per dimension ligger de faktiska koderna för mandat (0,57) och information (0,54) under den, men med tio positioner per dimension avgör en enda oenighet om måttet hamnar över eller under.
+Mellan omgång 4 och 5 ändrades inga regler. Omgång 5 var den oberoende kontrollen som bestämdes i förväg: når den tröskeln fryses versionen, annars prövas först om oenigheten beror på kodaren eller på reglerna. (I omgång 4 kodade också Gemini, men satte X på 59 av 60 faktiska positioner och kunde inte användas för det faktiska ledet.)
 
-Reglerna har justerats efter samma andrakodares svar, så samstämmigheten kan vara uppdriven. I den fjärde omgången kodade därför också Gemini paketet, som en oberoende kontroll. Geminis formella koder stämde väl med Claudes (0,70 med X som kategori, 0,91 med X som saknat värde). Men Gemini satte X på 59 av 60 faktiska positioner och citerade ingenting. Det är ingen oenighet om belägg, utan ett tecken på att kodaren inte arbetade med underlaget. Det kan också vara en bieffekt av regeln att X är det normala, som en svagare modell kan läsa som en uppmaning. Det faktiska ledet saknar därmed fortfarande en oberoende kontroll.
+**Formella koder** klarade den oberoende kontrollen. Tre kodare tillsammans ger alfa 0,75 med X som kategori.
 
-Utkastet fryses inte än. Nästa steg är en oberoende omgång med samma paket och oförändrade regler, med en kodare som inte har kodat Göteborg enligt version 0.5. Når den tröskeln fryses version 0.5. Gör den det inte prövas först om det beror på kodaren eller på reglerna, innan något ändras.
+**Faktiska koder** gjorde det inte. Prövningen av orsaken:
+
+- *Det mesta beror på kodaren.* På 14 positioner satte DeepSeek X där Claude och ChatGPT oberoende av varandra satt samma kod med citat. På 10 positioner satte DeepSeek en kod där båda de andra satt X, och nio av dem strider mot utkastets regler: en bygger på ett beslut från 2023 (regel om period), tre på en struktur som förvaltningen inför (struktur är inte beslut), och fem på valet till ungdomsfullmäktige, som inte gäller uppföljningen av skolan (beslutstyp före dimension). Där båda satte en kod var de eniga i 14 av 21 fall.
+- *Två oklarheter i reglerna.* DeepSeek visade två oklarheter. Den första gäller hur regeln om kommunallagens delegeringsförbud (formellt ansvar för förvaltningen 0) och regeln om ansvar ovanför den beslutande nivån (1) förhåller sig till varandra. Den andra gäller var ekonomisk uppföljning hör hemma: i ansvarsdimensionen för den beslutstyp som följs upp, eller i beslutstypen uppföljning. Utkastets exempel "krav på en åtgärdsplan" stöder DeepSeeks läsning.
+
+Version 0.5 frysts därför som den prövades, utan nya ändringar. Oklarheterna förs till version 0.6. Det betyder att version 0.5 är prövad för formella koder. För faktiska koder är den prövad mellan två kodare men inte bekräftad av en tredje, och faktiska koder enligt version 0.5 ska läsas som en profil.
+
+### Kandidater till version 0.6
+
+1. **Ansvar för förvaltningen.** Gör uttryckligt hur delegeringsförbudet och regeln om ansvar ovanför den beslutande nivån förhåller sig till varandra.
+2. **Ansvar och uppföljning.** Ansvarsdimensionen och beslutstypen uppföljning överlappar. Bestäm om uppföljning av en viss beslutstyp kodas som ansvar i den beslutstypen eller som uppföljning, och skriv om exemplet med åtgärdsplanen.
+3. **Kodning i två steg.** Oenigheten gäller mest *om* ett belägg hittas, mindre *hur* det bedöms. Låt därför kodarna först ta fram alla belägg per nivå och beslutstyp, jämför och slå ihop listorna, och koda sedan från den gemensamma listan. Då prövas reglerna för sig och sökandet för sig.
+4. **Regeln att X är det normala** kan få svagare kodare att avstå helt. Formulera den så att den skyddar mot gissningar utan att uppmana till att avstå.
 
 ### Noterat för senare
 
@@ -472,7 +484,7 @@ Om punkt 4 visar sig fungera kan *kunskapsberoende* bli ett eget härlett mått:
 
 ## Ändringslogg
 
-**Version 0.5 (utkast, december 2026).** Efter huvudmannakedjorna, deras fyra dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning. Efter den tredje och fjärde dubbelkodningen: preciserad gräns för villkorad beslutanderätt, nämndens formella resurser, skolchefens formella initiativ, timfördelningen som B4, och regler om struktur och beslutstyp.
+**Version 0.5 (fryst 21 december 2026).** Efter huvudmannakedjorna, deras dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning. Efter den tredje och fjärde dubbelkodningen: preciserad gräns för villkorad beslutanderätt, nämndens formella resurser, skolchefens formella initiativ, timfördelningen som B4, och regler om struktur och beslutstyp.
 
 **Version 0.4 (fryst 20 december 2026).** Reviderad efter den första tillämpningen och dess dubbelkodning, och efter extern granskning:
 - Gräns för kod 2 i typkedjor, knuten till andelen huvudmän; spridning obligatoriskt när källan anger en andel.

@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.4, frozen 20 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/), where agreement between coders was too low. Version 0.4 builds on that experience and on external review. The first application has been recoded and double-coded under version 0.4, with agreement above the threshold for formal codes and at the threshold for actual codes. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed. A draft of version 0.5 is further down the page; it does not apply until tested and frozen.
+**Status: version 0.5, frozen 21 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 was used when the first application was recoded and in the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 builds on the provider chains, five double-codings and external review. The codebook below is written for version 0.4; the section *Version 0.5: changes from version 0.4* takes precedence where they differ. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
 
 ---
 
@@ -348,9 +348,9 @@ The reviews first yield a type chain. The Schools Inspectorate also issues decis
 
 ---
 
-## Version 0.5, draft
+## Version 0.5: changes from version 0.4
 
-**Status: draft, not frozen.** The changes build on the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/), their two double-codings and an external review. They do not apply until tested and frozen; until then version 0.4 applies. The revision is kept limited. The dimensions, the code scale, the main threshold for authority depth and the exploratory status of the flags are unchanged.
+**Status: frozen 21 December 2026.** The changes build on the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/), their double-codings and an external review. The revision was kept limited. The dimensions, the code scale, the main threshold for authority depth and the exploratory status of the flags are unchanged.
 
 ### 1. Formal mandate by room for action, not by document form
 
@@ -419,28 +419,40 @@ Formal and actual codes may be paired in derived measures (gaps, flags, authorit
 
 A protocol must both give similar codes across coders and distinguish between different institutional conditions. Each revision therefore reports, in addition to alpha per dimension, how actual codes are distributed over 0, 1, 2 and X. A revision that raises agreement by making 2s and 0s disappear has not succeeded. If actual 2s and 0s together make up less than a tenth of the coded positions, this is reported and it is tested whether the scale still distinguishes between levels.
 
-### Testing before freezing
+### Planned testing
 
 1. The Gothenburg chain is recoded under version 0.5 and double-coded. The same second coder as in the second round (ChatGPT) is used, so that the effect of the rules can be separated from the effect of changing coder. That was not possible between the first two rounds.
 2. The rules are tested on material not coded before, for example actual evidence for Alingsås or Tibro.
 3. Agreement per dimension and the distribution of codes are reported.
 
-### Testing so far
+### Testing and freezing
 
-All three [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) have been recoded under the draft, and the Gothenburg chain has been double-coded in two rounds under it. Alpha refers to Claude against ChatGPT, the same second coder in all three rounds.
+All three provider chains were recoded under the draft, and the Gothenburg chain was double-coded in three rounds under it.
 
-| | Round 2 (v0.4) | Round 3 (draft) | Round 4 (refined draft) |
+| | Round 3, ChatGPT (draft) | Round 4, ChatGPT (refined draft) | Round 5, DeepSeek (independent, same rules) |
 |---|---|---|---|
-| Actual codes, X as category | 0.43 | 0.66 | 0.73 |
-| Actual codes, X as missing | 0.51 | 0.57 | 0.74 |
-| Formal codes, X as category | 0.69 | 0.53 | 0.84 |
-| Formal codes, X as missing | 0.82 | 0.68 | 0.96 |
+| Formal codes, X as category | 0.53 | 0.84 | 0.71 |
+| Formal codes, X as missing | 0.68 | 0.96 | 0.87 |
+| Actual codes, X as category | 0.66 | 0.73 | 0.21 |
+| Actual codes, X as missing | 0.57 | 0.74 | 0.51 |
 
-After the refinement, both formal and actual codes are above the threshold. Per dimension, actual codes for mandate (0.57) and information (0.54) are below it, but with ten positions per dimension a single disagreement decides whether the measure lands above or below.
+No rules were changed between rounds 4 and 5. Round 5 was the independent check decided in advance: if it reaches the threshold the version is frozen; otherwise it is first examined whether the disagreement stems from the coder or the rules. (Gemini also coded in round 4, but set X on 59 of 60 actual positions and could not be used for the actual side.)
 
-The rules have been adjusted after the same second coder's answers, so agreement may be inflated. In the fourth round Gemini therefore also coded the package, as an independent check. Gemini's formal codes matched Claude's well (0.70 with X as category, 0.91 with X as missing). But Gemini set X on 59 of 60 actual positions and quoted nothing. That is not disagreement about evidence but a sign that the coder did not work with the material. It may also be a side effect of the rule that X is normal, which a weaker model can read as an instruction. The actual side therefore still lacks an independent check.
+**Formal codes** passed the independent check. Three coders together give alpha 0.75 with X as category.
 
-The draft is not frozen yet. The next step is an independent round with the same package and unchanged rules, by a coder who has not coded Gothenburg under version 0.5. If it reaches the threshold, version 0.5 is frozen. If it does not, it is first examined whether the cause is the coder or the rules, before anything is changed.
+**Actual codes** did not. Examining the cause:
+
+- *Most of it stems from the coder.* On 14 positions DeepSeek set X where Claude and ChatGPT had independently set the same code with quotes. On 10 positions DeepSeek set a code where both others set X, and nine of them conflict with the draft's rules: one rests on a decision from 2023 (period rule), three on a structure the administration is introducing (structure is not decision), and five on the youth council election, which does not concern follow-up of schools (decision type before dimension). Where both set a code they agreed in 14 of 21 cases.
+- *Two ambiguities in the rules.* DeepSeek exposed two ambiguities. The first concerns how the rule on the Local Government Act's prohibition on delegation (formal accountability for the administration 0) and the rule on accountability above the deciding level (1) relate. The second concerns where financial follow-up belongs: in the accountability dimension of the decision type followed up, or in the decision type follow-up. The draft's example "a requirement for an action plan" supports DeepSeek's reading.
+
+Version 0.5 is therefore frozen as tested, without new changes. The ambiguities are carried to version 0.6. This means version 0.5 is tested for formal codes. For actual codes it is tested between two coders but not confirmed by a third, and actual codes under version 0.5 should be read as a profile.
+
+### Candidates for version 0.6
+
+1. **Accountability for the administration.** Make explicit how the prohibition on delegation and the rule on accountability above the deciding level relate.
+2. **Accountability and follow-up.** The accountability dimension and the decision type follow-up overlap. Decide whether follow-up of a given decision type is coded as accountability in that decision type or as follow-up, and rewrite the action-plan example.
+3. **Two-step coding.** The disagreement is mostly about *whether* evidence is found, less about *how* it is judged. Let coders first extract all evidence per level and decision type, compare and merge the lists, and then code from the shared list. That tests the rules and the search separately.
+4. **The rule that X is normal** can make weaker coders abstain altogether. Word it so that it guards against guessing without inviting abstention.
 
 ### Noted for later
 
@@ -472,7 +484,7 @@ If point 4 works, *knowledge dependence* could become a derived measure of its o
 
 ## Changelog
 
-**Version 0.5 (draft, December 2026).** After the provider chains, their four double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution. After the third and fourth double-codings: a refined boundary for conditional decision-making power, the committee's formal resources, the head of schools' formal initiative, teaching time as B4, and rules on structure and decision type.
+**Version 0.5 (frozen 21 December 2026).** After the provider chains, their double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution. After the third and fourth double-codings: a refined boundary for conditional decision-making power, the committee's formal resources, the head of schools' formal initiative, teaching time as B4, and rules on structure and decision type.
 
 **Version 0.4 (frozen 20 December 2026).** Revised after the first application and its double-coding, and after external review:
 - A line for code 2 in type chains, tied to the share of providers; spread mandatory when the source states a share.
