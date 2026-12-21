@@ -109,7 +109,7 @@ Mandate gets 0: decisions on follow-up are taken by committee and administration
 | B3 | 1 X X X | 0 X X X | 2 1 1 X | Not determinable |
 | B5 | 2 2 2 X | 1 2 2 2 | 2 1 1 X | N3 |
 
-With the threshold two of four, B2 becomes N3 and B5 stays N3. With four of four, no depth is reached.
+With the threshold two of four, the depth is evidenced at N3 for both B2 and B5, but N4 could reach the threshold depending on the unknown values. With four of four, no depth is reached.
 
 **Coherence across dimensions.** The administration in follow-up is the only position where all six dimensions have actual code 2. The principal's positions have no actual 2 in any decision type.
 
@@ -215,7 +215,7 @@ Formal codes fell from 0.69 to 0.53. The fall lies almost entirely in mandate an
 **Adjudication.** Nine formal and five actual codes were changed after ChatGPT:
 
 - *The administration's mandate in allocation between schools* returned to 1. In the recoding, Claude had called item 10.1.3 implementation, but the delegation order itself classifies it as a delegated decision.
-- *The principal's formal mandate in allocation between schools* was lowered to 0. That the budget responsibility for the school area covers reallocation between school units is not stated, and the second coders gave 0 in all three rounds.
+- *The principal's formal mandate in allocation between schools* was lowered to 0. The ground is the governing documents: the budget states that the amounts are decided by the committee and allocated per unit, and the Education Act gives allocation to the provider. Whether the principal may reallocate between school units within the school area is not stated; that sub-question is open. (A first version of this text also cited agreement among the second coders. That is no reason for 0: agreement does not replace evidence.)
 - *The committee's formal mandate in allocation within schools* was lowered to 0. Teaching time between year groups is organisation of teaching (B4), not allocation within a unit.
 - *The committee's formal resources in allocation within schools* got 2 in all three municipalities, under the rule that the committee is responsible for the administration. *The administration's formal resources in follow-up* got 1, since the budget sets aside funds for administration-led interventions.
 - *The committee's initiative in allocation between schools* was raised to 2. The budget states the committee's own prioritisation of per-pupil funding, and the budget's priorities count as direct traces (D3a).
@@ -256,7 +256,7 @@ With unchanged rules, DeepSeek coded the same package as an independent check. D
 | Claude–DeepSeek, formal | 47 of 60 | 0.71 | 0.87 |
 | Claude–DeepSeek, actual | 28 of 60 | 0.21 | 0.51 |
 
-The formal codes passed the check, the actual codes did not. The disagreement is mostly about whether evidence is found. On 14 positions DeepSeek set X where Claude and ChatGPT had independently set the same code with quotes, for example the administration's research and development unit. On 10 positions DeepSeek set a code where both others set X, and nine of them conflict with the rules, among them codes for pupil influence resting on the youth council election. Where both set a code they agreed in 14 of 21 cases. The protocol page reports the examination and the two ambiguities in the rules that DeepSeek exposed.
+The formal codes passed the check, the actual codes did not. The disagreement is mostly about whether evidence is used. When DeepSeek set X, it may have missed the evidence or judged it insufficient; version 0.5 cannot tell the two apart. On 14 positions DeepSeek set X where Claude and ChatGPT had independently set the same code with quotes, for example the administration's research and development unit. On 10 positions DeepSeek set a code where both others set X, and nine of them conflict with the rules, among them codes for pupil influence resting on the youth council election. Where both set a code they agreed in 14 of 21 cases. The protocol page reports the examination and the two ambiguities in the rules that DeepSeek exposed.
 
 **Adjudication.** One code was changed: *the administration's actual mandate in follow-up* was lowered from 2 to 1. This was the code ChatGPT had twice given 1 and DeepSeek now X. The material shows one documented decision by the administration in the period, the new HEIS instruction, but not who decided the common structure or which measures were decided for individual schools. That is enough for 1, not for 2.
 
@@ -288,13 +288,15 @@ The administration gets formal code 1 for its mandate in follow-up in all three 
 
 **Flags.** The H4 flag in follow-up (administration's resources 2, principal's 1) and the flag for entrusted responsibility in follow-up remain. The flag for entrusted responsibility in allocation between schools disappeared, since the committee's accountability there now has code 2.
 
-| Decision type | N2 | N3 | N4 | Authority depth |
-|---|---|---|---|---|
-| B2 | 2 2 1 2 | 1 0 2 2 | 0 0 X X | N2 |
-| B3 | 0 X 1 X | 0 X X X | 2 1 1 X | Not determinable |
-| B5 | 2 1 1 X | 1 1 2 2 | 2 X 1 X | Not determinable |
+| Decision type | N2 | N3 | N4 | Evidenced depth | Possible depth |
+|---|---|---|---|---|---|
+| B2 | 2 2 1 2 | 1 0 2 2 | 0 0 X X | N2 | N2 |
+| B3 | 0 X 1 X | 0 X X X | 2 1 1 X | – | N3 |
+| B5 | 2 1 1 X | 1 1 2 2 | 2 X 1 X | – | N4 |
 
-**Authority depth for follow-up** can no longer be determined. The administration has two of four, and the committee and the principal have X on initiative. The administration still has the strongest profile in follow-up: 2 on information, resources, capacity, initiative and accountability, but 1 on actual mandate. With the threshold two of four, the depth is N3.
+Evidenced depth counts X as the criterion not met, possible depth counts X as met. Only for B2 do they coincide.
+
+**Authority depth for follow-up** can no longer be determined. The administration has two of four, and the committee and the principal have X on initiative. The administration still has the strongest profile in follow-up: 2 on information, resources, capacity, initiative and accountability, but 1 on actual mandate. With the threshold two of four, the depth is evidenced at N3, but N4 is possible.
 
 **What stands.** Allocation between schools lies with the committee: it decides, prioritises and follows up with consequences, but on material the administration produces and directs. Follow-up is dominated by the administration. It has information, resources, capacity, initiative and accountability, but its own decisions on measures are only partly documented, and the committee's accountability and the principal's resources there are partial. The principal's own role barely shows in the material: the principal allocates within the school with information on pupil numbers, but several of the principal's positions are X.
 
@@ -304,8 +306,8 @@ All codes under version 0.5 are in `mandatkedjan-huvudmannakedjor-t0-v05.csv`, a
 
 ## Next steps
 
-1. **Two-step coding** as in the candidates for version 0.6: coders first extract evidence, the lists are merged, and coding is done from the shared list. This tests whether actual codes become stable when the search is separated from the judgment.
-2. **Actual evidence for Alingsås and Tibro**: annual reports 2025, committee minutes from 2025–2026, and audit reports. Tibro's 2024 minutes show delegated decisions reported at every meeting and internal control including an annual revision of the allocation model; equivalent minutes within T0 would give actual codes for the committee.
+1. **Testing version 0.6 on new material.** The Gothenburg material has been used in five rounds and has become development material for the protocol. The next test is on Tibro, calendar year 2025, with two-step coding under the [version 0.6 draft](/evidens/datamodeller/matt/mandatkedjan/). Tibro's actual codes have never been set.
+2. **Actual evidence for Alingsås**: annual report 2025, committee minutes and audit reports.
 3. **Independent evidence for Gothenburg**: the Schools Inspectorate's decision after the 2025 provider review.
 
 All codes are in the coding file `mandatkedjan-huvudmannakedjor-t0.csv`. Abbreviations in the evidence fields:

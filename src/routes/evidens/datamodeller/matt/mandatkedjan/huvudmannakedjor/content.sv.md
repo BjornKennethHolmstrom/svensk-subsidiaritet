@@ -109,7 +109,7 @@ Mandatet får 0: besluten om uppföljning fattas av nämnd och förvaltning, och
 | B3 | 1 X X X | 0 X X X | 2 1 1 X | Inte avgörbart |
 | B5 | 2 2 2 X | 1 2 2 2 | 2 1 1 X | N3 |
 
-Med tröskeln två av fyra blir B2 N3 och B5 fortfarande N3. Med fyra av fyra nås inget djup.
+Med tröskeln två av fyra är djupet belagt på N3 för både B2 och B5, men N4 kan nå tröskeln beroende på de okända värdena. Med fyra av fyra nås inget djup.
 
 **Samstämmighet mellan dimensionerna.** Förvaltningen i uppföljningen är den enda position där alla sex dimensioner har faktisk kod 2. Rektors positioner har ingen faktisk tvåa i någon beslutstyp.
 
@@ -215,7 +215,7 @@ De formella koderna föll från 0,69 till 0,53. Fallet ligger nästan helt i man
 **Jämkning.** Nio formella och fem faktiska koder ändrades efter ChatGPT:
 
 - *Förvaltningens mandat i fördelningen mellan skolor* återgick till 1. Claude hade i omkodningen kallat punkt 10.1.3 verkställighet, men delegationsordningen klassar den själv som delegationsbeslut.
-- *Rektors formella mandat i fördelningen mellan skolor* sänktes till 0. Att budgetansvaret för skolområdet omfattar omfördelning mellan skolenheter framgår inte, och andrakodarna har gett 0 i alla tre omgångarna.
+- *Rektors formella mandat i fördelningen mellan skolor* sänktes till 0. Grunden är styrdokumenten: budgeten anger att ersättningsbeloppen beslutas av nämnden och fördelas per enhet, och skollagen ger fördelningen till huvudmannen. Om rektor får omfördela mellan skolenheter inom sitt skolområde sägs inte; den delfrågan är öppen. (I en första version av den här texten angavs också att andrakodarna varit eniga. Det är inget skäl för 0: samstämmighet ersätter inte belägg.)
 - *Nämndens formella mandat i fördelningen inom skolan* sänktes till 0. Timfördelningen mellan årskurser är undervisningens organisation (B4), inte fördelning inom en enhet.
 - *Nämndens formella resurser i fördelningen inom skolan* fick 2 i alla tre kommunerna, enligt regeln att nämnden ansvarar för förvaltningen. *Förvaltningens formella resurser i uppföljningen* fick 1, eftersom budgeten avsätter medel för förvaltningsledda insatser.
 - *Nämndens initiativ i fördelningen mellan skolor* höjdes till 2. Budgeten anger nämndens egen prioritering av elevpengen, och budgetens prioriteringar räknas som direkta spår (D3a).
@@ -256,7 +256,7 @@ Med oförändrade regler kodade DeepSeek samma paket som oberoende kontroll. Dee
 | Claude–DeepSeek, formella | 47 av 60 | 0,71 | 0,87 |
 | Claude–DeepSeek, faktiska | 28 av 60 | 0,21 | 0,51 |
 
-De formella koderna klarade kontrollen, de faktiska inte. Oenigheten gäller mest om ett belägg hittas. På 14 positioner satte DeepSeek X där Claude och ChatGPT oberoende av varandra satt samma kod med citat, till exempel förvaltningens forsknings- och utvecklingsmiljö. På 10 positioner satte DeepSeek en kod där båda de andra satt X, och nio av dem strider mot reglerna, bland annat koder för elevernas inflytande som bygger på valet till ungdomsfullmäktige. Där båda satte en kod var de eniga i 14 av 21 fall. Protokollsidan redovisar prövningen och de två oklarheter i reglerna som DeepSeek visade.
+De formella koderna klarade kontrollen, de faktiska inte. Oenigheten gäller mest om ett belägg används. När DeepSeek satte X kan den ha missat belägget eller bedömt det som otillräckligt; version 0.5 kan inte skilja de två åt. På 14 positioner satte DeepSeek X där Claude och ChatGPT oberoende av varandra satt samma kod med citat, till exempel förvaltningens forsknings- och utvecklingsmiljö. På 10 positioner satte DeepSeek en kod där båda de andra satt X, och nio av dem strider mot reglerna, bland annat koder för elevernas inflytande som bygger på valet till ungdomsfullmäktige. Där båda satte en kod var de eniga i 14 av 21 fall. Protokollsidan redovisar prövningen och de två oklarheter i reglerna som DeepSeek visade.
 
 **Jämkning.** En kod ändrades: *förvaltningens faktiska mandat i uppföljningen* sänktes från 2 till 1. Det var den kod som ChatGPT två gånger gett 1 och DeepSeek nu X. Underlaget visar ett dokumenterat beslut från förvaltningen i perioden, den nya anvisningen för HEIS, men inte vem som beslutade den gemensamma strukturen eller vilka åtgärder som beslutats för enskilda skolor. Det räcker för 1, inte för 2.
 
@@ -288,13 +288,15 @@ Förvaltningen får formell kod 1 för mandatet i uppföljningen i alla tre komm
 
 **Flaggor.** H4-flaggan i uppföljningen (förvaltningens resurser 2, rektors 1) och flaggan för anförtrott ansvar i uppföljningen står kvar. Flaggan för anförtrott ansvar i fördelningen mellan skolor försvann, eftersom nämndens ansvar där nu har kod 2.
 
-| Beslutstyp | N2 | N3 | N4 | Auktoritetsdjup |
-|---|---|---|---|---|
-| B2 | 2 2 1 2 | 1 0 2 2 | 0 0 X X | N2 |
-| B3 | 0 X 1 X | 0 X X X | 2 1 1 X | Inte avgörbart |
-| B5 | 2 1 1 X | 1 1 2 2 | 2 X 1 X | Inte avgörbart |
+| Beslutstyp | N2 | N3 | N4 | Belagt djup | Möjligt djup |
+|---|---|---|---|---|---|
+| B2 | 2 2 1 2 | 1 0 2 2 | 0 0 X X | N2 | N2 |
+| B3 | 0 X 1 X | 0 X X X | 2 1 1 X | – | N3 |
+| B5 | 2 1 1 X | 1 1 2 2 | 2 X 1 X | – | N4 |
 
-**Uppföljningens auktoritetsdjup** går inte längre att bestämma. Förvaltningen har två av fyra, och nämnden och rektor har X i initiativet. Förvaltningen har ändå den starkaste profilen i uppföljningen: 2 på information, resurser, kapacitet, initiativ och ansvar, men 1 på faktiskt mandat. Med tröskeln två av fyra blir djupet N3.
+Belagt djup räknar X som att kriteriet inte är uppfyllt, möjligt djup räknar X som uppfyllt. Bara för B2 sammanfaller de.
+
+**Uppföljningens auktoritetsdjup** går inte längre att bestämma. Förvaltningen har två av fyra, och nämnden och rektor har X i initiativet. Förvaltningen har ändå den starkaste profilen i uppföljningen: 2 på information, resurser, kapacitet, initiativ och ansvar, men 1 på faktiskt mandat. Med tröskeln två av fyra är djupet belagt på N3, men N4 är möjligt.
 
 **Vad som står sig.** Fördelningen mellan skolor ligger hos nämnden: den beslutar, prioriterar och följer upp med följder, men på underlag som förvaltningen tar fram och styr. Uppföljningen domineras av förvaltningen. Den har information, resurser, kapacitet, initiativ och ansvar, men dess egna beslut om åtgärder är bara delvis dokumenterade, och nämndens ansvar och rektors resurser där är delvis. Rektors egen roll syns knappt i underlaget: rektor fördelar inom skolan med information om elevutvecklingen, men flera av rektors positioner är X.
 
@@ -304,8 +306,8 @@ Alla koder enligt version 0.5 finns i `mandatkedjan-huvudmannakedjor-t0-v05.csv`
 
 ## Nästa steg
 
-1. **Kodning i två steg** enligt kandidaterna till version 0.6: kodarna tar först fram belägg, listorna slås ihop, och kodningen görs från den gemensamma listan. Det prövar om de faktiska koderna blir stabila när sökandet skiljs från bedömningen.
-2. **Faktiska underlag för Alingsås och Tibro**: verksamhetsberättelser 2025, nämndprotokoll från 2025–2026 och revisionsrapporter. Tibros protokoll från 2024 visar att delegationsbeslut redovisas vid varje sammanträde och att internkontrollen omfattar en årlig revidering av resursfördelningsmodellen; motsvarande protokoll inom T0 skulle ge faktiska koder för nämnden.
+1. **Prövning av version 0.6 på nytt material.** Göteborgsmaterialet har använts i fem omgångar och har blivit utvecklingsmaterial för protokollet. Nästa prövning görs på Tibro, kalenderåret 2025, med kodning i två steg enligt [utkastet till version 0.6](/evidens/datamodeller/matt/mandatkedjan/). Tibros faktiska koder har aldrig satts.
+2. **Faktiska underlag för Alingsås**: verksamhetsberättelse eller årsredovisning 2025, nämndprotokoll och revisionsrapporter.
 3. **Ett oberoende belägg för Göteborg**: Skolinspektionens beslut efter huvudmannagranskningen 2025.
 
 Alla koder finns i kodfilen `mandatkedjan-huvudmannakedjor-t0.csv`. Förkortningar i fälten för belägg:

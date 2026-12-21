@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.5, frozen 21 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 was used when the first application was recoded and in the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 builds on the provider chains, five double-codings and external review. The codebook below is written for version 0.4; the section *Version 0.5: changes from version 0.4* takes precedence where they differ. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
+**Status: version 0.5, frozen 21 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 was used when the first application was recoded and in the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 builds on the provider chains, five double-codings and external review. The codebook below is written for version 0.4; the section *Version 0.5: changes from version 0.4* takes precedence where they differ. A draft of version 0.6 is further down. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
 
 ---
 
@@ -442,21 +442,115 @@ No rules were changed between rounds 4 and 5. Round 5 was the independent check 
 
 **Actual codes** did not. Examining the cause:
 
-- *Most of it stems from the coder.* On 14 positions DeepSeek set X where Claude and ChatGPT had independently set the same code with quotes. On 10 positions DeepSeek set a code where both others set X, and nine of them conflict with the draft's rules: one rests on a decision from 2023 (period rule), three on a structure the administration is introducing (structure is not decision), and five on the youth council election, which does not concern follow-up of schools (decision type before dimension). Where both set a code they agreed in 14 of 21 cases.
+- *Much points to the coder, but it cannot be settled.* When DeepSeek set X, it may have missed the evidence or judged it insufficient, and version 0.5 cannot tell the two apart. That is the main reason for two-step coding in version 0.6. On 14 positions DeepSeek set X where Claude and ChatGPT had independently set the same code with quotes. On 10 positions DeepSeek set a code where both others set X, and nine of them conflict with the draft's rules: one rests on a decision from 2023 (period rule), three on a structure the administration is introducing (structure is not decision), and five on the youth council election, which does not concern follow-up of schools (decision type before dimension). Where both set a code they agreed in 14 of 21 cases.
 - *Two ambiguities in the rules.* DeepSeek exposed two ambiguities. The first concerns how the rule on the Local Government Act's prohibition on delegation (formal accountability for the administration 0) and the rule on accountability above the deciding level (1) relate. The second concerns where financial follow-up belongs: in the accountability dimension of the decision type followed up, or in the decision type follow-up. The draft's example "a requirement for an action plan" supports DeepSeek's reading.
 
 Version 0.5 is therefore frozen as tested, without new changes. The ambiguities are carried to version 0.6. This means version 0.5 is tested for formal codes. For actual codes it is tested between two coders but not confirmed by a third, and actual codes under version 0.5 should be read as a profile.
 
 ### Candidates for version 0.6
 
-1. **Accountability for the administration.** Make explicit how the prohibition on delegation and the rule on accountability above the deciding level relate.
-2. **Accountability and follow-up.** The accountability dimension and the decision type follow-up overlap. Decide whether follow-up of a given decision type is coded as accountability in that decision type or as follow-up, and rewrite the action-plan example.
-3. **Two-step coding.** The disagreement is mostly about *whether* evidence is found, less about *how* it is judged. Let coders first extract all evidence per level and decision type, compare and merge the lists, and then code from the shared list. That tests the rules and the search separately.
-4. **The rule that X is normal** can make weaker coders abstain altogether. Word it so that it guards against guessing without inviting abstention.
+After external review, the candidates have become the version 0.6 draft below.
 
 ### Noted for later
 
 If point 4 works, *knowledge dependence* could become a derived measure of its own: a level that formally decides but depends on the analysis another level chooses to produce. This connects to a wider question for the whole of Svensk Subsidiaritet: does shared capacity build independence at other levels, or does it build dependence?
+
+---
+
+## Version 0.6, draft
+
+**Status: draft, not frozen.** Version 0.5 applies until version 0.6 has been tested and frozen. The draft builds on the independent check of version 0.5 and on an external review. It separates three tasks that have so far been mixed up in the coding: finding evidence, judging evidence, and measuring institutional conditions. The dimensions and the code scale are unchanged.
+
+### 1. Two-step coding
+
+**Step 1, extraction.** Each coder independently searches the material for evidence, without setting codes. Each piece of evidence is recorded with:
+
+| Field | Content |
+|---|---|
+| Evidence ID | Unique identifier |
+| Source and page | Traceable reference |
+| Quote | Verbatim excerpt |
+| Actor | Who acts |
+| Action | What the actor does |
+| Period | When the condition applies |
+| Decision type | Possible link to B1–B5 |
+| Evidence type | D1–D6, with D3a or D3b |
+| Extractor | Who found the evidence |
+
+The extraction contains no binding interpretation of which code the evidence supports.
+
+**Shared register.** Evidence is checked against the original source, duplicates are merged, conflicting evidence is kept, and the origin of each piece is stated. Evidence whose relevance is disputed stays in with a note.
+
+**Step 2, coding.** Each coder codes independently from the same register, without shared interpretations or predetermined codes.
+
+**Comparison.** Coverage (which evidence each coder found) and agreement in coding are reported separately. High agreement in step 2 shows that the codebook works given the register, not that the whole procedure works from documents to profile. Both are tested.
+
+### 2. X with a reason
+
+The rule that X is normal is replaced with: *The coder actively searches for evidence that the dimension is present, limited or absent. X is used when the relevant evidence, after that search, does not suffice to distinguish between 0, 1 and 2. No code is an expected default.*
+
+For X, a reason is given in a separate column:
+
+| Reason | Meaning |
+|---|---|
+| X1 | No relevant evidence in the material |
+| X2 | Evidence exists but does not suffice to decide the code |
+| X3 | Conflicting evidence cannot be reconciled |
+| X4 | The material could not be read or examined in full |
+
+The final code is X in all four cases. The reason shows what the next effort should be: more material, better rules or better reading.
+
+### 3. Accountability judged on its own
+
+The rule that formal accountability follows the same delegation rule as formal mandate is dropped. Formal accountability is coded by the accountability explicitly assigned to the level for the decision type: to detect, analyse, report, implement or follow up. It does not require that ultimate legal responsibility is transferred. The Local Government Act's prohibition on delegation concerns decision-making power, not accountability.
+
+| Situation | Formal M | Formal A |
+|---|---|---|
+| The administration lacks decision-making power but has clearly assigned follow-up responsibility | 0 | 2 |
+| The administration may take some decisions and shares accountability with the committee | 1 | 1 |
+| The administration has extensive decision-making power but accountability is not stated | 2 | X |
+
+A general legal requirement of follow-up above the deciding level still gives 1. The rule makes it possible to see accountability without mandate and mandate without accountability.
+
+### 4. Follow-up of a decision and decisions on follow-up
+
+- Follow-up of a decision within B1–B4 evidences accountability (A) for that decision type.
+- Decisions on how follow-up is organised, which analyses are made, or which measures do not reallocate resources are coded under B5.
+- If follow-up leads to a new allocation, the new decision is coded under B1–B3. The link can at the same time evidence accountability for the earlier decision.
+
+A requirement for a financial action plan thus evidences accountability within B3 and, if the requirement is a decision of its own on how follow-up is to happen, also mandate within B5. The same document can evidence several positions, but not automatically several decision types. The action-plan example in version 0.5 is dropped.
+
+### 5. Formal resources require control
+
+The rule that the committee gets formal R 2 for all decision types because it is responsible for the administration is dropped. Formal R 2 requires a governing document giving the level control over resources for the decision type, for example its own budget or staff for it. General responsibility for the administration gives 1. This is the same distinction between position and control as for actual resources.
+
+### 6. Zero requires evidence, formally too
+
+Formal code 0 requires a governing document or statute that places the decision at another level or excludes the level. That no document gives the level the decision gives X. Agreement between coders does not replace evidence.
+
+### 7. Authority depth with two bounds
+
+Authority depth is reported as *evidenced depth*, where X counts as the criterion not met, and *possible depth*, where X counts as met. If they coincide, the depth is determined. The rule replaces the wording about intervals, which was applied inconsistently.
+
+### Testing
+
+| Step | What is done |
+|---|---|
+| 0.6-A | The draft is refined and frozen for testing |
+| 0.6-B | Independent extraction of evidence |
+| 0.6-C | Shared register: source check and merging |
+| 0.6-D | Blind coding from the register |
+| 0.6-E | Comparison of coverage, agreement and code distribution |
+| 0.6-F | The whole procedure on material not coded before |
+| 0.6-G | Decision on freezing |
+
+The Gothenburg material has been used in five rounds and has become development material for the protocol. Testing is therefore done on new material: Tibro's provider chain for calendar year 2025. Tibro's formal codes exist, but its actual codes have never been set. Steps B–F are done on the same material, so that both the register and the whole procedure are tested.
+
+**Decided in advance.** Version 0.6 is frozen if coding from the shared register reaches alpha 0.67 with X as category for both formal and actual codes, with at least two second coders. If coding from the register reaches the threshold but the whole procedure does not, the problem lies in the search, and the extraction instruction is improved. If coding from the register does not reach the threshold either, the problem lies in the rules. The code distribution is reported under point 6 of version 0.5.
+
+### Noted for later
+
+Knowledge dependence as a measure of its own waits until resources, information and capacity have become more stable.
 
 ---
 
@@ -483,6 +577,8 @@ If point 4 works, *knowledge dependence* could become a derived measure of its o
 ---
 
 ## Changelog
+
+**Version 0.6 (draft, December 2026).** After the independent check of version 0.5 and external review: two-step coding with a shared evidence register, X with a reason instead of the rule that X is normal, formal accountability judged on its own, a distinction between follow-up of a decision and decisions on follow-up, formal resources require control, a formal zero requires evidence, and authority depth with evidenced and possible bounds.
 
 **Version 0.5 (frozen 21 December 2026).** After the provider chains, their double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution. After the third and fourth double-codings: a refined boundary for conditional decision-making power, the committee's formal resources, the head of schools' formal initiative, teaching time as B4, and rules on structure and decision type.
 

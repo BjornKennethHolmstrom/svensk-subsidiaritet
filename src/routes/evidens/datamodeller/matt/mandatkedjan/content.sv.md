@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.5, fryst 21 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 användes när den första tillämpningen kodades om och i [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 bygger på huvudmannakedjorna, fem dubbelkodningar och extern granskning. Kodboken nedan är skriven för version 0.4; avsnittet *Version 0.5: ändringar mot version 0.4* gäller före den där de skiljer sig. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
+**Status: version 0.5, fryst 21 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 användes när den första tillämpningen kodades om och i [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 bygger på huvudmannakedjorna, fem dubbelkodningar och extern granskning. Kodboken nedan är skriven för version 0.4; avsnittet *Version 0.5: ändringar mot version 0.4* gäller före den där de skiljer sig. Ett utkast till version 0.6 finns längre ned. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
 
 ---
 
@@ -442,21 +442,115 @@ Mellan omgång 4 och 5 ändrades inga regler. Omgång 5 var den oberoende kontro
 
 **Faktiska koder** gjorde det inte. Prövningen av orsaken:
 
-- *Det mesta beror på kodaren.* På 14 positioner satte DeepSeek X där Claude och ChatGPT oberoende av varandra satt samma kod med citat. På 10 positioner satte DeepSeek en kod där båda de andra satt X, och nio av dem strider mot utkastets regler: en bygger på ett beslut från 2023 (regel om period), tre på en struktur som förvaltningen inför (struktur är inte beslut), och fem på valet till ungdomsfullmäktige, som inte gäller uppföljningen av skolan (beslutstyp före dimension). Där båda satte en kod var de eniga i 14 av 21 fall.
+- *Mycket pekar mot kodaren, men det går inte att avgöra.* När DeepSeek satte X kan den ha missat belägget eller bedömt det som otillräckligt, och version 0.5 kan inte skilja de två åt. Det är huvudskälet till kodning i två steg i version 0.6. På 14 positioner satte DeepSeek X där Claude och ChatGPT oberoende av varandra satt samma kod med citat. På 10 positioner satte DeepSeek en kod där båda de andra satt X, och nio av dem strider mot utkastets regler: en bygger på ett beslut från 2023 (regel om period), tre på en struktur som förvaltningen inför (struktur är inte beslut), och fem på valet till ungdomsfullmäktige, som inte gäller uppföljningen av skolan (beslutstyp före dimension). Där båda satte en kod var de eniga i 14 av 21 fall.
 - *Två oklarheter i reglerna.* DeepSeek visade två oklarheter. Den första gäller hur regeln om kommunallagens delegeringsförbud (formellt ansvar för förvaltningen 0) och regeln om ansvar ovanför den beslutande nivån (1) förhåller sig till varandra. Den andra gäller var ekonomisk uppföljning hör hemma: i ansvarsdimensionen för den beslutstyp som följs upp, eller i beslutstypen uppföljning. Utkastets exempel "krav på en åtgärdsplan" stöder DeepSeeks läsning.
 
 Version 0.5 frysts därför som den prövades, utan nya ändringar. Oklarheterna förs till version 0.6. Det betyder att version 0.5 är prövad för formella koder. För faktiska koder är den prövad mellan två kodare men inte bekräftad av en tredje, och faktiska koder enligt version 0.5 ska läsas som en profil.
 
 ### Kandidater till version 0.6
 
-1. **Ansvar för förvaltningen.** Gör uttryckligt hur delegeringsförbudet och regeln om ansvar ovanför den beslutande nivån förhåller sig till varandra.
-2. **Ansvar och uppföljning.** Ansvarsdimensionen och beslutstypen uppföljning överlappar. Bestäm om uppföljning av en viss beslutstyp kodas som ansvar i den beslutstypen eller som uppföljning, och skriv om exemplet med åtgärdsplanen.
-3. **Kodning i två steg.** Oenigheten gäller mest *om* ett belägg hittas, mindre *hur* det bedöms. Låt därför kodarna först ta fram alla belägg per nivå och beslutstyp, jämför och slå ihop listorna, och koda sedan från den gemensamma listan. Då prövas reglerna för sig och sökandet för sig.
-4. **Regeln att X är det normala** kan få svagare kodare att avstå helt. Formulera den så att den skyddar mot gissningar utan att uppmana till att avstå.
+Kandidaterna har efter extern granskning blivit utkastet till version 0.6 nedan.
 
 ### Noterat för senare
 
 Om punkt 4 visar sig fungera kan *kunskapsberoende* bli ett eget härlett mått: en nivå som formellt beslutar men är beroende av den analys en annan nivå väljer att ta fram. Det knyter an till en bredare fråga för hela Svensk Subsidiaritet: bygger gemensam kapacitet självständighet på andra nivåer, eller bygger den beroende?
+
+---
+
+## Version 0.6, utkast
+
+**Status: utkast, inte fryst.** Version 0.5 gäller tills version 0.6 har prövats och frysts. Utkastet bygger på den oberoende kontrollen av version 0.5 och på en extern granskning. Det skiljer tre uppgifter som hittills har blandats ihop i kodningen: att hitta belägg, att bedöma belägg och att mäta institutionella förhållanden. Dimensionerna och kodskalan är oförändrade.
+
+### 1. Kodning i två steg
+
+**Steg 1, extraktion.** Varje kodare söker självständigt efter belägg i underlaget, utan att sätta koder. Varje belägg registreras med:
+
+| Fält | Innehåll |
+|---|---|
+| Belägg-ID | Unik beteckning |
+| Källa och sida | Spårbar hänvisning |
+| Citat | Ordagrant utdrag |
+| Aktör | Vem som handlar |
+| Handling | Vad aktören gör |
+| Period | När förhållandet gäller |
+| Beslutstyp | Möjlig koppling till B1–B5 |
+| Beläggstyp | D1–D6, med D3a eller D3b |
+| Extraherare | Vem som hittade belägget |
+
+Extraktionen innehåller ingen bindande tolkning av vilken kod belägget motiverar.
+
+**Gemensamt register.** Beläggen kontrolleras mot originalkällan, dubbletter förs samman, motstridiga belägg bevaras och varje beläggs ursprung anges. Ett belägg vars relevans är omtvistad ligger kvar med en notering.
+
+**Steg 2, kodning.** Varje kodare kodar självständigt från samma register, utan gemensamma tolkningar eller förhandsbestämda koder.
+
+**Jämförelse.** Täckningen (vilka belägg varje kodare hittade) och samstämmigheten i kodningen redovisas var för sig. Hög samstämmighet i steg 2 visar att kodboken fungerar givet registret, inte att hela arbetsgången fungerar från dokument till profil. Båda prövas.
+
+### 2. X med orsak
+
+Regeln att X är det normala ersätts med: *Kodaren söker aktivt efter belägg för att dimensionen finns, är begränsad eller saknas. X används när de relevanta beläggen efter den genomgången inte räcker för att skilja mellan 0, 1 och 2. Ingen kod är ett förväntat standardvärde.*
+
+Vid X anges en orsak i en egen kolumn:
+
+| Orsak | Betydelse |
+|---|---|
+| X1 | Relevant belägg saknas i underlaget |
+| X2 | Belägg finns men räcker inte för att avgöra koden |
+| X3 | Motstridiga belägg går inte att förena |
+| X4 | Underlaget kunde inte läsas eller granskas fullständigt |
+
+Slutkoden är X i alla fyra fallen. Orsaken visar vad nästa insats bör vara: mer material, bättre regler eller bättre läsning.
+
+### 3. Ansvar bedöms för sig
+
+Regeln att formellt ansvar följer samma delegeringsregel som formellt mandat utgår. Formellt ansvar kodas efter det ansvar som uttryckligen tilldelats nivån för beslutstypen: att upptäcka, analysera, rapportera, genomföra eller följa upp. Det förutsätter inte att det yttersta juridiska ansvaret förs över. Kommunallagens delegeringsförbud gäller beslutanderätten, inte ansvaret.
+
+| Situation | Formell M | Formell A |
+|---|---|---|
+| Förvaltningen saknar beslutanderätt men har ett tydligt tilldelat uppföljningsansvar | 0 | 2 |
+| Förvaltningen får fatta vissa beslut och delar ansvaret med nämnden | 1 | 1 |
+| Förvaltningen har omfattande beslutanderätt men ansvaret framgår inte | 2 | X |
+
+Ett allmänt krav i lag på uppföljning ovanför den beslutande nivån ger fortfarande 1. Regeln gör det möjligt att se ansvar utan mandat och mandat utan ansvar.
+
+### 4. Uppföljning av ett beslut och beslut om uppföljning
+
+- Uppföljning av ett beslut inom B1–B4 belägger ansvar (A) för den beslutstypen.
+- Beslut om hur uppföljningen organiseras, vilka analyser som görs eller vilka åtgärder som inte omfördelar resurser kodas under B5.
+- Leder uppföljningen till en ny fördelning kodas det nya beslutet under B1–B3. Kopplingen kan samtidigt belägga ansvar för det tidigare beslutet.
+
+Ett krav på en ekonomisk åtgärdsplan belägger alltså ansvar inom B3, och om kravet är ett eget beslut om hur uppföljningen ska ske, också mandat inom B5. Samma dokument kan belägga flera positioner, men inte automatiskt flera beslutstyper. Exemplet med åtgärdsplanen i version 0.5 utgår.
+
+### 5. Formella resurser kräver förfogande
+
+Regeln att nämnden får formell R 2 för alla beslutstyper eftersom den ansvarar för förvaltningen utgår. Formell R 2 kräver ett styrdokument som ger nivån förfogande över resurser för beslutstypen, till exempel egen budget eller personal för den. Ett allmänt ansvar för förvaltningen ger 1. Det är samma åtskillnad mellan ställning och kontroll som för faktiska resurser.
+
+### 6. Noll kräver belägg, också formellt
+
+Formell kod 0 kräver ett styrdokument eller lagrum som förlägger beslutet till en annan nivå eller utesluter nivån. Att inget dokument ger nivån beslutet ger X. Samstämmighet mellan kodare ersätter inte belägg.
+
+### 7. Auktoritetsdjup med två gränser
+
+Auktoritetsdjupet redovisas som *belagt djup*, där X räknas som att kriteriet inte är uppfyllt, och *möjligt djup*, där X räknas som uppfyllt. Sammanfaller de är djupet bestämt. Regeln ersätter formuleringen om intervall, som tillämpades olika.
+
+### Prövning
+
+| Steg | Vad som görs |
+|---|---|
+| 0.6-A | Utkastet preciseras och fryses inför prövningen |
+| 0.6-B | Oberoende extraktion av belägg |
+| 0.6-C | Gemensamt register: källkontroll och sammanslagning |
+| 0.6-D | Blind kodning från registret |
+| 0.6-E | Jämförelse av täckning, samstämmighet och kodernas fördelning |
+| 0.6-F | Hela arbetsgången på material som inte kodats tidigare |
+| 0.6-G | Beslut om frysning |
+
+Göteborgsmaterialet har använts i fem omgångar och har blivit utvecklingsmaterial för protokollet. Prövningen görs därför på nytt material: Tibros huvudmannakedja för kalenderåret 2025. Tibros formella koder finns, men de faktiska har aldrig satts. Steg B–F görs på samma material, så att både registret och hela arbetsgången prövas.
+
+**Bestämt i förväg.** Version 0.6 fryses om kodningen från det gemensamma registret når alfa 0,67 med X som kategori för både formella och faktiska koder, med minst två andrakodare. Når kodningen från registret tröskeln men inte hela arbetsgången, ligger problemet i sökandet, och extraktionsinstruktionen förbättras. Når inte heller kodningen från registret tröskeln, ligger problemet i reglerna. Kodernas fördelning redovisas enligt punkt 6 i version 0.5.
+
+### Noterat för senare
+
+Kunskapsberoende som eget mått väntar tills resurser, information och kapacitet har blivit stabilare.
 
 ---
 
@@ -483,6 +577,8 @@ Om punkt 4 visar sig fungera kan *kunskapsberoende* bli ett eget härlett mått:
 ---
 
 ## Ändringslogg
+
+**Version 0.6 (utkast, december 2026).** Efter den oberoende kontrollen av version 0.5 och extern granskning: kodning i två steg med gemensamt beläggsregister, X med orsak i stället för regeln att X är det normala, formellt ansvar bedömt för sig, åtskillnad mellan uppföljning av ett beslut och beslut om uppföljning, formella resurser kräver förfogande, formell nolla kräver belägg, och auktoritetsdjup med belagd och möjlig gräns.
 
 **Version 0.5 (fryst 21 december 2026).** Efter huvudmannakedjorna, deras dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning. Efter den tredje och fjärde dubbelkodningen: preciserad gräns för villkorad beslutanderätt, nämndens formella resurser, skolchefens formella initiativ, timfördelningen som B4, och regler om struktur och beslutstyp.
 
