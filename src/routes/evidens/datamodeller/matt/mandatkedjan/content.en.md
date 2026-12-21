@@ -359,11 +359,15 @@ The rule for formal mandate starts from the independent room for action a govern
 | Formal construction | Formal M |
 |---|---|
 | Independent decision-making power within the decision type | 2 |
-| Limited or conditional decision-making power, for example within frames the committee has set | 1 |
+| Limited or conditional decision-making power: the decision requires approval above, covers only part of the decision type, or may only be taken within a decision another level has already taken on the same matter | 1 |
 | Pure implementation of decisions taken at another level | 0 |
 | Assignment to perform a function, without the decision-making power being stated | X |
 
-An explicit delegation can thus give 1 if it is heavily limited, and an instruction can give 0, 1 or 2. The Local Government Act's prohibition on delegation still applies. When the matter concerns the operation's goals, direction, scope or quality, N3 can get at most 1, and only if a governing document gives the administration decision-making power over measures within the committee's decisions. The same rule applies to formal accountability.
+An explicit delegation can thus give 1 if it is heavily limited, and an instruction can give 0, 1 or 2.
+
+That a decision is taken within the financial and organisational frames set by the provider does not make it conditional. That applies to almost all decisions at lower levels, and such a reading would make the scale meaningless. The principal's decisions on the unit's internal organisation therefore get formal code 2. When a governing document itself classifies an item as a delegated decision or as implementation, that classification is followed unless the content clearly says otherwise.
+
+The committee is responsible for the administration and gets formal R 2 for all decision types. The head of schools' duty to inform the provider of shortcomings that cannot be remedied (Government Bill 2017/18:182 p. 39) gives formal In 2 for B5 at N3. The distribution of teaching time between year groups (ch. 9 § 4 of the Education Ordinance) is classified as B4, organisation of teaching, since it applies to all schools and does not move resources within a unit. The Local Government Act's prohibition on delegation still applies. When the matter concerns the operation's goals, direction, scope or quality, N3 can get at most 1, and only if a governing document gives the administration decision-making power over measures within the committee's decisions. The same rule applies to formal accountability.
 
 **Subtasks within B5.** Follow-up, analysis and decisions on measures can sit at different levels at the same time. B5 is not split into several decision types. But where it affects the code, the note states which subtask the evidence concerns: follow-up, analysis or measure.
 
@@ -393,6 +397,10 @@ Actual code 2 requires that the evidence shows exercise according to the dimensi
 
 The strength of the code and the confidence of the evidence are still assessed separately. Uncertainty gives lower confidence or X, not automatically code 1. Code 1 means that the dimension is partly present.
 
+**Structure is not decision.** That a level works within a structure set by another level does not in itself show which decisions the level takes. If the material shows only the structure, the code is X. Code 1 requires that the level takes decisions within the structure.
+
+**Decision type before dimension.** The rule for decisions that fit several decision types also applies to evidence: a decision after follow-up that moves resources, for example closing schools, is B2 and does not evidence M or A in B5.
+
 ### 3. Quotes and rationale
 
 Every actual code other than X is given with a verbatim quote of at most 20 words, a page number and a short rationale linking the quote to level, decision type and dimension: evidence, interpretation, code. A correct quote can still be used for a wrong conclusion, and the rationale makes it testable.
@@ -417,9 +425,20 @@ A protocol must both give similar codes across coders and distinguish between di
 2. The rules are tested on material not coded before, for example actual evidence for Alingsås or Tibro.
 3. Agreement per dimension and the distribution of codes are reported.
 
-### Recoding under the draft
+### Testing so far
 
-All three [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) have been recoded. Two formal and three actual codes changed. The administration now gets formal code 1 for its mandate in follow-up in all three municipalities, and in Gothenburg allocation between schools reaches no authority depth, since the committee decides on material the administration directs. Gothenburg's delegation order has been checked against the version in force during the period. The code distribution stays well above the limit in point 6. The third double-coding remains.
+All three [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) have been recoded under the draft, and the Gothenburg chain has been double-coded by the same second coder (ChatGPT) as in the second round under version 0.4.
+
+| | Round 2 (v0.4) | Round 3 (draft 0.5) |
+|---|---|---|
+| Actual codes, alpha with X as category | 0.43 | 0.66 |
+| Actual codes, alpha with X as missing | 0.51 | 0.57 |
+| Formal codes, alpha with X as category | 0.69 | 0.53 |
+| Formal codes, alpha with X as missing | 0.82 | 0.68 |
+
+Actual codes almost reached the threshold. Per dimension, R, In, I and K are above it, but M (0.49) and A (0.39) below. Formal codes fell, almost entirely in M and In. The cause was a wording in the draft: the example "within frames the committee has set" was read so that the principal's statutory decisions became conditional. The wording is now refined, and the rules on the committee's resources, the head of schools' initiative, teaching time, structure and decision type have been added above. The disagreements on actual M and A mainly concerned precisely structure and decision type.
+
+The draft is not frozen yet. The next step is a fourth round with the refined rules. Since the rules have now been adjusted after the same second coder's answers, there is a risk that agreement becomes too good: the rules adapt to one coder. Before freezing, the rules should therefore also be tested by a coder who has not coded the material before, or on new material.
 
 ### Noted for later
 
@@ -451,7 +470,7 @@ If point 4 works, *knowledge dependence* could become a derived measure of its o
 
 ## Changelog
 
-**Version 0.5 (draft, December 2026).** After the provider chains, their two double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution.
+**Version 0.5 (draft, December 2026).** After the provider chains, their three double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution. After the third double-coding: a refined boundary for conditional decision-making power, the committee's formal resources, the head of schools' formal initiative, teaching time as B4, and rules on structure and decision type.
 
 **Version 0.4 (frozen 20 December 2026).** Revised after the first application and its double-coding, and after external review:
 - A line for code 2 in type chains, tied to the share of providers; spread mandatory when the source states a share.

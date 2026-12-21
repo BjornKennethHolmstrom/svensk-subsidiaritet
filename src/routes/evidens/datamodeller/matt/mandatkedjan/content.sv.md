@@ -359,11 +359,15 @@ Regeln för formellt mandat utgår från vilket självständigt handlingsutrymme
 | Formell konstruktion | Formell M |
 |---|---|
 | Självständig beslutanderätt inom beslutstypen | 2 |
-| Begränsad eller villkorad beslutanderätt, till exempel inom ramar som nämnden beslutat | 1 |
+| Begränsad eller villkorad beslutanderätt: beslutet kräver godkännande ovanför, gäller bara en del av beslutstypen, eller får bara fattas inom ett beslut som en annan nivå redan fattat i samma sak | 1 |
 | Ren verkställighet av beslut som fattas på en annan nivå | 0 |
 | Uppdrag att utföra en funktion, utan att beslutanderätten framgår | X |
 
-En uttrycklig delegering kan alltså ge 1 om den är kraftigt begränsad, och en instruktion kan ge 0, 1 eller 2. Kommunallagens delegeringsförbud gäller fortfarande. När frågan gäller verksamhetens mål, inriktning, omfattning eller kvalitet kan N3 få högst 1, och bara om ett styrdokument ger förvaltningen beslutanderätt över åtgärder inom nämndens beslut. Samma regel gäller formellt ansvar.
+En uttrycklig delegering kan alltså ge 1 om den är kraftigt begränsad, och en instruktion kan ge 0, 1 eller 2.
+
+Att ett beslut fattas inom de ekonomiska och organisatoriska ramar som huvudmannen satt gör det inte villkorat. Det gäller nästan alla beslut på lägre nivåer, och den läsningen skulle göra skalan meningslös. Rektors beslut om enhetens inre organisation har därför formell kod 2. När ett styrdokument självt klassar en punkt som delegationsbeslut eller som verkställighet följs den klassningen, om inte innehållet tydligt säger annat.
+
+Nämnden ansvarar för förvaltningen och får formell R 2 för alla beslutstyper. Skolchefens skyldighet att informera huvudmannen om brister som inte kan åtgärdas (prop. 2017/18:182 s. 39) ger formell In 2 för B5 på N3. Fördelningen av undervisningstid mellan årskurser (9 kap. 4 § skolförordningen) klassas som B4, undervisningens organisation, eftersom den gäller alla skolor och inte flyttar resurser inom en enhet. Kommunallagens delegeringsförbud gäller fortfarande. När frågan gäller verksamhetens mål, inriktning, omfattning eller kvalitet kan N3 få högst 1, och bara om ett styrdokument ger förvaltningen beslutanderätt över åtgärder inom nämndens beslut. Samma regel gäller formellt ansvar.
 
 **Deluppgifter inom B5.** Uppföljning, analys och beslut om åtgärder kan ligga på olika nivåer samtidigt. B5 delas inte i flera beslutstyper. Men när det påverkar koden anges i noteringen vilken deluppgift belägget gäller: uppföljning, analys eller åtgärd.
 
@@ -393,6 +397,10 @@ Faktisk kod 2 kräver att belägget visar utövande enligt dimensionens eget kri
 
 Kodens styrka och beläggets säkerhet bedöms fortfarande var för sig. Osäkerhet ger lägre säkerhet eller X, inte automatiskt kod 1. Kod 1 betyder att dimensionen är delvis närvarande.
 
+**Struktur är inte beslut.** Att en nivå arbetar inom en struktur som en annan nivå har bestämt belägger inte i sig vilka beslut nivån fattar. Visar underlaget bara strukturen blir koden X. Kod 1 kräver att nivån fattar beslut inom strukturen.
+
+**Beslutstyp före dimension.** Regeln när ett beslut passar flera beslutstyper gäller också belägg: ett beslut efter uppföljning som flyttar resurser, till exempel att stänga skolor, är B2 och belägger inte M eller A i B5.
+
 ### 3. Citat och motivering
 
 Varje faktisk kod som inte är X anges med ett ordagrant citat på högst 20 ord, sidnummer och en kort motivering som kopplar citatet till nivå, beslutstyp och dimension: belägg, tolkning, kod. Ett korrekt citat kan fortfarande användas för en felaktig slutsats, och motiveringen gör den prövbar.
@@ -417,9 +425,20 @@ Ett protokoll ska både ge liknande koder hos olika kodare och skilja mellan oli
 2. Reglerna prövas på material som inte kodats tidigare, till exempel faktiska underlag för Alingsås eller Tibro.
 3. Samstämmighet per dimension och kodernas fördelning redovisas.
 
-### Omkodning enligt utkastet
+### Prövning hittills
 
-Alla tre [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) har kodats om. Två formella och tre faktiska koder ändrades. Förvaltningen får nu formell kod 1 för mandatet i uppföljningen i alla tre kommunerna, och i Göteborg når fördelningen mellan skolor inget auktoritetsdjup, eftersom nämnden fattar besluten på underlag som förvaltningen styr. Göteborgs delegationsordning har kontrollerats mot versionen som gällde under perioden. Kodernas fördelning håller sig långt över gränsen i punkt 6. Den tredje dubbelkodningen återstår.
+Alla tre [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/) har kodats om enligt utkastet, och Göteborgskedjan har dubbelkodats av samma andrakodare (ChatGPT) som i den andra omgången enligt version 0.4.
+
+| | Omgång 2 (v0.4) | Omgång 3 (utkast 0.5) |
+|---|---|---|
+| Faktiska koder, alfa med X som kategori | 0,43 | 0,66 |
+| Faktiska koder, alfa med X som saknat värde | 0,51 | 0,57 |
+| Formella koder, alfa med X som kategori | 0,69 | 0,53 |
+| Formella koder, alfa med X som saknat värde | 0,82 | 0,68 |
+
+De faktiska koderna nådde nästan tröskeln. Per dimension ligger R, In, I och K över den, men M (0,49) och A (0,39) under. De formella koderna föll, nästan helt i M och In. Orsaken var en formulering i utkastet: exemplet "inom ramar som nämnden beslutat" lästes så att rektors lagstadgade beslut blev villkorade. Formuleringen är nu preciserad, och reglerna om nämndens resurser, skolchefens initiativ, timfördelningen, struktur och beslutstyp har lagts till ovan. Oenigheterna om M och A i det faktiska ledet gällde främst just struktur och beslutstyp.
+
+Utkastet fryses inte än. Nästa steg är en fjärde omgång med de preciserade reglerna. Eftersom reglerna nu har justerats efter samma andrakodares svar finns en risk att samstämmigheten blir för god: reglerna anpassas till en kodare. Innan frysning bör reglerna därför också prövas av en kodare som inte har kodat materialet tidigare, eller på nytt material.
 
 ### Noterat för senare
 
@@ -451,7 +470,7 @@ Om punkt 4 visar sig fungera kan *kunskapsberoende* bli ett eget härlett mått:
 
 ## Ändringslogg
 
-**Version 0.5 (utkast, december 2026).** Efter huvudmannakedjorna, deras två dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning.
+**Version 0.5 (utkast, december 2026).** Efter huvudmannakedjorna, deras tre dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning. Efter den tredje dubbelkodningen: preciserad gräns för villkorad beslutanderätt, nämndens formella resurser, skolchefens formella initiativ, timfördelningen som B4, och regler om struktur och beslutstyp.
 
 **Version 0.4 (fryst 20 december 2026).** Reviderad efter den första tillämpningen och dess dubbelkodning, och efter extern granskning:
 - Gräns för kod 2 i typkedjor, knuten till andelen huvudmän; spridning obligatoriskt när källan anger en andel.

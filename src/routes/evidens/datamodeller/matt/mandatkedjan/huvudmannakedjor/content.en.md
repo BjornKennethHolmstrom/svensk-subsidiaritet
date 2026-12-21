@@ -2,7 +2,7 @@
 
 ## Gothenburg, Alingsås and Tibro, school year 2025/26 (T0)
 
-**Status: coded under [version 0.4](/evidens/datamodeller/matt/mandatkedjan/), double-coded in two rounds and adjudicated.** Formal codes reach the agreement threshold, actual codes do not. The chains have also been recoded under the version 0.5 draft. The results are preliminary; see the sections on double-coding and recoding. This is the second application. The [first](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/) showed that national reviews give only a coarse profile, and that H4 needs the municipalities' own documents.
+**Status: coded under [version 0.4](/evidens/datamodeller/matt/mandatkedjan/), double-coded in two rounds and adjudicated.** Formal codes reach the agreement threshold, actual codes do not. The chains have also been recoded and double-coded under the version 0.5 draft. The results are preliminary; see the sections on double-coding and recoding. This is the second application. The [first](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/) showed that national reviews give only a coarse profile, and that H4 needs the municipalities' own documents.
 
 ---
 
@@ -14,7 +14,7 @@
 - **The protocol's first H4 flag:** in follow-up, the administration has its own resources for analysis, while principals have them in part. The flag marks something to examine; it is not evidence of nested centralisation.
 - **Two flags for entrusted responsibility**, in allocation between schools and in follow-up. In both, the administration takes the initiative and has the resources and capacity to do so, while the committee's actual accountability is partial.
 - **Same task, different form.** Tibro explicitly delegates measures after follow-up to the head of schools (formal code 2). Gothenburg's committee gives the administration, through an instruction, a mandate to carry out the provider's tasks in practice (formal code 1), and the administration takes the decisions (actual code 2).
-- **Under the version 0.5 draft** allocation between schools reaches no authority depth at all: the committee has the mandate, the administration the resources, the analysis and the initiative. The difference in form between Tibro's delegation and Gothenburg's instruction disappears.
+- **Under the version 0.5 draft** the flags and authority depths stand, but the committee's resources fall to 1: it decides and prioritises on material the administration directs. The administration gets formal code 1 for its mandate in follow-up in all three municipalities, so the difference in form between Tibro's delegation and Gothenburg's instruction disappears.
 - **Formally, the municipalities also differ in how much is delegated to principals.** Alingsås and Tibro delegate even the distribution of teaching time between year groups, which Gothenburg keeps in the committee. In Tibro, part of the allocation between schools goes through a reserve held by the administration and distributed after analysis of goal attainment.
 
 ---
@@ -195,50 +195,73 @@ The comparison of all three coders is in `mandatkedjan-huvudmannakedjor-t0-dubbe
 
 ---
 
-## Recoding under the version 0.5 draft
+## Recoding and third double-coding under the version 0.5 draft
 
-Two proposals came out of this application: to distinguish delegation, instruction and implementation, and to tighten how self-reporting counts as evidence. After external review they have been worked, in refined form, into the [draft of version 0.5](/evidens/datamodeller/matt/mandatkedjan/). All three chains have been recoded under the draft. The codes under version 0.4 remain unchanged.
+Two proposals came out of this application: to distinguish delegation, instruction and implementation, and to tighten how self-reporting counts as evidence. After external review they have been worked into the [draft of version 0.5](/evidens/datamodeller/matt/mandatkedjan/). All three chains have been recoded under the draft, and the Gothenburg chain has been double-coded by ChatGPT, the same second coder as in the second round. The codes under version 0.4 remain unchanged.
 
-**Version of the delegation order.** The draft requires governing documents to apply in the same period as the actual evidence. Gothenburg's delegation order was coded in the version revised in June 2026. The cited items have been checked against the December 2024 version, which applied during the period, and all were there: the instruction to the director, the principal's budget responsibility for the school area, items 4.1.2, 4.6.11 and 10.1.3, and the routine for reporting delegated decisions. The check was made against a summarising reading of the document, not word for word.
+**Version of the delegation order.** Gothenburg's delegation order was coded in the version revised in June 2026. The cited items have been checked against the December 2024 version, which applied during the period, and all were there. The check was made against a summarising reading of the document, not word for word.
 
-**Changed formal codes**
+### The third double-coding
 
-| Position | 0.4 | 0.5 | Reason |
+| | Same | Alpha, X as category | Alpha, X as missing |
 |---|---|---|---|
-| Gothenburg, administration's mandate in allocation between schools | 1 | 0 | Item 10.1.3 concerns approving the basis for payment within projects the committee has decided. That is implementation, not decision-making power over allocation |
-| Tibro, administration's mandate, initiative and accountability in follow-up | 2 | 1 | The head of schools has delegated power to decide on measures against shortcomings, but the matter concerns quality, so the administration can get at most 1 |
+| Formal codes | 40 of 60 | 0.53 | 0.68 |
+| Actual codes | 46 of 60 | 0.66 | 0.57 |
 
-Under the new rule, the administration gets formal code 1 for its mandate in follow-up in all three municipalities. The difference between Tibro's delegation and Gothenburg's instruction disappears, which was the point: the protocol should measure what is transferred, not how.
+With the same second coder as in round 2, the effect of the rules can be separated from the effect of changing coder. Actual codes rose from 0.43 to 0.66, almost to the threshold. Per dimension, resources (0.85), initiative (0.79), information and capacity (0.69) are above the threshold, mandate (0.49) and accountability (0.39) below. Where both set a code they agreed in 26 of 35 cases. ChatGPT gave the higher code six times and the lower three times, so the systematic difference from round 2 is gone. 2s and 0s make up half of ChatGPT's coded positions, so the scale is in use.
 
-**Changed actual codes in Gothenburg**
+Formal codes fell from 0.69 to 0.53. The fall lies almost entirely in mandate and initiative (0.14 and 0.13). One cause was the draft's example "within frames the committee has set", which ChatGPT read so that the principal's decisions under the Education Act became conditional. That was Claude's wording, and it is now refined. But the disagreement also exposed errors in Claude's own formal codes.
 
-| Position | 0.4 | 0.5 | Reason |
-|---|---|---|---|
-| Committee's resources in allocation between schools | 2 | 1 | The administration chooses what is analysed; that the committee itself directs the analytical work is not shown (control over shared resources) |
-| Committee's resources in follow-up | 2 | 1 | Same reason |
-| Committee's mandate in follow-up | 2 | 1 | The committee follows up, but no decisions on measures are shown in the period. The quality-work guideline was adopted in 2023, outside the period |
+**Adjudication.** Nine formal and five actual codes were changed after ChatGPT:
 
-Four codes rest on direct traces (D3a): the committee's mandate and information in allocation between schools, and the administration's and the principal's mandate there. The rest rest on the operation's own description (D3b) and have at most Medium confidence. The administration's information in follow-up was therefore lowered from High to Medium.
+- *The administration's mandate in allocation between schools* returned to 1. In the recoding, Claude had called item 10.1.3 implementation, but the delegation order itself classifies it as a delegated decision.
+- *The principal's formal mandate in allocation between schools* was lowered to 0. That the budget responsibility for the school area covers reallocation between school units is not stated, and the second coders gave 0 in all three rounds.
+- *The committee's formal mandate in allocation within schools* was lowered to 0. Teaching time between year groups is organisation of teaching (B4), not allocation within a unit.
+- *The committee's formal resources in allocation within schools* got 2 in all three municipalities, under the rule that the committee is responsible for the administration. *The administration's formal resources in follow-up* got 1, since the budget sets aside funds for administration-led interventions.
+- *The committee's initiative in allocation between schools* was raised to 2. The budget states the committee's own prioritisation of per-pupil funding, and the budget's priorities count as direct traces (D3a).
+- *The administration's accountability in allocation within schools* got 1, and *the principal's capacity there, the principal's mandate in follow-up and pupils' mandate* became X. For the principal's mandate, the material shows only the structure the administration is introducing, not the principal's own decisions.
 
-**Code distribution.** Of 39 actual codes, 13 are 2s, 23 are 1s and 3 are 0s. 2s and 0s make up 41 per cent of the coded positions, well above the one-tenth limit. The scale is still in use.
+Claude kept its codes where ChatGPT's quotes were not enough, among them the school closures in December 2025. ChatGPT counted them as the committee's measure in follow-up, but a decision that moves resources is B2 under the decision-type rule.
 
-**Derived measures.** The flags are the same as under version 0.4: the H4 flag in follow-up and the two flags for entrusted responsibility. Authority depth for follow-up is still the administration. Allocation between schools, however, reaches no authority depth at the main threshold:
+### Codes and measures under the draft
+
+**Changes from version 0.4**
+
+| Position | 0.4 | 0.5 |
+|---|---|---|
+| Tibro, administration's formal mandate, initiative and accountability in follow-up | 2 | 1 |
+| Gothenburg, principal's formal mandate and accountability in allocation between schools | 1 | 0 |
+| Gothenburg, committee's formal mandate in allocation within schools | 1 | 0 |
+| All three, committee's formal resources in allocation within schools | X | 2 |
+| Gothenburg, administration's formal resources in follow-up | X | 1 |
+| Gothenburg, committee's actual resources in allocation and in follow-up | 2 | 1 |
+| Gothenburg, committee's actual mandate in follow-up | 2 | 1 |
+| Gothenburg, committee's actual initiative in allocation between schools | 1 | 2 |
+| Gothenburg, administration's actual accountability in allocation within schools | X | 1 |
+| Gothenburg, principal's actual capacity in allocation within schools and mandate in follow-up | 1 | X |
+| Gothenburg, pupils' actual mandate | 0 | X |
+
+With the refined rules, the administration gets formal code 1 for its mandate in follow-up in all three municipalities. The difference in form between Tibro's delegation and Gothenburg's instruction disappears, which was the point.
+
+**Code distribution.** Of 37 actual codes, 14 are 2s, 21 are 1s and 2 are 0s. 2s and 0s make up 43 per cent.
+
+**Derived measures.** The flags are the same: the H4 flag in follow-up and the two flags for entrusted responsibility.
 
 | Decision type | N2 | N3 | N4 | Authority depth |
 |---|---|---|---|---|
-| B2 | 2 2 1 1 | 0 0 2 2 | 1 0 X X | Not reached (two of four: N3, possibly N4) |
-| B3 | 1 X X X | 0 X X X | 2 1 1 X | Not determinable |
-| B5 | 2 1 1 X | 1 2 2 2 | 2 1 1 X | N3 |
+| B2 | 2 2 1 2 | 1 0 2 2 | 0 0 X X | N2 |
+| B3 | 0 X X X | 0 X X X | 2 1 1 X | Not determinable |
+| B5 | 2 1 1 X | 1 2 2 2 | 2 X 1 X | N3 |
 
-Authority over allocation between schools is thus divided. The committee has the mandate and takes the decisions. The administration has the resources, the analysis and the initiative. No level has three of four. That is a different picture from version 0.4, where the committee reached depth. The difference stems entirely from the rule on control over shared resources, which makes visible that the committee decides on material it does not itself direct.
+Allocation between schools reaches depth at the committee: mandate and initiative lie there. But the resources for analysis do not; they lie with the administration, which also takes its own initiatives. An earlier version of the recoding showed no level reaching depth. That conclusion rested on the committee's initiative being 1, and it did not hold up in double-coding. What stands is the picture of a committee that decides and prioritises, but on material the administration directs.
 
-**Testing.** A new package for the third double-coding, with the same second coder as in the second round, follows the draft's rules. All codes under the draft are in `mandatkedjan-huvudmannakedjor-t0-v05.csv`.
+All codes under the draft are in `mandatkedjan-huvudmannakedjor-t0-v05.csv`, and the comparison with ChatGPT in `mandatkedjan-huvudmannakedjor-t0-v05-dubbelkodning.csv`.
 
 ---
 
 ## Next steps
 
-1. **The third double-coding**: ChatGPT codes Gothenburg under the version 0.5 draft, so that the effect of the rules can be separated from the effect of changing coder.
+1. **A fourth round** with the refined rules in the version 0.5 draft, followed by a test with a coder who has not coded the material before.
 2. **Actual evidence for Alingsås and Tibro**: annual reports 2025, committee minutes from 2025–2026, and audit reports. Tibro's 2024 minutes show delegated decisions reported at every meeting and internal control including an annual revision of the allocation model; equivalent minutes within T0 would give actual codes for the committee.
 3. **Independent evidence for Gothenburg**: the Schools Inspectorate's decision after the 2025 provider review.
 
