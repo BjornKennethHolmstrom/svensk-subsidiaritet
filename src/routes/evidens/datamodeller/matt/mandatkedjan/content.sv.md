@@ -594,20 +594,39 @@ Vad skillnaderna består i:
 
 En jämförelse bakåt behöver också göras. Version 0.5 nådde formellt alfa 0,84 i den fjärde omgången, men på Göteborgsmaterialet, som reglerna hade justerats mot. På nytt material och med nya regler blev det 0,61. En del av den tidigare samstämmigheten var sannolikt inlärd på materialet.
 
-**Kandidater till version 0.7:**
+**Var oenigheten uppstår.** Efter en extern granskning undersöktes om indelningen i sökande och regler är för grov. Det är den. Mellan registret och koden finns ett tredje led: kodaren väljer vilka av registrets 494 utdrag som är relevanta för positionen. Tre iakttagelser:
 
-1. **Formell information.** En regel motsvarande den för resurser. Formell I 2 kräver att ett styrdokument ger nivån rätt till bestämd information för beslutstypen, till exempel rapporter eller anmälningar. En allmän uppföljningsstruktur ger 1.
-2. **Formella resurser.** Ankare för vad förfogande är: en egen budgetpost eller namngiven personal för beslutstypen ger 2, och stöd som en annan nivå styr ger 1.
-3. **När belägg räcker för en faktisk kod.** En faktisk kod som inte är X kräver ett utdrag som uppfyller alla fyra villkoren:
-   - registret klassar det som D3a eller D3b
-   - det nämner nivån eller syftar entydigt på den
-   - det gäller beslutstypen
-   - det är daterat till perioden
+- **Kodarna valde olika utdrag.** Av de 24 parvisa faktiska oenigheterna mellan två siffror citerade kodarna samma utdrag i bara 5. Oenigheten uppstod alltså oftast redan när utdragen valdes, inte när de bedömdes.
+- **Registrets omtvistade klassningar spelar roll för de formella koderna, inte för de faktiska.** Där kodarna var oense om en formell kod hade 52 procent av de citerade utdragen en omtvistad klassning, mot 26 procent där de var eniga. För de faktiska koderna var andelarna ungefär lika, 47 respektive 53 procent. Underlaget är litet, så detta är en indikation, inte ett resultat.
+- **Delegationsordningen från 2026 förklarar lite.** Bara fem formella koder hos de tre kodarna bygger på punkter i den. Regeln är ändå fel i princip och skärps (punkt 5 nedan).
 
-   Uppfylls villkoren men pekar utdraget inte mot en bestämd kod, blir det X2. Finns inget sådant utdrag, blir det X1. Det gör gränsen till en kontrollista i stället för ett omdöme.
-4. **Registrets storlek.** Ett register på 494 textställen kräver att kodaren håller mycket i huvudet, och DeepSeek fick det i fyra delar. Registret kan sorteras efter beslutstyp och nivå, utan att något tas bort.
+Beslutet att inte frysa version 0.6 står fast. Diagnosen är däremot bredare än vad det förhandsbestämda beslutet sa: problemet ligger både i reglerna och i hur kodaren hittar rätt i registret.
 
-Version 0.7 prövas på nytt material. Tibros register och oenigheter har nu legat till grund för reglerna och kan inte längre pröva dem.
+**Kandidater till version 0.7** (preciserade efter extern granskning):
+
+1. **Formell information.** 2 = uttrycklig rätt till i huvudsak den information beslutstypen kräver. 1 = rätt till delar av informationen eller villkorad informationsförsörjning. 0 = uttryckligen begränsad på ett sätt som utesluter informationsförsörjningen. X = informationsrätten går inte att fastställa. En allmän uppföljningsstruktur ger 1 bara om det framgår att nivån omfattas av den.
+2. **Formella resurser.** Avgörande är förfoganderätten, inte resursens existens. En egen budgetpost eller namngiven personal räcker inte i sig. 2 = i huvudsak självständigt förfogande, uttryckligen belagt. 1 = begränsat förfogande, eller garanterad tillgång till resurser som en annan nivå styr. 0 = uttryckligen varken förfogande eller tillgång. X = förfoganderätten framgår inte.
+3. **Belägg prövas i två kontroller.**
+   - *Kontroll 1, är utdraget godtagbart?* Rätt beläggstyp, det vill säga D3–D6 för faktiska koder, så att granskningar, statistik och enkäter fortsatt räknas. Rätt nivå och rätt beslutstyp. Utdraget avser perioden, även om dokumentet är senare.
+   - *Kontroll 2, vad visar det?* Om det visar utövande eller bara avsikt och uppdrag, och om det visar närvaro, begränsning eller frånvaro, i vilken omfattning.
+   - Flera utdrag får tillsammans bära en kod, om vart och ett klarar kontroll 1.
+   - X-orsakerna knyts till kontrollerna. X1 = inget utdrag klarar kontroll 1. X2 = utdrag klarar kontroll 1, men kontroll 2 avgör inte koden.
+4. **Kodaren redovisar sitt urval.** För varje position anges vilka utdrag som klarade kontroll 1, innan koden sätts. Då syns om kodarna blir oense när de väljer utdrag, när de bedömer dem eller när de sätter koden.
+5. **Senare styrdokument.** Ett styrdokument från efter perioden ger formell kod för perioden bara om det finns belägg för att bestämmelsen gällde då. Annars blir koden X. Lägre säkerhet räcker inte som lösning.
+6. **Registret i vyer.** Varje kombination av beslutstyp och nivå får en egen vy. Ett utdrag kan finnas i flera vyer med samma ID. Oklassade och omtvistade utdrag samlas i en egen vy. Inget tas bort, och extraherarnas klassning blir inte en förhandsbedömning.
+7. **Kriteriet om X preciseras.** Oenighet om X eller kod är ett regelproblem. Om X1 i stället samlas i samma dimensioner i flera kedjor, är det en gräns för vad dokumentstudier kan visa. Det redovisas som ett resultat: de dimensionerna kräver intervjuer, observation eller spårning av enskilda beslut.
+
+**Plan för version 0.7:**
+
+| Steg | Vad som görs |
+|---|---|
+| 0.7-A | Reglerna skrivs |
+| 0.7-B | Kalibreringstest: omkring 20 positioner, var och en med ett till tre utdrag. Både konstruerade gränsfall, särskilt mellan X och siffra, och verkliga utdrag från Tibros omtvistade positioner. Litet nog för ett meddelande. |
+| 0.7-C | Felsökning på de omtvistade positionerna i Tibro, som utvecklingsmaterial, inte prövning |
+| 0.7-D | Reglerna fryses |
+| 0.7-E | Prövning på en huvudmannakedja som inte har kodats tidigare, troligen Alingsås, med samma tröskel 0,67 |
+
+Tibros register och oenigheter har format reglerna och kan inte längre pröva dem.
 
 ### Noterat för senare
 

@@ -594,20 +594,39 @@ What the differences consist of:
 
 A comparison backwards is also needed. Version 0.5 reached formal alpha 0.84 in the fourth round, but on the Gothenburg material, which the rules had been adjusted to. On new material with new rules it was 0.61. Part of the earlier agreement was probably learned from the material.
 
-**Candidates for version 0.7:**
+**Where disagreement arises.** After an external review, we examined whether the division into search and rules is too coarse. It is. Between the register and the code lies a third step: the coder chooses which of the register's 494 excerpts are relevant to the position. Three observations:
 
-1. **Formal information.** A rule matching the one for resources. Formal I 2 requires a steering document that gives the level a right to specified information for the decision type, such as reports or notifications. A general follow-up structure gives 1.
-2. **Formal resources.** Anchors for what control is: an own budget line or named staff for the decision type gives 2, and support steered by another level gives 1.
-3. **When evidence is enough for an actual code.** An actual code other than X requires an excerpt that meets all four conditions:
-   - the register classes it as D3a or D3b
-   - it names the level or unambiguously refers to it
-   - it concerns the decision type
-   - it is dated to the period
+- **The coders chose different excerpts.** Of the 24 pairwise actual disagreements between two numbers, the coders cited the same excerpt in only 5. Disagreement thus mostly arose when the excerpts were chosen, not when they were judged.
+- **The register's contested classifications matter for the formal codes, not the actual ones.** Where coders disagreed on a formal code, 52 per cent of the cited excerpts had a contested classification, against 26 per cent where they agreed. For the actual codes the shares were about equal, 47 and 53 per cent. The numbers are small, so this is an indication, not a result.
+- **The 2026 delegation order explains little.** Only five formal codes across the three coders rest on items in it. The rule is still wrong in principle and is tightened (point 5 below).
 
-   If the conditions are met but the excerpt does not point to a particular code, the code is X2. If there is no such excerpt, it is X1. This turns the threshold into a checklist instead of a judgement.
-4. **The size of the register.** A register of 494 passages asks the coder to hold a great deal in mind, and DeepSeek received it in four parts. The register can be sorted by decision type and level, without removing anything.
+The decision not to freeze version 0.6 stands. The diagnosis, however, is broader than the decision made in advance said: the problem lies both in the rules and in how the coder finds the right evidence in the register.
 
-Version 0.7 is tested on new material. Tibro's register and disagreements have now shaped the rules and can no longer test them.
+**Candidates for version 0.7** (refined after external review):
+
+1. **Formal information.** 2 = an explicit right to substantially the information the decision type requires. 1 = a right to parts of the information or a conditional supply of information. 0 = explicitly limited in a way that excludes the supply of information. X = the right to information cannot be established. A general follow-up structure gives 1 only if it is clear that the level is covered by it.
+2. **Formal resources.** What decides is the right to control, not the existence of the resource. An own budget line or named staff is not enough in itself. 2 = substantially independent control, explicitly evidenced. 1 = limited control, or guaranteed access to resources steered by another level. 0 = explicitly neither control nor access. X = the right to control is not clear.
+3. **Evidence is tested in two checks.**
+   - *Check 1, is the excerpt admissible?* The right evidence type, that is D3–D6 for actual codes, so that reviews, statistics and surveys still count. The right level and the right decision type. The excerpt concerns the period, even if the document is later.
+   - *Check 2, what does it show?* Whether it shows exercise or only intention and assignment, and whether it shows presence, limitation or absence, and to what extent.
+   - Several excerpts may together carry a code, if each passes check 1.
+   - The X reasons are tied to the checks. X1 = no excerpt passes check 1. X2 = excerpts pass check 1, but check 2 does not settle the code.
+4. **The coder reports their selection.** For each position, the coder states which excerpts passed check 1, before setting the code. This shows whether coders disagree when choosing excerpts, when judging them, or when setting the code.
+5. **Later steering documents.** A steering document from after the period gives a formal code for the period only if there is evidence that the provision applied then. Otherwise the code is X. Lower confidence is not enough as a solution.
+6. **The register in views.** Each combination of decision type and level gets its own view. An excerpt can appear in several views with the same ID. Unclassified and contested excerpts are gathered in a view of their own. Nothing is removed, and the extractors' classification does not become a prior judgement.
+7. **The X criterion is refined.** Disagreement on X versus a code is a rule problem. If X1 instead gathers in the same dimensions across several chains, that is a limit of what document studies can show. It is reported as a result: those dimensions require interviews, observation or tracing of individual decisions.
+
+**Plan for version 0.7:**
+
+| Step | What is done |
+|---|---|
+| 0.7-A | The rules are written |
+| 0.7-B | Calibration test: about 20 positions, each with one to three excerpts. Both constructed borderline cases, especially between X and a number, and real excerpts from Tibro's contested positions. Small enough for one message. |
+| 0.7-C | Troubleshooting on Tibro's contested positions, as development material, not as a test |
+| 0.7-D | The rules are frozen |
+| 0.7-E | Test on a provider chain not coded before, probably Alingsås, with the same threshold of 0.67 |
+
+Tibro's register and disagreements have shaped the rules and can no longer test them.
 
 ### Noted for later
 
