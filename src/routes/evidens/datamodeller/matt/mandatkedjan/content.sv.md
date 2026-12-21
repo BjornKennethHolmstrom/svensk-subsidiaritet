@@ -677,6 +677,76 @@ Extraktionsinstruktionen har fått två tillägg sedan Tibro:
 
 Båda tilläggen följer av kalibreringen och av täckningsjämförelsen.
 
+**0.7-E, extraktion.** Tre extraherare, Claude, ChatGPT och DeepSeek, letade självständigt efter belägg i underlaget om Alingsås grundskola, med 101 sidor. Underlaget bestod av:
+
+- delegationsordningen från mars 2025
+- tio nämndprotokoll
+- intern kontroll, årsbokslutet och huvudmannens verksamhetsuppföljning
+- två sidor ur kommunens budget
+- en sammanställning av listrubrikerna i protokollens avsnitt om delegationsbeslut och anmälningar
+
+Nämndens egen budget för 2025 saknades. Claudes register frystes med kontrollsumma innan de andras lästes.
+
+| | Claude | ChatGPT | DeepSeek |
+|---|---|---|---|
+| Rader | 121 | 800 | 243 |
+| Citat som inte var ordagranna | 0 | 0 | 6 |
+| Textställen | 121 | 666 | 240 |
+| Textställen som bara den hittade | 9 | 445 | 49 |
+
+Alla DeepSeeks sex citat gick att återföra till rätt textställe. Fem var delvis omformulerade, och ett stod på en annan sida. Mönstret är detsamma som i Tibro. 503 av 734 textställen hittades av bara en extraherare, och överlappet mellan två extraherare var lågt (Jaccard 0,15–0,25). De två tilläggen till extraktionsinstruktionen ändrade inte det.
+
+**0.7-E, gemensamt register.** Raderna fördes samman till 734 textställen. Textställen som bara skilde sig i avstavning räknades som ett. Motstridiga uppfattningar finns kvar:
+
+- 65 textställen har två eller fler beläggstyper.
+- 94 har flera beslutstyper.
+- 139 knyts till flera nivåer.
+- 27 har någon markerat som osäkra i relevans.
+
+Registret finns i filen `mandatkedjan-v07-register-alingsas-2025.csv`.
+
+**0.7-E, kodning från registret.** Claude, ChatGPT och DeepSeek kodade de 60 positionerna. För varje position angav de vilka utdrag som klarar kontroll 1. Claudes kodning frystes med kontrollsumma innan paketet skickades ut. Efteråt visade det sig att fyra av Claudes hänvisningar pekade på fel utdrag, eftersom registret hade numrerats om. De rättades innan paketet skickades. En kod ändrades, B3 N2 I faktisk från X2 till X1. Kodningarna och de valda utdragen finns i filen `mandatkedjan-v07-alingsas-2025-dubbelkodning.csv`.
+
+**0.7-E, jämförelse.** Krippendorffs alfa, nominal, med X som kategori:
+
+| | Alla tre | Claude–ChatGPT | Claude–DeepSeek | ChatGPT–DeepSeek |
+|---|---|---|---|---|
+| Formella koder | 0,50 | 0,76 | 0,37 | 0,36 |
+| Faktiska koder | 0,46 | 0,69 | 0,28 | 0,38 |
+
+Utan elevnivån (54 positioner) blir alfa för alla tre 0,42 för formella och 0,36 för faktiska koder.
+
+| Antal X av 60 | Claude | ChatGPT | DeepSeek |
+|---|---|---|---|
+| Formella koder | 14 | 9 | 2 |
+| Faktiska koder | 25 | 16 | 8 |
+
+Vad skillnaderna består i:
+
+- **En kodare avviker mest.** DeepSeek är ensam om sin kod i 18 av 28 formella och 17 av 29 faktiska oenigheter. Den gav sällan X, och dess två formella X hade en orsak som inte finns i reglerna. Två exempel:
+  - Den gav rektor formellt mandat för fördelningen mellan enheter, med hänvisning till beslut om mottagande av enskilda elever.
+  - Den gav nämnden formellt mandat inom enheterna, med hänvisning till förbudet att delegera beslut om mål och inriktning.
+
+  Claude och ChatGPT når tröskeln parvis. Men det paret är valt efter utfallet och kan inte frysa versionen. Dessutom finns två förbehåll. Claude hade satt Alingsås formella koder tidigare och skrev kodningspaketet. Kalibreringen förutsade inte heller detta: där hade DeepSeek rätt i alla tolv konstruerade fall och låg närmast ChatGPT i Tibrofallen.
+- **Formell information och formella resurser fungerar fortfarande inte.** För alla tre är alfa −0,02 för information och −0,09 för resurser. Mellan Claude och ChatGPT är det 0,46 och 0,28. I Tibro var det 0,33 och 0,07. De preciserade reglerna F10 och F11 löste alltså inte problemet på nytt material.
+- **Formell kapacitet skiljer inte mellan positioner.** Alla tre gav formell K 1 i åtta av nio positioner, eftersom lagen kräver kvalitetsarbete på alla nivåer. Enigheten är hög, men den kodade variabeln säger nästan ingenting om kedjan.
+- **X mot en siffra uppstår när utdragen väljs.** Två kodare som gav samma siffra för en faktisk kod hade minst ett gemensamt utdrag i 54 av 89 fall. Om de gav olika siffror var det 12 av 23. Om den ena gav X och den andra en siffra var det bara 4 av 38. Den som gav X hade alltså nästan aldrig valt det utdrag som den andra byggde på. Oenighet mellan två siffror uppstår i ungefär hälften av fallen i bedömningen av samma utdrag.
+- **Kodarna valde olika utdrag också när de var eniga.** Över alla positioner var överlappet i valda utdrag lågt (Jaccard i medel 0,07–0,15). Koden verkar ofta sättas utifrån en helhetsbild av registret, och de redovisade utdragen illustrerar snarare än avgör. Kontroll 1 styr alltså inte urvalet som det var tänkt.
+
+**X1 och gränsen för dokumentstudier.** Alla tre gav X1 för alla sex faktiska koder på elevnivån, precis som i Tibro. Utöver det samlas X1 bara hos Claude och ChatGPT, och då för rektors roll i fördelningen mellan enheter (B2 N4). Den positionen saknar snarare innehåll än belägg. Som bestämdes i förväg redovisas elevnivån därför som en gräns för dokumentstudier. Elevernas kollektiva inflytande gick inte att belägga med den här sortens dokument i någon av de två kommunerna.
+
+**0.7-F, beslut.** Tröskeln nåddes inte. Version 0.7 fryses inte slutligt, och version 0.5 är fortfarande den senast frysta. Alingsås faktiska koder fastställs inte.
+
+Efter två kommuner och två regelversioner kvarstår samma tre svagheter. Två av dem gäller reglerna: formell information och formella resurser, och gränsen mellan X och en siffra. Den tredje gäller hur kodaren väljer utdrag ur registret. Enligt avsnittet *Vad som skulle visa att protokollet inte fungerar* ska kodboken skrivas om för dimensioner under 0,67.
+
+**Kandidater till nästa steg** (inte beslutade):
+
+1. **Formell information och formella resurser läses ut ur en fast mall i stället för att kodas.** Mallen anger vad lagen ger varje nivå och kompletteras bara med uttryckliga lokala beslut. Det andra alternativet är att ta bort dimensionerna ur den formella profilen. Två regelversioner har inte gjort dem kodbara.
+2. **Formell kapacitet ersätts med en enda fråga:** är en analysfunktion uttryckligen inrättad för nivån och beslutstypen? Annars tas den bort som kodad variabel.
+3. **Urvalet skiljs från bedömningen.** Alla kodare får samma avgränsade urval av utdrag per position och prövar bara kontroll 2 och koden. Då går bedömningen att pröva för sig. Urvalet blir i stället ett eget steg, med en egen redovisad felkälla.
+
+Prövningen mäter reglerna och kodarna tillsammans. När kodarna är språkmodeller går det inte helt att skilja regler som är svåra att följa från en kodare som inte följer dem.
+
 ### Noterat för senare
 
 Kunskapsberoende som eget mått väntar tills resurser, information och kapacitet har blivit stabilare.
@@ -707,7 +777,7 @@ Kunskapsberoende som eget mått väntar tills resurser, information och kapacite
 
 ## Ändringslogg
 
-**Version 0.7 (fryst för prövning 21 december 2026).** Efter Tibroprövningen och ett kalibreringstest: två kontroller av varje utdrag, X-orsaker knutna till kontrollerna, regler för formell information och formella resurser, styrdokument från efter perioden ger X, krav på belägg för begränsning, och regler för planer, protokoll och andra verksamheter i kontroll 1.
+**Version 0.7 (prövad 21 december 2026, inte slutligt fryst).** Kodningen från registret i Alingsås nådde alfa 0,50 för formella och 0,46 för faktiska koder, under tröskeln 0,67. Efter Tibroprövningen och ett kalibreringstest: två kontroller av varje utdrag, X-orsaker knutna till kontrollerna, regler för formell information och formella resurser, styrdokument från efter perioden ger X, krav på belägg för begränsning, och regler för planer, protokoll och andra verksamheter i kontroll 1.
 
 **Version 0.6 (prövad 21 december 2026, inte fryst).** Kodningen från registret nådde alfa 0,61 för formella och 0,49 för faktiska koder, under tröskeln 0,67. Efter den oberoende kontrollen av version 0.5 och extern granskning: kodning i två steg med gemensamt beläggsregister, X med orsak i stället för regeln att X är det normala, formellt ansvar bedömt för sig, åtskillnad mellan uppföljning av ett beslut och beslut om uppföljning, formella resurser kräver förfogande, formell nolla kräver belägg, och auktoritetsdjup med belagd och möjlig gräns.
 

@@ -306,8 +306,8 @@ Alla koder enligt version 0.5 finns i `mandatkedjan-huvudmannakedjor-t0-v05.csv`
 
 ## Nästa steg
 
-1. **Version 0.7 och prövning på nytt material.** Version 0.6 prövades på Tibro, kalenderåret 2025, och nådde inte tröskeln (se [protokollet](/evidens/datamodeller/matt/mandatkedjan/)). Tibros faktiska koder är därför fortfarande inte fastställda. Reglerna för formella resurser och information, och för när belägg räcker för en faktisk kod, skrivs om och prövas på material som inte har använts tidigare.
-2. **Faktiska underlag för Alingsås**: verksamhetsberättelse eller årsredovisning 2025, nämndprotokoll och revisionsrapporter.
+1. **Faktiska koder väntar på en regelversion som håller.** Version 0.6 prövades på Tibro och version 0.7 på Alingsås, båda för kalenderåret 2025. Ingen av dem nådde tröskeln (se [protokollet](/evidens/datamodeller/matt/mandatkedjan/)). Tibros och Alingsås faktiska koder är därför inte fastställda. Formell information och formella resurser har inte gått att koda samstämmigt i någon av de två prövningarna.
+2. **Faktiska underlag för Alingsås** finns nu för 2025: nämndprotokoll, årsbokslut, intern kontroll och huvudmannens verksamhetsuppföljning. De användes i prövningen av version 0.7. Nämndens egen budget för 2025 saknas fortfarande.
 3. **Ett oberoende belägg för Göteborg**: Skolinspektionens beslut efter huvudmannagranskningen 2025.
 
 Alla koder finns i kodfilen `mandatkedjan-huvudmannakedjor-t0.csv`. Förkortningar i fälten för belägg:

@@ -677,6 +677,76 @@ The extraction instruction has two additions since Tibro:
 
 Both additions follow from the calibration and the coverage comparison.
 
+**0.7-E, extraction.** Three extractors, Claude, ChatGPT and DeepSeek, independently searched the material on Alingsås compulsory schools for evidence, 101 pages in all. The material consisted of:
+
+- the delegation order from March 2025
+- ten committee minutes
+- internal control, the annual accounts and the provider's follow-up of activities
+- two pages from the municipal budget
+- a compilation of the list headings in the minutes' sections on delegation decisions and notifications
+
+The committee's own budget for 2025 was missing. Claude's register was frozen with a checksum before the others were read.
+
+| | Claude | ChatGPT | DeepSeek |
+|---|---|---|---|
+| Rows | 121 | 800 | 243 |
+| Quotes that were not verbatim | 0 | 0 | 6 |
+| Passages | 121 | 666 | 240 |
+| Passages only it found | 9 | 445 | 49 |
+
+All six of DeepSeek's quotes could be traced to the right passage. Five were partly reworded, and one was on another page. The pattern is the same as in Tibro. 503 of 734 passages were found by only one extractor, and the overlap between two extractors was low (Jaccard 0.15–0.25). The two additions to the extraction instruction did not change this.
+
+**0.7-E, shared register.** The rows were merged into 734 passages. Passages that differed only in hyphenation were counted as one. Conflicting views remain:
+
+- 65 passages have two or more evidence types.
+- 94 have several decision types.
+- 139 are linked to several levels.
+- 27 have been marked by someone as uncertain in relevance.
+
+The register is in the file `mandatkedjan-v07-register-alingsas-2025.csv`.
+
+**0.7-E, coding from the register.** Claude, ChatGPT and DeepSeek coded the 60 positions. For each position they stated which excerpts pass check 1. Claude's coding was frozen with a checksum before the package was sent out. Afterwards it turned out that four of Claude's references pointed to the wrong excerpts, because the register had been renumbered. They were corrected before the package was sent. One code changed: B3 N2 I actual, from X2 to X1. The codings and the selected excerpts are in the file `mandatkedjan-v07-alingsas-2025-dubbelkodning.csv`.
+
+**0.7-E, comparison.** Krippendorff's alpha, nominal, with X as a category:
+
+| | All three | Claude–ChatGPT | Claude–DeepSeek | ChatGPT–DeepSeek |
+|---|---|---|---|---|
+| Formal codes | 0.50 | 0.76 | 0.37 | 0.36 |
+| Actual codes | 0.46 | 0.69 | 0.28 | 0.38 |
+
+Without the pupil level (54 positions), alpha for all three is 0.42 for formal and 0.36 for actual codes.
+
+| Number of X out of 60 | Claude | ChatGPT | DeepSeek |
+|---|---|---|---|
+| Formal codes | 14 | 9 | 2 |
+| Actual codes | 25 | 16 | 8 |
+
+What the differences consist of:
+
+- **One coder departs most.** DeepSeek is alone with its code in 18 of 28 formal and 17 of 29 actual disagreements. It rarely gave X, and its two formal X had a reason that is not in the rules. Two examples:
+  - It gave the principal a formal mandate for allocation between units, citing decisions on admitting individual pupils.
+  - It gave the committee a formal mandate within units, citing the ban on delegating decisions on goals and direction.
+
+  Claude and ChatGPT reach the threshold as a pair. But that pair was chosen after the outcome and cannot freeze the version. There are also two caveats. Claude had set Alingsås's formal codes earlier and wrote the coding package. Nor did the calibration predict this: there DeepSeek was right in all twelve constructed cases and closest to ChatGPT in the Tibro cases.
+- **Formal information and formal resources still do not work.** For all three, alpha is −0.02 for information and −0.09 for resources. Between Claude and ChatGPT it is 0.46 and 0.28. In Tibro it was 0.33 and 0.07. The sharpened rules F10 and F11 thus did not solve the problem on new material.
+- **Formal capacity does not distinguish between positions.** All three gave formal K 1 in eight of nine positions, because the law requires quality work at every level. Agreement is high, but the coded variable says almost nothing about the chain.
+- **X against a number arises when the excerpts are selected.** Two coders who gave the same number for an actual code had at least one excerpt in common in 54 of 89 cases. If they gave different numbers, it was 12 of 23. If one gave X and the other a number, it was only 4 of 38. The coder who gave X had thus almost never selected the excerpt the other relied on. Disagreement between two numbers arises in about half the cases in the judgement of the same excerpt.
+- **The coders selected different excerpts even when they agreed.** Across all positions, the overlap in selected excerpts was low (mean Jaccard 0.07–0.15). The code often seems to be set from an overall picture of the register, and the reported excerpts illustrate rather than decide. Check 1 thus does not steer the selection as intended.
+
+**X1 and the limit of document studies.** All three gave X1 for all six actual codes at the pupil level, just as in Tibro. Beyond that, X1 gathers only for Claude and ChatGPT, and then for the principal's role in allocation between units (B2 N4). That position lacks content rather than evidence. As decided in advance, the pupil level is therefore reported as a limit of document studies. Pupils' collective influence could not be evidenced with this kind of document in either of the two municipalities.
+
+**0.7-F, decision.** The threshold was not reached. Version 0.7 is not finally frozen, and version 0.5 is still the most recently frozen. Alingsås's actual codes are not established.
+
+After two municipalities and two rule versions, the same three weaknesses remain. Two of them concern the rules: formal information and formal resources, and the boundary between X and a number. The third concerns how the coder selects excerpts from the register. Under *What would show the protocol does not work*, the codebook is to be rewritten for dimensions below 0.67.
+
+**Candidates for the next step** (not decided):
+
+1. **Formal information and formal resources are read from a fixed template instead of being coded.** The template states what the law gives each level and is supplemented only by explicit local decisions. The other option is to remove the dimensions from the formal profile. Two rule versions have not made them codable.
+2. **Formal capacity is replaced by a single question:** has an analysis function been explicitly set up for the level and decision type? Otherwise it is removed as a coded variable.
+3. **Selection is separated from judgement.** All coders get the same delimited selection of excerpts per position and test only check 2 and the code. The judgement can then be tested on its own. Selection instead becomes a separate step, with its own reported source of error.
+
+The test measures the rules and the coders together. When the coders are language models, rules that are hard to follow cannot be fully told apart from a coder that does not follow them.
+
 ### Noted for later
 
 Knowledge dependence as a measure of its own waits until resources, information and capacity have become more stable.
@@ -707,7 +777,7 @@ Knowledge dependence as a measure of its own waits until resources, information 
 
 ## Changelog
 
-**Version 0.7 (frozen for testing 21 December 2026).** After the Tibro test and a calibration test: two checks of every excerpt, X reasons tied to the checks, rules for formal information and formal resources, steering documents from after the period give X, evidence required for limitation, and rules for plans, minutes and other activities in check 1.
+**Version 0.7 (tested 21 December 2026, not finally frozen).** Coding from the register in Alingsås reached alpha 0.50 for formal and 0.46 for actual codes, below the threshold of 0.67. After the Tibro test and a calibration test: two checks of every excerpt, X reasons tied to the checks, rules for formal information and formal resources, steering documents from after the period give X, evidence required for limitation, and rules for plans, minutes and other activities in check 1.
 
 **Version 0.6 (tested 21 December 2026, not frozen).** Coding from the register reached alpha 0.61 for formal and 0.49 for actual codes, below the 0.67 threshold. After the independent check of version 0.5 and external review: two-step coding with a shared evidence register, X with a reason instead of the rule that X is normal, formal accountability judged on its own, a distinction between follow-up of a decision and decisions on follow-up, formal resources require control, a formal zero requires evidence, and authority depth with evidenced and possible bounds.
 

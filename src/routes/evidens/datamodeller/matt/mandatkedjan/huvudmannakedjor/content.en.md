@@ -306,8 +306,8 @@ All codes under version 0.5 are in `mandatkedjan-huvudmannakedjor-t0-v05.csv`, a
 
 ## Next steps
 
-1. **Version 0.7 and testing on new material.** Version 0.6 was tested on Tibro, calendar year 2025, and did not reach the threshold (see [the protocol](/evidens/datamodeller/matt/mandatkedjan/)). Tibro's actual codes are therefore still not settled. The rules for formal resources and information, and for when evidence is enough for an actual code, are being rewritten and will be tested on material not used before.
-2. **Actual evidence for Alingsås**: annual report 2025, committee minutes and audit reports.
+1. **Actual codes await a rule version that holds.** Version 0.6 was tested on Tibro and version 0.7 on Alingsås, both for calendar year 2025. Neither reached the threshold (see [the protocol](/evidens/datamodeller/matt/mandatkedjan/)). Tibro's and Alingsås's actual codes are therefore not settled. Formal information and formal resources have not been coded consistently in either of the two tests.
+2. **Actual evidence for Alingsås** now exists for 2025: committee minutes, annual accounts, internal control and the provider's follow-up of activities. It was used in the test of version 0.7. The committee's own budget for 2025 is still missing.
 3. **Independent evidence for Gothenburg**: the Schools Inspectorate's decision after the 2025 provider review.
 
 All codes are in the coding file `mandatkedjan-huvudmannakedjor-t0.csv`. Abbreviations in the evidence fields:
