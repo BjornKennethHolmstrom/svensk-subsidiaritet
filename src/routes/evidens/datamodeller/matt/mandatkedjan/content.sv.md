@@ -2,7 +2,7 @@
 
 ## Protokoll och kodbok för att kartlägga mandat i flera led
 
-**Status: version 0.5, fryst 21 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 användes när den första tillämpningen kodades om och i [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 bygger på huvudmannakedjorna, fem dubbelkodningar och extern granskning. Kodboken nedan är skriven för version 0.4; avsnittet *Version 0.5: ändringar mot version 0.4* gäller före den där de skiljer sig. Version 0.6 är fryst för prövning och beskrivs längre ned. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
+**Status: version 0.5, fryst 21 december 2026.** Version 0.3 användes i [metodpiloten](/evidens/datamodeller/matt/mandatkedjan/pilot/) och i [den första tillämpningen](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 användes när den första tillämpningen kodades om och i [huvudmannakedjorna](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 bygger på huvudmannakedjorna, fem dubbelkodningar och extern granskning. Kodboken nedan är skriven för version 0.4; avsnittet *Version 0.5: ändringar mot version 0.4* gäller före den där de skiljer sig. Version 0.6 prövades i december 2026 men frystes inte; den beskrivs längre ned. Ett fryst protokoll får inte ändras under en pågående kodning. Ändringar görs i en ny version, och varje kodning anger vilken version den följde.
 
 ---
 
@@ -459,7 +459,7 @@ Om punkt 4 visar sig fungera kan *kunskapsberoende* bli ett eget härlett mått:
 
 ## Version 0.6
 
-**Status: fryst för prövning 21 december 2026.** Version 0.5 gäller tills version 0.6 har prövats och frysts slutligt. Utkastet bygger på den oberoende kontrollen av version 0.5 och på en extern granskning. Det skiljer tre uppgifter som hittills har blandats ihop i kodningen: att hitta belägg, att bedöma belägg och att mäta institutionella förhållanden. Dimensionerna och kodskalan är oförändrade.
+**Status: prövad 21 december 2026, inte fryst.** Kodningen från det gemensamma registret nådde inte tröskeln, och version 0.5 gäller fortfarande. Se *Prövningens gång* nedan. Utkastet bygger på den oberoende kontrollen av version 0.5 och på en extern granskning. Det skiljer tre uppgifter som hittills har blandats ihop i kodningen: att hitta belägg, att bedöma belägg och att mäta institutionella förhållanden. Dimensionerna och kodskalan är oförändrade.
 
 ### 1. Kodning i två steg
 
@@ -570,7 +570,44 @@ Två iakttagelser:
 
 **0.6-C, gemensamt register.** Raderna fördes samman till 494 textställen. Motstridiga uppfattningar finns kvar: 48 textställen har två eller fler beläggstyper, 36 har flera beslutstyper och 51 knyts till flera nivåer. 23 har någon markerat som osäkra i relevans. Registret finns i filen `mandatkedjan-v06-register-tibro-2025.csv`, med uppgift om vem som hittade varje textställe.
 
-**0.6-D, kodning från registret, pågår.** Kodarna får registret utan uppgift om vem som hittade vad, och utan extraherarnas beskrivningar av handlingarna. Claudes kodning frystes med kontrollsumma innan paketet skickades ut. Av de faktiska koderna är 30 av 60 X: 14 där belägg saknas (X1) och 16 där belägg finns men inte räcker (X2). Det ligger precis på gränsen för när dokumentunderlaget inte räcker. Jämförelsen redovisas när andrakodningarna har kommit in.
+**0.6-D, kodning från registret.** Kodarna fick registret utan uppgift om vem som hittade vad, och utan extraherarnas beskrivningar av handlingarna. Claude, ChatGPT och DeepSeek kodade de 60 positionerna. Claudes kodning frystes med kontrollsumma innan paketet skickades ut. Kodningarna finns i filen `mandatkedjan-v06-tibro-2025-dubbelkodning.csv`.
+
+**0.6-E, jämförelse.** Krippendorffs alfa, nominal, med X som kategori:
+
+| | Alla tre | Claude–ChatGPT | Claude–DeepSeek | ChatGPT–DeepSeek |
+|---|---|---|---|---|
+| Formella koder | 0,61 | 0,65 | 0,57 | 0,60 |
+| Faktiska koder | 0,49 | 0,67 | 0,36 | 0,44 |
+
+| Andel X bland de faktiska koderna | Claude | ChatGPT | DeepSeek |
+|---|---|---|---|
+| | 30 av 60 | 25 av 60 | 12 av 60 |
+
+Vad skillnaderna består i:
+
+- **Formella koder.** Oenigheten samlas i två dimensioner: resurser (alfa 0,07) och information (0,33). Utan dem är alfa 0,80. Regeln om formella resurser (punkt 5) är ny och tillämpades på tre sätt. Ingen regel säger vad som ger formell information utöver nämndens rätt att få delegationsbeslut anmälda.
+- **Faktiska koder.** 40 av 64 parvisa oenigheter gäller om underlaget räcker för en kod alls, alltså X mot en siffra. Bara 23 gäller skillnaden mellan 1 och 2. Gränsen för när belägg räcker är inte stabil. DeepSeek gav X för 12 positioner i den här omgången. I den oberoende kontrollen av version 0.5 gav den X betydligt oftare än de andra. När regeln om att X är det normala ersattes av en regel om att söka aktivt, flyttade sig gränsen. Den låg inte fast.
+- **Regelföljning förklarar inte resultatet.** 18 av DeepSeeks faktiska koder bygger bara på styrdokument, och 2 av Claudes bygger bara på beskrivningar av 2024. Reglerna gör båda delarna till X. Med de koderna satta till X blir alfa för de faktiska koderna 0,46, alltså inte högre. Avvikelserna sitter i bedömningen av vad som räcker, inte bara i hur noga reglerna följdes.
+- **X-orsaken skiljer sig också.** När alla tre gav X angav de samma orsak i 5 av 11 fall. Skillnaden mellan X1 (belägg saknas) och X2 (belägg räcker inte) beror på vad kodaren räknade som relevant.
+
+**0.6-G, beslut.** Tröskeln nåddes inte, varken för formella eller faktiska koder. Enligt det som bestämdes i förväg ligger problemet då i reglerna, inte i sökandet. Version 0.6 fryses därför inte, och version 0.5 gäller fortfarande. Steg F, hela arbetsgången, görs inte. Det går inte att pröva sökandet förrän reglerna fungerar.
+
+En jämförelse bakåt behöver också göras. Version 0.5 nådde formellt alfa 0,84 i den fjärde omgången, men på Göteborgsmaterialet, som reglerna hade justerats mot. På nytt material och med nya regler blev det 0,61. En del av den tidigare samstämmigheten var sannolikt inlärd på materialet.
+
+**Kandidater till version 0.7:**
+
+1. **Formell information.** En regel motsvarande den för resurser. Formell I 2 kräver att ett styrdokument ger nivån rätt till bestämd information för beslutstypen, till exempel rapporter eller anmälningar. En allmän uppföljningsstruktur ger 1.
+2. **Formella resurser.** Ankare för vad förfogande är: en egen budgetpost eller namngiven personal för beslutstypen ger 2, och stöd som en annan nivå styr ger 1.
+3. **När belägg räcker för en faktisk kod.** En faktisk kod som inte är X kräver ett utdrag som uppfyller alla fyra villkoren:
+   - registret klassar det som D3a eller D3b
+   - det nämner nivån eller syftar entydigt på den
+   - det gäller beslutstypen
+   - det är daterat till perioden
+
+   Uppfylls villkoren men pekar utdraget inte mot en bestämd kod, blir det X2. Finns inget sådant utdrag, blir det X1. Det gör gränsen till en kontrollista i stället för ett omdöme.
+4. **Registrets storlek.** Ett register på 494 textställen kräver att kodaren håller mycket i huvudet, och DeepSeek fick det i fyra delar. Registret kan sorteras efter beslutstyp och nivå, utan att något tas bort.
+
+Version 0.7 prövas på nytt material. Tibros register och oenigheter har nu legat till grund för reglerna och kan inte längre pröva dem.
 
 ### Noterat för senare
 
@@ -602,7 +639,7 @@ Kunskapsberoende som eget mått väntar tills resurser, information och kapacite
 
 ## Ändringslogg
 
-**Version 0.6 (fryst för prövning 21 december 2026).** Efter den oberoende kontrollen av version 0.5 och extern granskning: kodning i två steg med gemensamt beläggsregister, X med orsak i stället för regeln att X är det normala, formellt ansvar bedömt för sig, åtskillnad mellan uppföljning av ett beslut och beslut om uppföljning, formella resurser kräver förfogande, formell nolla kräver belägg, och auktoritetsdjup med belagd och möjlig gräns.
+**Version 0.6 (prövad 21 december 2026, inte fryst).** Kodningen från registret nådde alfa 0,61 för formella och 0,49 för faktiska koder, under tröskeln 0,67. Efter den oberoende kontrollen av version 0.5 och extern granskning: kodning i två steg med gemensamt beläggsregister, X med orsak i stället för regeln att X är det normala, formellt ansvar bedömt för sig, åtskillnad mellan uppföljning av ett beslut och beslut om uppföljning, formella resurser kräver förfogande, formell nolla kräver belägg, och auktoritetsdjup med belagd och möjlig gräns.
 
 **Version 0.5 (fryst 21 december 2026).** Efter huvudmannakedjorna, deras dubbelkodningar och extern granskning: formellt mandat efter handlingsutrymme, deluppgifter inom B5, D3 delat i direkta spår och egen beskrivning, dimensionsvisa krav för faktiskt utövande, citat och motivering för varje faktisk kod, kontroll över gemensamma resurser, tidsmässig överensstämmelse och redovisning av kodernas fördelning. Efter den tredje och fjärde dubbelkodningen: preciserad gräns för villkorad beslutanderätt, nämndens formella resurser, skolchefens formella initiativ, timfördelningen som B4, och regler om struktur och beslutstyp.
 

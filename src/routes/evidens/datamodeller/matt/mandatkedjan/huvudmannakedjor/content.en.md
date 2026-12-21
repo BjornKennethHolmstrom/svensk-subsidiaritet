@@ -306,7 +306,7 @@ All codes under version 0.5 are in `mandatkedjan-huvudmannakedjor-t0-v05.csv`, a
 
 ## Next steps
 
-1. **Testing version 0.6 on new material.** The Gothenburg material has been used in five rounds and has become development material for the protocol. The next test is on Tibro, calendar year 2025, with two-step coding under [version 0.6](/evidens/datamodeller/matt/mandatkedjan/). The extraction and the shared register are done, and coding from the register is under way.
+1. **Version 0.7 and testing on new material.** Version 0.6 was tested on Tibro, calendar year 2025, and did not reach the threshold (see [the protocol](/evidens/datamodeller/matt/mandatkedjan/)). Tibro's actual codes are therefore still not settled. The rules for formal resources and information, and for when evidence is enough for an actual code, are being rewritten and will be tested on material not used before.
 2. **Actual evidence for Alingsås**: annual report 2025, committee minutes and audit reports.
 3. **Independent evidence for Gothenburg**: the Schools Inspectorate's decision after the 2025 provider review.
 

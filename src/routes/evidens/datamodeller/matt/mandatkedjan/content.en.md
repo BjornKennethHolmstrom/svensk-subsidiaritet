@@ -2,7 +2,7 @@
 
 ## Protocol and codebook for mapping mandates across levels
 
-**Status: version 0.5, frozen 21 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 was used when the first application was recoded and in the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 builds on the provider chains, five double-codings and external review. The codebook below is written for version 0.4; the section *Version 0.5: changes from version 0.4* takes precedence where they differ. Version 0.6 is frozen for testing and described further down. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
+**Status: version 0.5, frozen 21 December 2026.** Version 0.3 was used in the [method pilot](/evidens/datamodeller/matt/mandatkedjan/pilot/) and in the [first application](/evidens/datamodeller/matt/mandatkedjan/tillampning-1/). Version 0.4 was used when the first application was recoded and in the [provider chains](/evidens/datamodeller/matt/mandatkedjan/huvudmannakedjor/). Version 0.5 builds on the provider chains, five double-codings and external review. The codebook below is written for version 0.4; the section *Version 0.5: changes from version 0.4* takes precedence where they differ. Version 0.6 was tested in December 2026 but not frozen; it is described further down. A frozen protocol may not be changed during an ongoing coding. Changes are made in a new version, and every coding states which version it followed.
 
 ---
 
@@ -459,7 +459,7 @@ If point 4 works, *knowledge dependence* could become a derived measure of its o
 
 ## Version 0.6
 
-**Status: frozen for testing 21 December 2026.** Version 0.5 applies until version 0.6 has been tested and finally frozen. The draft builds on the independent check of version 0.5 and on an external review. It separates three tasks that have so far been mixed up in the coding: finding evidence, judging evidence, and measuring institutional conditions. The dimensions and the code scale are unchanged.
+**Status: tested 21 December 2026, not frozen.** Coding from the shared register did not reach the threshold, and version 0.5 still applies. See *Progress of the test* below. The draft builds on the independent check of version 0.5 and on an external review. It separates three tasks that have so far been mixed up in the coding: finding evidence, judging evidence, and measuring institutional conditions. The dimensions and the code scale are unchanged.
 
 ### 1. Two-step coding
 
@@ -570,7 +570,44 @@ Two observations:
 
 **0.6-C, shared register.** The rows were merged into 494 passages. Conflicting readings are kept: 48 passages have two or more evidence types, 36 have several decision types and 51 are linked to several levels. 23 have been marked by someone as of uncertain relevance. The register is in the file `mandatkedjan-v06-register-tibro-2025.csv`, with who found each passage.
 
-**0.6-D, coding from the register, under way.** Coders receive the register without information on who found what, and without the extractors' descriptions of the actions. Claude's coding was frozen with a checksum before the package was sent out. Of the actual codes, 30 of 60 are X: 14 where evidence is missing (X1) and 16 where evidence exists but is not enough (X2). That is exactly at the limit for when the documentary material is not enough. The comparison will be reported when the second codings are in.
+**0.6-D, coding from the register.** Coders received the register without information on who found what, and without the extractors' descriptions of the actions. Claude, ChatGPT and DeepSeek coded the 60 positions. Claude's coding was frozen with a checksum before the package was sent out. The codings are in the file `mandatkedjan-v06-tibro-2025-dubbelkodning.csv`.
+
+**0.6-E, comparison.** Krippendorff's alpha, nominal, with X as a category:
+
+| | All three | Claude–ChatGPT | Claude–DeepSeek | ChatGPT–DeepSeek |
+|---|---|---|---|---|
+| Formal codes | 0.61 | 0.65 | 0.57 | 0.60 |
+| Actual codes | 0.49 | 0.67 | 0.36 | 0.44 |
+
+| Share of X among the actual codes | Claude | ChatGPT | DeepSeek |
+|---|---|---|---|
+| | 30 of 60 | 25 of 60 | 12 of 60 |
+
+What the differences consist of:
+
+- **Formal codes.** Disagreement is concentrated in two dimensions: resources (alpha 0.07) and information (0.33). Without them alpha is 0.80. The rule on formal resources (point 5) is new and was applied in three ways. No rule says what gives formal information beyond the committee's right to have delegated decisions reported.
+- **Actual codes.** 40 of 64 pairwise disagreements concern whether the material is enough for a code at all, that is X against a number. Only 23 concern the difference between 1 and 2. The threshold for when evidence is enough is not stable. DeepSeek gave X for 12 positions in this round. In the independent check of version 0.5 it gave X considerably more often than the others. When the rule that X is normal was replaced by a rule to search actively, the threshold moved. It was not anchored.
+- **Rule-following does not explain the result.** 18 of DeepSeek's actual codes rest only on steering documents, and 2 of Claude's rest only on descriptions of 2024. The rules make both kinds X. With those codes set to X, alpha for the actual codes is 0.46, so no higher. The deviations lie in the judgement of what is enough, not only in how closely the rules were followed.
+- **The X reason also differs.** Where all three gave X, they gave the same reason in 5 of 11 cases. The difference between X1 (evidence missing) and X2 (evidence not enough) depends on what the coder counted as relevant.
+
+**0.6-G, decision.** The threshold was not reached, neither for formal nor for actual codes. Under what was decided in advance, the problem then lies in the rules, not in the search. Version 0.6 is therefore not frozen, and version 0.5 still applies. Step F, the whole procedure, is not carried out. The search cannot be tested until the rules work.
+
+A comparison backwards is also needed. Version 0.5 reached formal alpha 0.84 in the fourth round, but on the Gothenburg material, which the rules had been adjusted to. On new material with new rules it was 0.61. Part of the earlier agreement was probably learned from the material.
+
+**Candidates for version 0.7:**
+
+1. **Formal information.** A rule matching the one for resources. Formal I 2 requires a steering document that gives the level a right to specified information for the decision type, such as reports or notifications. A general follow-up structure gives 1.
+2. **Formal resources.** Anchors for what control is: an own budget line or named staff for the decision type gives 2, and support steered by another level gives 1.
+3. **When evidence is enough for an actual code.** An actual code other than X requires an excerpt that meets all four conditions:
+   - the register classes it as D3a or D3b
+   - it names the level or unambiguously refers to it
+   - it concerns the decision type
+   - it is dated to the period
+
+   If the conditions are met but the excerpt does not point to a particular code, the code is X2. If there is no such excerpt, it is X1. This turns the threshold into a checklist instead of a judgement.
+4. **The size of the register.** A register of 494 passages asks the coder to hold a great deal in mind, and DeepSeek received it in four parts. The register can be sorted by decision type and level, without removing anything.
+
+Version 0.7 is tested on new material. Tibro's register and disagreements have now shaped the rules and can no longer test them.
 
 ### Noted for later
 
@@ -602,7 +639,7 @@ Knowledge dependence as a measure of its own waits until resources, information 
 
 ## Changelog
 
-**Version 0.6 (frozen for testing 21 December 2026).** After the independent check of version 0.5 and external review: two-step coding with a shared evidence register, X with a reason instead of the rule that X is normal, formal accountability judged on its own, a distinction between follow-up of a decision and decisions on follow-up, formal resources require control, a formal zero requires evidence, and authority depth with evidenced and possible bounds.
+**Version 0.6 (tested 21 December 2026, not frozen).** Coding from the register reached alpha 0.61 for formal and 0.49 for actual codes, below the 0.67 threshold. After the independent check of version 0.5 and external review: two-step coding with a shared evidence register, X with a reason instead of the rule that X is normal, formal accountability judged on its own, a distinction between follow-up of a decision and decisions on follow-up, formal resources require control, a formal zero requires evidence, and authority depth with evidenced and possible bounds.
 
 **Version 0.5 (frozen 21 December 2026).** After the provider chains, their double-codings and an external review: formal mandate by room for action, subtasks within B5, D3 split into direct traces and own description, dimension-specific requirements for actual exercise, quote and rationale for every actual code, control over shared resources, temporal correspondence, and reporting of the code distribution. After the third and fourth double-codings: a refined boundary for conditional decision-making power, the committee's formal resources, the head of schools' formal initiative, teaching time as B4, and rules on structure and decision type.
 
