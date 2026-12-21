@@ -659,6 +659,24 @@ Vad testet visar:
 
 Gemini avvek mycket i de verkliga fallen, som i tidigare omgångar, och används inte som andrakodare i prövningen.
 
+**0.7-D, frysning.** Ändringarna i 0.7-C skrevs in, och version 0.7 frystes för prövning 21 december 2026. Reglerna fanns då i kodningspaketets text och låstes med kontrollsumma.
+
+**Bestämt i förväg för 0.7-E.** Prövningen görs på Alingsås, barn- och ungdomsnämnden, grundskolan, kalenderåret 2025.
+
+- **Arbetsgång.** Den är densamma som för Tibro: självständig extraktion, gemensamt register och kodning från registret. Andrakodare är ChatGPT och DeepSeek.
+- **Tröskel.** Version 0.7 fryses slutligt om kodningen från registret når alfa 0,67 med X som kategori, för både formella och faktiska koder, med alla tre kodarna.
+- **Om tröskeln inte nås.** Kodarna redovisar vilka utdrag som klarar kontroll 1. Därför går det att avgöra var oenigheten uppstår: när utdragen väljs, när de bedöms eller när koden sätts. Det redovisas oavsett utfall.
+- **Kodernas fördelning.** Den redovisas enligt punkt 6 i version 0.5. Samlas X1 i samma dimensioner som i Tibro, redovisas det som en möjlig gräns för dokumentstudier.
+
+Alingsås formella koder sattes i omgången med huvudmannakedjorna, från delegationsordningen och budgeten. Den formella delen är alltså inte helt ny för Claude, men den är ny för andrakodarna. De faktiska koderna har aldrig satts.
+
+Extraktionsinstruktionen har fått två tillägg sedan Tibro:
+
+- Fältet Handling ska säga vem som handlar och vilken sorts handling det är.
+- Tabeller med belopp eller nyckeltal registreras en gång, inte rad för rad.
+
+Båda tilläggen följer av kalibreringen och av täckningsjämförelsen.
+
 ### Noterat för senare
 
 Kunskapsberoende som eget mått väntar tills resurser, information och kapacitet har blivit stabilare.
@@ -688,6 +706,8 @@ Kunskapsberoende som eget mått väntar tills resurser, information och kapacite
 ---
 
 ## Ändringslogg
+
+**Version 0.7 (fryst för prövning 21 december 2026).** Efter Tibroprövningen och ett kalibreringstest: två kontroller av varje utdrag, X-orsaker knutna till kontrollerna, regler för formell information och formella resurser, styrdokument från efter perioden ger X, krav på belägg för begränsning, och regler för planer, protokoll och andra verksamheter i kontroll 1.
 
 **Version 0.6 (prövad 21 december 2026, inte fryst).** Kodningen från registret nådde alfa 0,61 för formella och 0,49 för faktiska koder, under tröskeln 0,67. Efter den oberoende kontrollen av version 0.5 och extern granskning: kodning i två steg med gemensamt beläggsregister, X med orsak i stället för regeln att X är det normala, formellt ansvar bedömt för sig, åtskillnad mellan uppföljning av ett beslut och beslut om uppföljning, formella resurser kräver förfogande, formell nolla kräver belägg, och auktoritetsdjup med belagd och möjlig gräns.
 

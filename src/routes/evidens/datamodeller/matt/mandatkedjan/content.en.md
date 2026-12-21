@@ -659,6 +659,24 @@ What the test shows:
 
 Gemini deviated considerably in the real cases, as in earlier rounds, and is not used as a second coder in the test.
 
+**0.7-D, freezing.** The changes in 0.7-C were written in, and version 0.7 was frozen for testing on 21 December 2026. The rules were then in the text of the coding package and were locked with a checksum.
+
+**Decided in advance for 0.7-E.** The test is on Alingsås, the children and youth committee, compulsory school, calendar year 2025.
+
+- **Procedure.** It is the same as for Tibro: independent extraction, a shared register and coding from the register. The second coders are ChatGPT and DeepSeek.
+- **Threshold.** Version 0.7 is finally frozen if coding from the register reaches alpha 0.67 with X as a category, for both formal and actual codes, across all three coders.
+- **If the threshold is not reached.** The coders report which excerpts pass check 1. It is therefore possible to tell where disagreement arises: when excerpts are chosen, when they are judged, or when the code is set. This is reported whatever the outcome.
+- **Code distribution.** It is reported under point 6 of version 0.5. If X1 gathers in the same dimensions as in Tibro, that is reported as a possible limit of document studies.
+
+Alingsås's formal codes were set in the round on provider chains, from the delegation order and the budget. The formal part is therefore not entirely new to Claude, but it is new to the second coders. The actual codes have never been set.
+
+The extraction instruction has two additions since Tibro:
+
+- The Action field must say who acts and what kind of action it is.
+- Tables of amounts or indicators are registered once, not row by row.
+
+Both additions follow from the calibration and the coverage comparison.
+
 ### Noted for later
 
 Knowledge dependence as a measure of its own waits until resources, information and capacity have become more stable.
@@ -688,6 +706,8 @@ Knowledge dependence as a measure of its own waits until resources, information 
 ---
 
 ## Changelog
+
+**Version 0.7 (frozen for testing 21 December 2026).** After the Tibro test and a calibration test: two checks of every excerpt, X reasons tied to the checks, rules for formal information and formal resources, steering documents from after the period give X, evidence required for limitation, and rules for plans, minutes and other activities in check 1.
 
 **Version 0.6 (tested 21 December 2026, not frozen).** Coding from the register reached alpha 0.61 for formal and 0.49 for actual codes, below the 0.67 threshold. After the independent check of version 0.5 and external review: two-step coding with a shared evidence register, X with a reason instead of the rule that X is normal, formal accountability judged on its own, a distinction between follow-up of a decision and decisions on follow-up, formal resources require control, a formal zero requires evidence, and authority depth with evidenced and possible bounds.
 
