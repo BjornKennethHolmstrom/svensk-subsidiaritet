@@ -628,6 +628,37 @@ The decision not to freeze version 0.6 stands. The diagnosis, however, is broade
 
 Tibro's register and disagreements have shaped the rules and can no longer test them.
 
+**0.7-A and 0.7-B, draft and calibration test.** The rules were written following the candidates above and tested on 22 stand-alone cases, each with a single code and one to three excerpts. Twelve cases were constructed for an invented municipality and had an answer key. Ten were real excerpts from the positions in Tibro where coders had disagreed, without a key. ChatGPT, DeepSeek and Gemini coded. The key and Claude's coding of the Tibro cases were frozen with a checksum before the answers were read. The answers are in the file `mandatkedjan-v07-kalibrering.csv`.
+
+| | ChatGPT | DeepSeek | Gemini |
+|---|---|---|---|
+| Constructed cases, code as in the key | 8 of 12 | 12 of 12 | 11 of 12 |
+| Constructed cases, check 1 as in the key | 11 of 12 | 12 of 12 | 12 of 12 |
+
+For the ten Tibro cases, alpha between ChatGPT and DeepSeek was 0.80, between Claude and the two 0.34 and 0.54, and for Gemini close to zero. With ten cases the figures are uncertain.
+
+What the test shows:
+
+- **The checks work on clear cases.** When the excerpt is unambiguous, the coders almost always chose the same admissible excerpts and the same code.
+- **Two of ChatGPT's deviations from the key are defensible, and they show faults in the cases, not in the coder.** In one, the initiative concerned the after-school centres, which are not part of the coded function. It should have failed check 1. In the other, the excerpts showed a budget line and staff managed by another level. That does not show that the principal has guaranteed access to the resource, and then X is more reasonable than 1.
+- **ChatGPT's other two deviations show a gap in the rules: extent.** If all principals decide on special-needs teacher time, is that M 2, or only 1 because it is part of the decision type? Check 2 asks whether the extent is enough, but does not say what is required.
+- **In the real cases, disagreement now lies in check 1.** All four chose the same admissible excerpts in only two of ten cases. Three questions recurred:
+  - Does an operational plan, written in the autumn before the period, count as a description of the period when it describes the situation "today"?
+  - Do minuted decisions on the committee's working methods count as formal evidence?
+  - Do excerpts about other activities, such as preschool and the competence centre, count?
+- **Claude was more lenient than ChatGPT and DeepSeek in check 1.** Claude accepted the plan's description of the situation and the committee's decisions on working methods. The other two rejected both. Their reading fits the period rule (A6) better.
+- **One excerpt lacked context.** A motion by committee members looked, without its context, like the committee's decision. This comes from the register, not from the coder: when the descriptions of the actions were removed, the information on who moved the motion went too.
+
+**0.7-C, changes after calibration:**
+
+1. **Extent.** Code 1 requires evidence that the dimension is limited, for example that part of the decision is taken at another level or that it applies to only some of the units. That an excerpt concerns only part of the decision type is not in itself a limitation.
+2. **Plans written before the period.** A plan's description of the situation when it was written concerns the time before the period and does not pass check 1 for an actual code. The plan's assignments are steering documents (D2).
+3. **Minutes as formal evidence.** A minuted decision passes check 1 for a formal code only if it establishes a standing arrangement, such as delegation, a guideline or an allocation model. Decisions on single occasions, such as dates for visits, do not.
+4. **Other activities.** Excerpts about school forms or activities other than the coded one do not pass check 1, unless they explicitly also apply to the coded function.
+5. **Context in the register.** An excerpt should show who acts. When the quote does not, the register gets a neutral field with the actor and the nature of the action, for example "motion by three members, rejected". This is a statement of fact, not an interpretation.
+
+Gemini deviated considerably in the real cases, as in earlier rounds, and is not used as a second coder in the test.
+
 ### Noted for later
 
 Knowledge dependence as a measure of its own waits until resources, information and capacity have become more stable.

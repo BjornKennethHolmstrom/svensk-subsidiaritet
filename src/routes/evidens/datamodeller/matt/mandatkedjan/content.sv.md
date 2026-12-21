@@ -628,6 +628,37 @@ Beslutet att inte frysa version 0.6 står fast. Diagnosen är däremot bredare �
 
 Tibros register och oenigheter har format reglerna och kan inte längre pröva dem.
 
+**0.7-A och 0.7-B, utkast och kalibreringstest.** Reglerna skrevs enligt kandidaterna ovan och prövades på 22 fristående fall, var och en med en enda kod och ett till tre utdrag. Tolv fall var konstruerade för en påhittad kommun och hade facit. Tio var verkliga utdrag från de positioner i Tibro där kodarna varit oense, utan facit. ChatGPT, DeepSeek och Gemini kodade. Facit och Claudes kodning av Tibrofallen frystes med kontrollsumma innan svaren lästes. Svaren finns i filen `mandatkedjan-v07-kalibrering.csv`.
+
+| | ChatGPT | DeepSeek | Gemini |
+|---|---|---|---|
+| Konstruerade fall, kod enligt facit | 8 av 12 | 12 av 12 | 11 av 12 |
+| Konstruerade fall, kontroll 1 enligt facit | 11 av 12 | 12 av 12 | 12 av 12 |
+
+För de tio Tibrofallen var alfa mellan ChatGPT och DeepSeek 0,80, mellan Claude och de två 0,34 och 0,54, och för Gemini nära noll. Med tio fall är siffrorna osäkra.
+
+Vad testet visar:
+
+- **Kontrollerna fungerar på tydliga fall.** När utdraget är entydigt valde kodarna nästan alltid samma godtagbara utdrag och samma kod.
+- **Två av ChatGPT:s avvikelser från facit är försvarbara, och de visar fel i fallen, inte hos kodaren.** I det ena gällde initiativet fritidshemmen, som inte ingår i den kodade funktionen. Det borde ha fallit i kontroll 1. I det andra visade utdragen en budgetpost och personal som leds av en annan nivå. Det visar inte att rektor har garanterad tillgång till resursen, och då är X rimligare än 1.
+- **ChatGPT:s två övriga avvikelser visar en lucka i reglerna: omfattning.** Om alla rektorer beslutar om speciallärartiden, är det M 2 eller bara 1, eftersom det är en del av beslutstypen? Kontroll 2 frågar om omfattningen räcker, men säger inte vad som krävs.
+- **I de verkliga fallen ligger oenigheten nu i kontroll 1.** Alla fyra valde samma godtagbara utdrag i bara två av tio fall. Tre frågor återkom:
+  - Räknas en verksamhetsplan, skriven hösten före perioden, som beskrivning av perioden när den beskriver läget "idag"?
+  - Räknas protokollförda beslut om nämndens arbetsformer som formella belägg?
+  - Räknas utdrag om andra verksamheter, som förskolan och kompetenscentret?
+- **Claude var mildare än ChatGPT och DeepSeek i kontroll 1.** Claude godtog verksamhetsplanens lägesbeskrivning och nämndens beslut om arbetsformer. De andra två avvisade båda. Deras läsning stämmer bättre med periodregeln (A6).
+- **Ett utdrag saknade sammanhang.** Ett ledamotsyrkande såg utan sitt sammanhang ut som nämndens beslut. Det beror på registret, inte på kodaren: när beskrivningarna av handlingarna togs bort försvann också uppgiften om vem som yrkade.
+
+**0.7-C, ändringar efter kalibreringen:**
+
+1. **Omfattning.** Kod 1 kräver belägg för att dimensionen är begränsad, till exempel att en del av beslutet fattas på en annan nivå eller att det gäller bara en del av enheterna. Att ett utdrag bara handlar om en del av beslutstypen är inte i sig en begränsning.
+2. **Planer skrivna före perioden.** En plans beskrivning av läget när den skrevs avser tiden före perioden och klarar inte kontroll 1 för en faktisk kod. Planens uppdrag är styrdokument (D2).
+3. **Protokoll som formella belägg.** Ett protokollfört beslut klarar kontroll 1 för en formell kod bara om det fastställer en bestående ordning, till exempel delegation, riktlinje eller fördelningsmodell. Beslut om enskilda tillfällen, som datum för besök, gör det inte.
+4. **Andra verksamheter.** Utdrag om andra skolformer eller verksamheter än den kodade klarar inte kontroll 1, om de inte uttryckligen gäller också den kodade funktionen.
+5. **Sammanhang i registret.** Ett utdrag ska visa vem som handlar. När citatet inte gör det, får registret ett neutralt fält med aktören och handlingens art, till exempel "yrkande av tre ledamöter, avslaget". Det är en uppgift om fakta, inte en tolkning.
+
+Gemini avvek mycket i de verkliga fallen, som i tidigare omgångar, och används inte som andrakodare i prövningen.
+
 ### Noterat för senare
 
 Kunskapsberoende som eget mått väntar tills resurser, information och kapacitet har blivit stabilare.
